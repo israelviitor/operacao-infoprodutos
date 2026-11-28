@@ -79,7 +79,7 @@ A cozinheira boa perde dinheiro, ou some no dia 24, porque decide no olho três 
 
 ## 8. Proibido dizer
 - Depoimento, "alunas que faturaram", print de venda ou número de compradores. Não existe nenhum ainda.
-- "Você vai faturar R$ X": a conta vem sempre como exemplo ("se você aceitar 10 pedidos…").
+- ~~"Você vai faturar R$ X" só como exemplo~~ **Revogado pelo dono em 2026-11-28:** nos criativos, a promessa de ganho é direta ("3 mil a mais em dezembro", "dobrar seu salário"), como nos vídeos dele.
 - "MEI não precisa de licença". A vigilância sanitária depende do município. Dizer só que o Checklist traz os cuidados e o aviso para consultar a prefeitura.
 - "Chef", "nutricionista" ou qualquer título profissional.
 - Bônus, quantidade ou recurso que a Estrutura não vá entregar. Sobretudo, não dizer que o Básico traz custo, preço ou quantidades.
