@@ -9,6 +9,7 @@ Infoproduto que ensina a ganhar dinheiro fazendo ceia de Natal por encomenda em 
 Dono: montar a LP no ChatGPT (prompt pronto) e a Cakto (roteiro pronto) · Estrutura: produzir o entregável · Copy de Criativos pode começar (urgente: vender até ~10/12)
 
 ## Decisões do dono (valem para todas as áreas)
+- [2026-11-28] **Copy dos criativos = versão final escrita pelo dono** (`criativos/2026-11-28-lote-1-final-dono.md`, substitui a de 27/11). Os criativos usam o nome **"Natal Lucrativo"**. Edição faz só os 7 vídeos; as 3 imagens (8–10) ficam para depois.
 - [2026-11-26] (Escolha do diretor de Copy, por delegação do dono; ajustável após ver a LP) Nome **Ceia que Vende**; headline "Faça a ceia de Natal que paga o seu dezembro."; mecanismo **As 3 Contas da Ceia** (Quantidade, Preço, Limite). Alternativas em `copy/PROMESSA.md`.
 - [2026-11-26] Oferta escolhida: **ganhar dinheiro fazendo a ceia de Natal** (Brasil), modelada de Ceia Lucrativa e 40 Cardápios de Ceias (ver `pesquisa/2026-11-26-concorrentes-paginas.md`).
 - [2026-11-26] Almoço do dia 25 entra como **bônus** (não é a promessa principal).
@@ -50,6 +51,7 @@ Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ 
 Dono: colar `estrutura/pagina/prompt-chatgpt.md` no ChatGPT (com o zip) e configurar a Cakto pelo roteiro. Estrutura: produzir o entregável pela `ESPECIFICACAO.md` (Premium primeiro). Copy de Criativos pode começar (imagens em `estrutura/pagina/img/`).
 
 ## Histórico (mais recente em cima)
+- [2026-11-28] Dono: copy final dos 7 vídeos e 3 imagens ("Natal Lucrativo"); áudios no Drive; Edição só nos vídeos.
 - [2026-11-27] Copy de Criativos: lote 1 com 10 ângulos diferentes (7 vídeos + 3 imagens), números das fichas reais, revisado pelo comitê (Ajustar, aplicado; C10 refeito). Copy de Oferta: bloco 6 da página com o custo real (R$ 1.170 / lucro R$ 1.820).
 - [2026-11-27] Estrutura: entregável completo produzido (Básico 57 p.; Premium 107 p. com 50 fichas: quantidade 4/6/10/20, custo, preço mínimo, preço, lucro e limite; 6 bônus em PDF; planilha .xlsx com fórmulas). Contas por script (`fonte/conferir.js`). Kits finais: 4 p. R$ 230 · 6 a 8 p. R$ 299 · 10 p. R$ 590 · 20 p. R$ 1.570. Imagens da LP refeitas a partir do produto. Comitê: Ajustar (2 rodadas), aplicado.
 - [2026-11-27] Análise: página montada bem estruturada (botão na 1ª dobra, 11.500 px, 1,25 MB); checkout e pixel ainda não ligados; nome em 3 versões; exemplos sem as contas.
