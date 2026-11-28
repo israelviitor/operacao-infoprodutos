@@ -19,7 +19,7 @@ Roteiro e direção visual: `criativos/2026-11-28-lote-1-final-dono.md` (só os 
 | Data | Vídeo | Versão | Status | Arquivo |
 |---|---|---|---|---|
 | 2026-11-28 | NL01 — teste de estilo (0–20 s) | teste | ✅ aprovado pelo dono | `edicao/videos/NL01-teste-estilo.mp4` |
-| 2026-11-28 | NL01 a NL07 — lote 1 completo | v1 | 🔵 entregue, aguardando o dono | `edicao/videos/NL0N.mp4` · página: https://claude.ai/artifact/FwCvBDCGFCMXe9oX1Dz1a4 |
+| 2026-11-28 | NL01 a NL07 — lote 1 completo | v2 | ✅ aprovado pelo dono (28/11) | `edicao/videos/NL0N.mp4` · página: https://claude.ai/artifact/FwCvBDCGFCMXe9oX1Dz1a4 |
 
 ### Notas do lote 1 (28/11)
 - Abertura com som diferente por vídeo: NL01 impacto · NL02 whoosh · NL03 sinos · NL04 riser · NL05 brilho · NL06 carrilhão · NL07 whoosh + brilho.
