@@ -18,4 +18,13 @@ Roteiro e direção visual: `criativos/2026-11-28-lote-1-final-dono.md` (só os 
 ## Vídeos
 | Data | Vídeo | Versão | Status | Arquivo |
 |---|---|---|---|---|
-| 2026-11-28 | NL01 — teste de estilo (0–20 s) | teste | 🔵 aguardando aprovação do dono | `edicao/videos/NL01-teste-estilo.mp4` |
+| 2026-11-28 | NL01 — teste de estilo (0–20 s) | teste | ✅ aprovado pelo dono | `edicao/videos/NL01-teste-estilo.mp4` |
+| 2026-11-28 | NL01 a NL07 — lote 1 completo | v1 | 🔵 entregue, aguardando o dono | `edicao/videos/NL0N.mp4` · página: https://claude.ai/artifact/FwCvBDCGFCMXe9oX1Dz1a4 |
+
+### Notas do lote 1 (28/11)
+- Abertura com som diferente por vídeo: NL01 impacto · NL02 whoosh · NL03 sinos · NL04 riser · NL05 brilho · NL06 carrilhão · NL07 whoosh + brilho.
+- Música (uma por vídeo, ≥14 dB abaixo da voz): NL01 862 · NL02 691 · NL03 510 · NL04 916 · NL05 981 · NL06 579 · NL07 866 (Mixkit). Todos em -14 LUFS, ≤14 MB, 1080×1920.
+- NL02: conta "1 KIT · R$ 300 × 10 CLIENTES = R$ 3.000" com selo EXEMPLO (decisão do dono: 10 × 300, como no áudio).
+- NL05: o áudio não fala de custos → direção visual de custos ignorada (decisão do dono); na tela só "ATÉ R$ 3 MIL em um único dia".
+- Sem preço do produto na tela (nenhum áudio fala o preço).
+- Banco: Mixkit + Coverr, 25 clipes novos para reduzir repetição entre vídeos; marca "Ceia que Vende" das imagens do produto recortada/evitada.

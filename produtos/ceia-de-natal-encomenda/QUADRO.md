@@ -30,13 +30,14 @@ Dono: montar a LP no ChatGPT (prompt pronto) e a Cakto (roteiro pronto) · Estru
 | Estrutura — página montada | 🔵 prompt pronto: dono cola no ChatGPT | `estrutura/pagina/prompt-chatgpt.md` + `pacote-imagens-ceia-que-vende.zip` | 2026-11-26 |
 | Estrutura — Cakto | 🔵 roteiro pronto: dono executa no painel | `estrutura/cakto-roteiro.md` | 2026-11-26 |
 | Copy de Criativos | 🔵 lote 1 (7 vídeos + 3 imagens) aguardando o dono | `criativos/2026-11-27-lote-1.md` | 2026-11-27 |
-| Edição | 🔵 teste de estilo do NL01 aguardando o dono; correspondência áudio → criativo em `edicoes.md` | `edicoes.md`, `edicao/videos/` | 2026-11-28 |
+| Edição | 🔵 7 vídeos NL01–NL07 entregues (página de download), aguardando o dono | `edicoes.md`, `edicao/videos/` | 2026-11-28 |
 | Tráfego | ⬜ | `trafego/` | — |
 | Análise | ✅ página montada avaliada (pré-tráfego) | `analises/2026-11-27-analise.md` | 2026-11-27 |
 
 Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ pronto · ⛔ travado
 
 ## Pedidos entre áreas (abertos)
+- [ ] [2026-11-28] **De** Edição **para** Tráfego: 7 criativos em vídeo NL01–NL07 prontos (`edicao/videos/`, página https://claude.ai/artifact/FwCvBDCGFCMXe9oX1Dz1a4) — subir quando o dono aprovar.
 - [x] [2026-11-27] **De** Estrutura **para** Copy de Oferta: no bloco 6, trocar "custo de R$ 1.000 a R$ 1.200" por "custo de cerca de R$ 1.170" (custo real do kit 6 a 8 no produto = R$ 117; com R$ 1.200, o preço ficaria abaixo de 2,5 × o custo). Os kits finais estão em `estrutura/entregavel/contas-conferidas.md`.
 - [ ] [2026-11-27] **De** Estrutura **para** dono: subir os arquivos de `estrutura/entregavel/final/` na Cakto Members (`LEIA-ME.md`) e trocar na LP as imagens `ficha-quantidade`, `ficha-preco`, `kits-prontos`, `calendario-anti-sufoco`, `planilha-pedidos` e `mockup-dobra` pelas novas do zip (recortadas do produto real).
 - [ ] [2026-11-27] **De** Análise **para** dono/Estrutura: ligar checkout Básico, Premium e pixel (hoje com marcadores entre colchetes); alinhar o nome (Ceia que Vende × Natal Lucrativo × Método Lucrativo); carrossel com fichas que mostram Custo/Venda/Lucro; tirar "Quer aprender a preparar a ceia da família" (`analises/2026-11-27-analise.md`).
@@ -51,6 +52,7 @@ Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ 
 Dono: colar `estrutura/pagina/prompt-chatgpt.md` no ChatGPT (com o zip) e configurar a Cakto pelo roteiro. Estrutura: produzir o entregável pela `ESPECIFICACAO.md` (Premium primeiro). Copy de Criativos pode começar (imagens em `estrutura/pagina/img/`).
 
 ## Histórico (mais recente em cima)
+- [2026-11-28] Edição: NL01–NL07 renderizados e entregues na página de download (abertura com som variado, NL02 10 × R$ 300, NL05 sem custos).
 - [2026-11-28] Edição: áudios C01–C07 ligados aos vídeos NL01–NL07; teste de estilo do NL01 entregue.
 - [2026-11-28] Dono: copy final dos 7 vídeos e 3 imagens ("Natal Lucrativo"); áudios no Drive; Edição só nos vídeos.
 - [2026-11-27] Copy de Criativos: lote 1 com 10 ângulos diferentes (7 vídeos + 3 imagens), números das fichas reais, revisado pelo comitê (Ajustar, aplicado; C10 refeito). Copy de Oferta: bloco 6 da página com o custo real (R$ 1.170 / lucro R$ 1.820).
