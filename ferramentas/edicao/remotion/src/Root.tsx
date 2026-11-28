@@ -14,7 +14,7 @@ export const Root: React.FC = () => (
       <Composition key={id} id={id} component={Criativo as any} durationInFrames={Math.round(cfg.dur * 30)} fps={30} width={1080} height={1920} defaultProps={{cfg}} />
     ))}
     <Composition id="NL01-teste" component={Criativo as any} durationInFrames={Math.round(19.64 * 30)} fps={30} width={1080} height={1920} defaultProps={{cfg: N.NL01}} />
-    {Object.entries({NL01: N.NL01}).map(([id, cfg]) => (
+    {Object.entries({NL01: N.NL01, NL02: N.NL02, NL03: N.NL03, NL04: N.NL04, NL05: N.NL05, NL06: N.NL06, NL07: N.NL07}).map(([id, cfg]) => (
       <Composition key={id} id={id} component={Criativo as any} durationInFrames={Math.round(cfg.dur * 30)} fps={30} width={1080} height={1920} defaultProps={{cfg}} />
     ))}
   </>

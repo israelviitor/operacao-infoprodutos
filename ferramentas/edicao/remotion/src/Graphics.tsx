@@ -464,3 +464,23 @@ export const WhatsCard: React.FC<{header: string; msgs: {me?: boolean; text: str
     </AbsoluteFill>
   );
 };
+
+// Conta na tela: linhas entram uma a uma; a última em destaque. Etiqueta opcional ("EXEMPLO").
+export const Conta: React.FC<{rows: {text: string; at: number; big?: boolean}[]; tag?: string}> = ({rows, tag}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const a = useSpring(0, 12);
+  return (
+    <AbsoluteFill style={{justifyContent: 'center', alignItems: 'center'}}>
+      <div style={{marginTop: -220, background: 'rgba(255,255,255,.97)', borderRadius: 36, padding: '40px 60px', minWidth: 760, textAlign: 'center', boxShadow: '0 30px 80px rgba(0,0,0,.55)', transform: `scale(${a})`, position: 'relative'}}>
+        {tag && <div style={{position: 'absolute', top: -30, right: 30, ...font, fontSize: 36, color: theme.navyDark, background: theme.yellow, padding: '6px 20px', borderRadius: 12}}>{tag}</div>}
+        {rows.map((r, i) => {
+          const s = spring({frame: f - r.at, fps, config: {damping: 10, stiffness: 220}});
+          return f >= r.at ? (
+            <div key={i} style={{...font, fontSize: r.big ? 120 : 70, color: r.big ? theme.navy : theme.navyDark, lineHeight: 1.15, transform: `scale(${s})`, borderTop: r.big ? `6px solid ${theme.navyDark}` : undefined, marginTop: r.big ? 14 : 0, paddingTop: r.big ? 10 : 0}}>{r.text}</div>
+          ) : <div key={i} style={{height: r.big ? 160 : 80}} />;
+        })}
+      </div>
+    </AbsoluteFill>
+  );
+};

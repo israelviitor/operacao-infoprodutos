@@ -1,7 +1,7 @@
 import {AbsoluteFill, Audio, Sequence, staticFile, useVideoConfig, interpolate} from 'remotion';
 import {Take, Look} from './Take';
 import {Captions, Word} from './Captions';
-import {HookTitle, Checklist, BrandReveal, Selo, Counter, Badges, Stars, PriceTag, BigText, Versus, OpCard, CTA, Continhas, CodeWord, BarModel, HookKinetic, Etiqueta, WhatsCard} from './Graphics';
+import {HookTitle, Checklist, BrandReveal, Selo, Counter, Badges, Stars, PriceTag, BigText, Versus, OpCard, CTA, Continhas, CodeWord, BarModel, HookKinetic, Etiqueta, WhatsCard, Conta} from './Graphics';
 import {loadFonts} from './Fonts';
 import {setLocale} from './i18n';
 import {theme, THEME_DEFAULT} from './theme';
@@ -27,14 +27,15 @@ export type Overlay =
   | {t: 'hookk'; from: number; to: number; lines: string[]; times: number[]; emph: string[]; hl: string[]; hlTimes: number[]; dim?: number}
   | {t: 'etiqueta'; from: number; to: number; title: string; lines: string[]}
   | {t: 'whats'; from: number; to: number; header: string; msgs: {me?: boolean; text: string; at: number}[]}
+  | {t: 'conta'; from: number; to: number; rows: {text: string; at: number; big?: boolean}[]; tag?: string}
   | {t: 'bar'; from: number; to: number; total: string; parts: {label: string; w: number; color?: string; at: number; q?: boolean}[]; answer?: {text: string; at: number}; title?: string};
 export type Config = {
   audio: string; words: Word[]; music: string; musicVol: number; dur: number;
   scenes: Scene[]; overlays: Overlay[]; hide: [number, number][]; keys: string[];
-  sfx: {at: number; name: 'impact' | 'pop' | 'boom' | 'ding' | 'tick'; vol?: number}[];
+  sfx: {at: number; name: 'impact' | 'pop' | 'boom' | 'ding' | 'tick' | 'whoosh' | 'sinos' | 'riser' | 'brilho' | 'carrilhao'; vol?: number}[];
   lang?: 'pt' | 'en'; brandImg?: string; brandName?: [string, string]; brandTags?: string[]; theme?: Partial<typeof THEME_DEFAULT>;
 };
-const DEF_VOL = {impact: 0.45, pop: 0.3, boom: 0.4, ding: 0.35, tick: 0.2};
+const DEF_VOL = {impact: 0.45, pop: 0.3, boom: 0.4, ding: 0.35, tick: 0.2, whoosh: 0.35, sinos: 0.3, riser: 0.3, brilho: 0.3, carrilhao: 0.3};
 
 export const Criativo: React.FC<{cfg: Config}> = ({cfg}) => {
   setLocale(cfg.lang ?? 'pt', cfg.brandImg, cfg.brandName, cfg.brandTags);
@@ -60,6 +61,7 @@ export const Criativo: React.FC<{cfg: Config}> = ({cfg}) => {
       case 'hookk': return <HookKinetic lines={o.lines} emph={o.emph} hl={o.hl} times={o.times.map((x) => x - o.from)} hlTimes={o.hlTimes.map((x) => x - o.from)} dimMax={o.dim} />;
       case 'etiqueta': return <Etiqueta title={o.title} lines={o.lines} />;
       case 'whats': return <WhatsCard header={o.header} msgs={o.msgs.map((m) => ({...m, at: rel(o, m.at)}))} />;
+      case 'conta': return <Conta tag={o.tag} rows={o.rows.map((r) => ({...r, at: rel(o, r.at)}))} />;
       case 'bar': return <BarModel total={o.total} title={o.title} parts={o.parts.map((p) => ({...p, at: rel(o, p.at)}))} answer={o.answer ? {...o.answer, at: rel(o, o.answer.at)} : undefined} />;
       case 'code': return <CodeWord word={o.word} wrong={{...o.wrong, fixAt: rel(o, o.wrong.fixAt)}} at={o.at.map((a) => rel(o, a))} />;
     }
