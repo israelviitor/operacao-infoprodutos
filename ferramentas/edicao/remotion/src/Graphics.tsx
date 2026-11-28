@@ -484,3 +484,142 @@ export const Conta: React.FC<{rows: {text: string; at: number; big?: boolean}[];
     </AbsoluteFill>
   );
 };
+
+// ===== Variações de gancho (regra 28/11: cada vídeo do lote com um design) =====
+const popIn = (f: number, at: number, fps: number, damping = 10) => spring({frame: f - at, fps, config: {damping, stiffness: 240}});
+const Dim: React.FC<{v: number}> = ({v}) => {
+  const f = useCurrentFrame();
+  return <AbsoluteFill style={{background: `rgba(8,20,14,${interpolate(f, [0, 6], [0, v], {extrapolateRight: 'clamp'})})`}} />;
+};
+const big = (fs: number, color: string, stroke = 14) => ({...font, fontSize: fs, lineHeight: 1.0, color, WebkitTextStroke: stroke ? `${stroke}px ${theme.navyDark}` : undefined, paintOrder: 'stroke fill', textShadow: '0 14px 34px rgba(0,0,0,.75)'} as const);
+
+// 1) Só a frase mais forte, gigante, cada linha bate quando é falada
+export const HookPunch: React.FC<{lines: string[]; at: number[]; emph: string[]; dim?: number}> = ({lines, at, emph, dim = 0.35}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const fs = Math.min(170, ...lines.map((l) => Math.floor(880 / (l.length * 0.72))));
+  return (
+    <>
+      <Dim v={dim} />
+      <AbsoluteFill style={{justifyContent: 'center', alignItems: 'center', paddingBottom: 260}}>
+        {lines.map((l, i) => {
+          const s = popIn(f, at[i], fps, 9);
+          return f >= at[i] ? (
+            <div key={i} style={{transform: `scale(${2.2 - 1.2 * s})`, opacity: Math.min(1, s * 2), textAlign: 'center'}}>
+              {l.split(' ').map((w, k) => <span key={k} style={{...big(fs, emph.includes(w) ? theme.yellow : theme.white, 16), margin: '0 10px', display: 'inline-block'}}>{w}</span>)}
+            </div>
+          ) : <div key={i} style={{height: fs}} />;
+        })}
+      </AbsoluteFill>
+    </>
+  );
+};
+
+// 2) Stickers (caixas brancas/amarelas inclinadas, texto escuro)
+export const HookSticker: React.FC<{items: {text: string; at: number; yellow?: boolean; size?: number; rot?: number}[]; dim?: number}> = ({items, dim = 0.2}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  return (
+    <>
+      <Dim v={dim} />
+      <AbsoluteFill style={{justifyContent: 'center', alignItems: 'center', paddingBottom: 300, gap: 26}}>
+        {items.map((it, i) => {
+          const s = popIn(f, it.at, fps, 8);
+          return f >= it.at ? (
+            <div key={i} style={{...font, fontSize: it.size ?? 84, color: theme.navyDark, background: it.yellow ? theme.yellow : '#FFFFFF', padding: '14px 34px', borderRadius: 18, transform: `rotate(${it.rot ?? (i % 2 ? 3 : -3)}deg) scale(${s})`, boxShadow: '10px 12px 0 rgba(0,0,0,.45)', textAlign: 'center', lineHeight: 1.05}}>{it.text}</div>
+          ) : null;
+        })}
+      </AbsoluteFill>
+    </>
+  );
+};
+
+// 3) Card de pergunta (etiqueta pequena + pergunta grande + selo "?")
+export const HookCard: React.FC<{label: string; q: string; qAt: number; emph: string[]}> = ({label, q, qAt, emph}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const a = popIn(f, 0, fps, 12);
+  const b = popIn(f, qAt, fps, 9);
+  return (
+    <>
+      <Dim v={0.3} />
+      <AbsoluteFill style={{justifyContent: 'center', alignItems: 'center', paddingBottom: 280}}>
+        <div style={{position: 'relative', width: 960, background: theme.navyDark, border: `8px solid ${theme.yellow}`, borderRadius: 40, padding: '56px 50px 60px', textAlign: 'center', transform: `scale(${a})`, boxShadow: '0 30px 80px rgba(0,0,0,.6)'}}>
+          <div style={{position: 'absolute', top: -70, right: -30, width: 140, height: 140, borderRadius: 99, background: theme.yellow, ...font, fontSize: 110, color: theme.navyDark, lineHeight: '140px', transform: `rotate(${12 + Math.sin(f / 6) * 6}deg)`}}>?</div>
+          <div style={{...font, fontWeight: 800, fontSize: 46, color: theme.cream, letterSpacing: 1, whiteSpace: 'nowrap'}}>{label}</div>
+          {f >= qAt && (
+            <div style={{marginTop: 26, transform: `scale(${b})`}}>
+              {q.split('|').map((l, i) => <div key={i} style={{...font, fontSize: 80, lineHeight: 1.1, whiteSpace: 'nowrap'}}>{l.split(' ').map((w, k) => <span key={k} style={{color: emph.includes(w) ? theme.yellow : theme.white, margin: '0 10px'}}>{w}</span>)}</div>)}
+            </div>
+          )}
+        </div>
+      </AbsoluteFill>
+    </>
+  );
+};
+
+// 4) Transformação: PALAVRA ↓ VALOR
+export const HookTroca: React.FC<{de: string; para: string; arrowAt: number; paraAt: number}> = ({de, para, arrowAt, paraAt}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const a = popIn(f, 0, fps, 9);
+  const arr = interpolate(f, [arrowAt, arrowAt + 8], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const p = popIn(f, paraAt, fps, 8);
+  return (
+    <>
+      <Dim v={0.35} />
+      <AbsoluteFill style={{justifyContent: 'center', alignItems: 'center', paddingBottom: 300}}>
+        <div style={{...big(150, theme.white, 16), transform: `scale(${a})`}}>{de}</div>
+        <svg width="120" height={150 * arr + 1} viewBox="0 0 120 150" preserveAspectRatio="none" style={{margin: '10px 0', overflow: 'visible'}}>
+          {arr > 0 && <path d="M60 0 V115 M20 85 L60 135 L100 85" stroke={theme.yellow} strokeWidth="20" fill="none" strokeLinecap="round" strokeLinejoin="round" />}
+        </svg>
+        {f >= paraAt && <div style={{...font, fontSize: 170, color: theme.navyDark, background: theme.yellow, borderRadius: 30, padding: '6px 40px', transform: `scale(${p}) rotate(-3deg)`, boxShadow: '0 16px 0 rgba(0,0,0,.4), 0 0 80px rgba(242,193,78,.6)'}}>{para}</div>}
+      </AbsoluteFill>
+    </>
+  );
+};
+
+// 5) Folha de calendário
+export const HookCalendario: React.FC<{mes: string; dia: string; label: string; labelAt: number}> = ({mes, dia, label, labelAt}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const a = popIn(f, 0, fps, 10);
+  const l = popIn(f, labelAt, fps, 8);
+  return (
+    <>
+      <Dim v={0.3} />
+      <AbsoluteFill style={{justifyContent: 'center', alignItems: 'center', paddingBottom: 320}}>
+        <div style={{width: 520, borderRadius: 36, overflow: 'hidden', background: '#FFFFFF', boxShadow: '0 30px 80px rgba(0,0,0,.6)', transform: `scale(${a}) rotate(-4deg)`, textAlign: 'center'}}>
+          <div style={{background: '#B3261E', ...font, fontSize: 64, color: '#FFFFFF', padding: '18px 0', letterSpacing: 6}}>{mes}</div>
+          <div style={{...font, fontSize: 300, color: theme.navyDark, lineHeight: 1.05, padding: '6px 0 20px'}}>{dia}</div>
+        </div>
+        {f >= labelAt && <div style={{marginTop: -30, ...font, fontSize: 96, color: theme.navyDark, background: theme.yellow, padding: '10px 40px', borderRadius: 22, transform: `scale(${l}) rotate(3deg)`, boxShadow: '0 12px 0 rgba(0,0,0,.4)'}}>{label}</div>}
+      </AbsoluteFill>
+    </>
+  );
+};
+
+// 6) Marca-texto: texto alinhado à esquerda, uma palavra ganha faixa amarela que corre por trás
+export const HookMarca: React.FC<{lines: string[]; mark: string; markAt: number}> = ({lines, mark, markAt}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const a = popIn(f, 0, fps, 12);
+  const sweep = interpolate(f, [markAt, markAt + 7], [0, 100], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  return (
+    <>
+      <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,0) 30%, rgba(0,0,0,.65) 75%)'}} />
+      <AbsoluteFill style={{justifyContent: 'flex-end', alignItems: 'flex-start', padding: '0 70px 700px', transform: `translateX(${(1 - a) * -80}px)`, opacity: a}}>
+        {lines.map((l, i) => (
+          <div key={i} style={{marginTop: 6}}>
+            {l.split(' ').map((w, k) => w === mark ? (
+              <span key={k} style={{position: 'relative', display: 'inline-block', margin: '0 18px 0 0'}}>
+                <span style={{position: 'absolute', left: -14, top: 18, bottom: 6, width: `calc(${sweep}% + ${sweep > 0 ? 28 : 0}px)`, background: theme.yellow, transform: 'skewX(-8deg)', borderRadius: 8}} />
+                <span style={{position: 'relative', ...font, fontSize: 170, lineHeight: 1.05, color: sweep > 50 ? theme.navyDark : theme.white}}>{w}</span>
+              </span>
+            ) : <span key={k} style={{display: 'inline-block', margin: '0 26px 0 0', ...font, fontSize: 130, lineHeight: 1.05, color: theme.white, textShadow: '0 10px 30px rgba(0,0,0,.7)'}}>{w}</span>)}
+          </div>
+        ))}
+      </AbsoluteFill>
+    </>
+  );
+};

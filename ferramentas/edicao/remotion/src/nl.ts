@@ -49,13 +49,13 @@ export const NL02: Config = {
     S(31.52, 33.84, KITS, {focusY: 60, zoomIn: false}), S(33.84, 36.7, FPRECO, {focusY: 30}),
   ],
   overlays: [
-    {t: 'hookk', from: 0, to: 5.98, lines: ['VAI ACABAR', 'O ANO SEM UM', 'REAL NO BOLSO?'], times: wt(nl02 as any, 0, 9), emph: ['REAL', 'BOLSO'], hl: ['TEM FAMÍLIA IMPLORANDO', 'PARA TE PAGAR', 'PARA COZINHAR!'], hlTimes: wt(nl02 as any, 9, 8), dim: 0.3},
+    {t: 'hpunch', from: 0, to: 2.88, lines: ['SEM UM REAL', 'NO BOLSO?'], at: [0, 1.82], emph: ['REAL', 'BOLSO?']},
     {t: 'whats', from: 16.08, to: 17.54, header: 'Encomendas de Natal', msgs: [{me: true, text: 'Ceia de Natal para 6 pessoas. Encomendas abertas!', at: 16.2}]},
     {t: 'conta', from: 19.64, to: 26.18, tag: 'EXEMPLO', rows: [{text: '1 KIT · R$ 300', at: 20.62}, {text: '× 10 CLIENTES', at: 22.0}, {text: 'R$ 3.000', at: 24.08, big: true}]},
     {t: 'brand', from: 30.16, to: 31.52},
     {t: 'cta', from: 36.7, to: 40.5, phrase: 'CONHEÇA COMO DOBRAR SEU SALÁRIO EM DEZEMBRO'},
   ],
-  sfx: [{at: 0, name: 'whoosh'}, {at: 2.88, name: 'pop'}, {at: 16.2, name: 'pop'}, {at: 20.62, name: 'pop'}, {at: 22.0, name: 'pop'}, {at: 24.08, name: 'ding'}, {at: 30.16, name: 'boom'}, {at: 37.06, name: 'ding'}],
+  sfx: [{at: 0, name: 'whoosh'}, {at: 1.82, name: 'pop'}, {at: 16.2, name: 'pop'}, {at: 20.62, name: 'pop'}, {at: 22.0, name: 'pop'}, {at: 24.08, name: 'ding'}, {at: 30.16, name: 'boom'}, {at: 37.06, name: 'ding'}],
 };
 
 // NL03 — A ceia da família
@@ -68,13 +68,13 @@ export const NL03: Config = {
     S(22.86, 26.18, FPRECO, {focusY: 30}), S(26.18, 29.9, T('m23046'), {zoomIn: false}), S(29.9, 33.24, T('cv_papel')),
   ],
   overlays: [
-    {t: 'hookk', from: 0, to: 7.96, lines: ['JÁ VAI FAZER', 'AQUELE PERNIL', 'PARA A CEIA', 'DA FAMÍLIA?'], times: wt(nl03 as any, 0, 10), emph: ['PERNIL', 'FAMÍLIA'], hl: ['VOCÊ PODE OFERECER', 'ESSE MESMO PRATO', 'POR ENCOMENDA E', 'GANHAR 3 MIL NO NATAL'], hlTimes: wt(nl03 as any, 10, 14), dim: 0.3},
+    {t: 'hsticker', from: 0, to: 2.74, items: [{text: 'JÁ VAI FAZER AQUELE', at: 0, size: 70}, {text: 'PERNIL?', at: 0.94, yellow: true, size: 150}]},
     {t: 'brand', from: 17.48, to: 18.66},
     {t: 'badges', from: 19.9, to: 22.86, title: 'PESSOAS', items: [{text: '4', at: 20.34}, {text: '10', at: 20.94}, {text: '20', at: 21.7}]},
     {t: 'etiqueta', from: 29.9, to: 33.24, title: 'PEDIDO DE NATAL', lines: ['Pernil + acompanhamentos', 'Retirada: 24/12']},
     {t: 'cta', from: 33.24, to: 38.6, phrase: 'VEJA COMO TRANSFORMAR SEU PRATO EM LUCRO'},
   ],
-  sfx: [{at: 0, name: 'sinos'}, {at: 2.74, name: 'pop'}, {at: 17.48, name: 'boom'}, {at: 20.34, name: 'pop'}, {at: 20.94, name: 'pop'}, {at: 21.7, name: 'pop'}, {at: 29.9, name: 'pop'}, {at: 33.68, name: 'ding'}],
+  sfx: [{at: 0, name: 'sinos'}, {at: 0.94, name: 'pop'}, {at: 17.48, name: 'boom'}, {at: 20.34, name: 'pop'}, {at: 20.94, name: 'pop'}, {at: 21.7, name: 'pop'}, {at: 29.9, name: 'pop'}, {at: 33.68, name: 'ding'}],
 };
 
 // NL04 — Do cardápio ao primeiro pedido
@@ -87,13 +87,13 @@ export const NL04: Config = {
     S(27.46, 31.12, T('m42141'), {startFrom: 60}), S(31.12, 34.6, T('m50015'), {zoomIn: false}),
   ],
   overlays: [
-    {t: 'hookk', from: 0, to: 5.46, lines: ['QUER VENDER', 'CEIA DE NATAL,'], times: wt(nl04 as any, 0, 5), emph: ['VENDER', 'CEIA', 'NATAL'], hl: ['MAS AINDA NEM ABRIU', 'AS ENCOMENDAS PORQUE', 'NÃO SABE O QUE OFERECER?'], hlTimes: wt(nl04 as any, 5, 12), dim: 0.3},
+    {t: 'hcard', from: 0, to: 4.9, label: 'QUER VENDER CEIA DE NATAL?', q: 'NÃO SABE|O QUE OFERECER?', qAt: 3.72, emph: ['OFERECER?']},
     {t: 'brand', from: 13.02, to: 14.26},
     {t: 'whats', from: 21.98, to: 27.46, header: 'Cardápio de Natal', msgs: [{me: true, text: 'CEIA PARA 6 A 8 PESSOAS', at: 22.46}, {me: true, text: 'Pernil assado · Arroz à grega', at: 22.9}, {me: true, text: 'Farofa de banana · Rabanada', at: 23.4}, {me: true, text: 'Vagas: 10 pedidos', at: 24.26}, {text: 'Quero reservar o meu!', at: 26.0}]},
     {t: 'selo', from: 32.62, to: 34.6, text: 'CARDÁPIO À VENDA'},
     {t: 'cta', from: 34.6, to: 38.1, phrase: 'VEJA COMO USAR A COZINHA AO SEU FAVOR'},
   ],
-  sfx: [{at: 0, name: 'riser'}, {at: 1.66, name: 'pop'}, {at: 13.02, name: 'boom'}, {at: 22.46, name: 'pop'}, {at: 22.9, name: 'pop'}, {at: 23.4, name: 'pop'}, {at: 24.26, name: 'pop'}, {at: 26.0, name: 'ding'}, {at: 34.94, name: 'ding'}],
+  sfx: [{at: 0, name: 'riser'}, {at: 3.72, name: 'pop'}, {at: 13.02, name: 'boom'}, {at: 22.46, name: 'pop'}, {at: 22.9, name: 'pop'}, {at: 23.4, name: 'pop'}, {at: 24.26, name: 'pop'}, {at: 26.0, name: 'ding'}, {at: 34.94, name: 'ding'}],
 };
 
 // NL05 — Quanto sobra da venda (áudio não narra custos: direção de custos ignorada, decisão do dono 28/11)
@@ -106,12 +106,12 @@ export const NL05: Config = {
     S(27.94, 29.5, FQTD, {focusY: 35}), S(29.5, 31.5, FPRECO, {focusY: 30, zoomIn: false}), S(31.5, 33.36, T('m31297')), S(33.36, 36.22, T('cv_custos'), {zoomIn: false, startFrom: 90}),
   ],
   overlays: [
-    {t: 'hookk', from: 0, to: 6.56, lines: ['SE TODO MUNDO', 'ELOGIA A SUA', 'COMIDA,'], times: wt(nl05 as any, 0, 7), emph: ['ELOGIA', 'COMIDA'], hl: ['O QUE VOCÊ ESTÁ ESPERANDO', 'PARA TRANSFORMAR ELOGIOS', 'EM 3 MIL REAIS?'], hlTimes: wt(nl05 as any, 7, 12), dim: 0.3},
+    {t: 'htroca', from: 0, to: 6.4, de: 'ELOGIOS', para: 'R$ 3 MIL', arrowAt: 4.24, paraAt: 5.2},
     {t: 'brand', from: 19.08, to: 20.5},
     {t: 'big', from: 25.42, to: 27.94, text: 'ATÉ R$ 3 MIL', sub: 'EM UM ÚNICO DIA'},
     {t: 'cta', from: 36.22, to: 40.4, phrase: 'DESCUBRA COMO APROVEITAR SEU TALENTO NESTE NATAL'},
   ],
-  sfx: [{at: 0, name: 'brilho'}, {at: 2.32, name: 'pop'}, {at: 19.08, name: 'boom'}, {at: 25.42, name: 'impact', vol: 0.3}, {at: 36.58, name: 'ding'}],
+  sfx: [{at: 0, name: 'brilho'}, {at: 5.2, name: 'ding'}, {at: 19.08, name: 'boom'}, {at: 25.42, name: 'impact', vol: 0.3}, {at: 36.58, name: 'ding'}],
 };
 
 // NL06 — A ceia e o almoço do dia 25
@@ -125,12 +125,12 @@ export const NL06: Config = {
     S(36.82, 39.28, KITS, {focusY: 30}), S(39.28, 41.92, FPRECO, {focusY: 30, zoomIn: false}),
   ],
   overlays: [
-    {t: 'hookk', from: 0, to: 7.74, lines: ['TEM FAMÍLIA QUE', 'SÓ REÚNE TODO', 'MUNDO NO ALMOÇO', 'DO DIA 25.'], times: wt(nl06 as any, 0, 12), emph: ['ALMOÇO', '25'], hl: ['JÁ PENSOU EM VENDER', 'O ALMOÇO DE NATAL', 'PARA ESSAS FAMÍLIAS?'], hlTimes: wt(nl06 as any, 12, 11), dim: 0.3},
+    {t: 'hcal', from: 0, to: 4.32, mes: 'DEZEMBRO', dia: '25', label: 'ALMOÇO', labelAt: 2.44},
     {t: 'whats', from: 24.2, to: 28.9, header: 'Almoço de Natal · Dia 25', msgs: [{me: true, text: 'CARDÁPIO COMPLETO', at: 24.54}, {me: true, text: 'Pernil · Arroz à grega · Farofa · Pavê', at: 25.0}, {me: true, text: 'Almoço de Natal para o dia 25', at: 26.62}]},
     {t: 'brand', from: 35.68, to: 36.82},
     {t: 'cta', from: 41.92, to: 45.8, phrase: 'VEJA COMO OFERECER ESSE ALMOÇO DE NATAL'},
   ],
-  sfx: [{at: 0, name: 'carrilhao'}, {at: 4.32, name: 'pop'}, {at: 24.54, name: 'pop'}, {at: 25.0, name: 'pop'}, {at: 26.62, name: 'pop'}, {at: 35.68, name: 'boom'}, {at: 42.26, name: 'ding'}],
+  sfx: [{at: 0, name: 'carrilhao'}, {at: 2.44, name: 'pop'}, {at: 24.54, name: 'pop'}, {at: 25.0, name: 'pop'}, {at: 26.62, name: 'pop'}, {at: 35.68, name: 'boom'}, {at: 42.26, name: 'ding'}],
 };
 
 // NL07 — Da sobremesa à ceia inteira
@@ -143,11 +143,11 @@ export const NL07: Config = {
     S(25.5, 28.84, T('m42147'), {startFrom: 50}),
   ],
   overlays: [
-    {t: 'hookk', from: 0, to: 7.08, lines: ['JÁ PEDEM', 'SEU PAVÊ', 'NO NATAL?'], times: wt(nl07 as any, 0, 6), emph: ['PAVÊ'], hl: ['VOU TE MOSTRAR COMO', 'A MESMA CLIENTE PODE', 'LEVAR O PAVÊ E', 'A CEIA INTEIRA'], hlTimes: wt(nl07 as any, 6, 15), dim: 0.3},
+    {t: 'hmarca', from: 0, to: 2.2, lines: ['JÁ PEDEM', 'SEU PAVÊ', 'NO NATAL?'], mark: 'PAVÊ', markAt: 0.82},
     {t: 'brand', from: 20.1, to: 21.28},
     {t: 'counter', from: 21.5, to: 23.0, value: 50, label: 'RECEITAS DE NATAL'},
     {t: 'whats', from: 25.5, to: 28.84, header: 'Combo de Natal', msgs: [{me: true, text: 'Ceia completa + pavê', at: 25.6}, {me: true, text: 'Para 6 a 8 pessoas', at: 26.2}, {text: 'Quero o combo!', at: 27.4}]},
     {t: 'cta', from: 28.84, to: 32.8, phrase: 'VEJA COMO AMPLIAR SEU CARDÁPIO DE NATAL'},
   ],
-  sfx: [{at: 0, name: 'whoosh'}, {at: 0.3, name: 'brilho', vol: 0.2}, {at: 2.2, name: 'pop'}, {at: 20.1, name: 'boom'}, {at: 25.6, name: 'pop'}, {at: 26.2, name: 'pop'}, {at: 27.4, name: 'ding'}, {at: 29.48, name: 'ding'}],
+  sfx: [{at: 0, name: 'whoosh'}, {at: 0.3, name: 'brilho', vol: 0.2}, {at: 20.1, name: 'boom'}, {at: 25.6, name: 'pop'}, {at: 26.2, name: 'pop'}, {at: 27.4, name: 'ding'}, {at: 29.48, name: 'ding'}],
 };

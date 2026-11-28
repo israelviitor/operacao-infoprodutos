@@ -1,7 +1,7 @@
 import {AbsoluteFill, Audio, Sequence, staticFile, useVideoConfig, interpolate} from 'remotion';
 import {Take, Look} from './Take';
 import {Captions, Word} from './Captions';
-import {HookTitle, Checklist, BrandReveal, Selo, Counter, Badges, Stars, PriceTag, BigText, Versus, OpCard, CTA, Continhas, CodeWord, BarModel, HookKinetic, Etiqueta, WhatsCard, Conta} from './Graphics';
+import {HookTitle, Checklist, BrandReveal, Selo, Counter, Badges, Stars, PriceTag, BigText, Versus, OpCard, CTA, Continhas, CodeWord, BarModel, HookKinetic, Etiqueta, WhatsCard, Conta, HookPunch, HookSticker, HookCard, HookTroca, HookCalendario, HookMarca} from './Graphics';
 import {loadFonts} from './Fonts';
 import {setLocale} from './i18n';
 import {theme, THEME_DEFAULT} from './theme';
@@ -24,6 +24,12 @@ export type Overlay =
   | {t: 'cta'; from: number; to: number; phrase: string; price?: string}
   | {t: 'continhas'; from: number; to: number; marks: {at: number; kind: 'x' | 'risco'; row: number}[]}
   | {t: 'code'; from: number; to: number; word: string; wrong: {idx: number; letter: string; fixAt: number}; at: number[]}
+  | {t: 'hpunch'; from: number; to: number; lines: string[]; at: number[]; emph: string[]; dim?: number}
+  | {t: 'hsticker'; from: number; to: number; items: {text: string; at: number; yellow?: boolean; size?: number; rot?: number}[]; dim?: number}
+  | {t: 'hcard'; from: number; to: number; label: string; q: string; qAt: number; emph: string[]}
+  | {t: 'htroca'; from: number; to: number; de: string; para: string; arrowAt: number; paraAt: number}
+  | {t: 'hcal'; from: number; to: number; mes: string; dia: string; label: string; labelAt: number}
+  | {t: 'hmarca'; from: number; to: number; lines: string[]; mark: string; markAt: number}
   | {t: 'hookk'; from: number; to: number; lines: string[]; times: number[]; emph: string[]; hl: string[]; hlTimes: number[]; dim?: number}
   | {t: 'etiqueta'; from: number; to: number; title: string; lines: string[]}
   | {t: 'whats'; from: number; to: number; header: string; msgs: {me?: boolean; text: string; at: number}[]}
@@ -58,6 +64,12 @@ export const Criativo: React.FC<{cfg: Config}> = ({cfg}) => {
       case 'op': return <OpCard chuteAt={rel(o, o.chuteAt)} certoAt={rel(o, o.certoAt)} />;
       case 'cta': return <CTA phrase={o.phrase} price={o.price} />;
       case 'continhas': return <Continhas marks={o.marks.map((m) => ({...m, at: rel(o, m.at)}))} />;
+      case 'hpunch': return <HookPunch lines={o.lines} emph={o.emph} dim={o.dim} at={o.at.map((x) => rel(o, x))} />;
+      case 'hsticker': return <HookSticker dim={o.dim} items={o.items.map((x) => ({...x, at: rel(o, x.at)}))} />;
+      case 'hcard': return <HookCard label={o.label} q={o.q} emph={o.emph} qAt={rel(o, o.qAt)} />;
+      case 'htroca': return <HookTroca de={o.de} para={o.para} arrowAt={rel(o, o.arrowAt)} paraAt={rel(o, o.paraAt)} />;
+      case 'hcal': return <HookCalendario mes={o.mes} dia={o.dia} label={o.label} labelAt={rel(o, o.labelAt)} />;
+      case 'hmarca': return <HookMarca lines={o.lines} mark={o.mark} markAt={rel(o, o.markAt)} />;
       case 'hookk': return <HookKinetic lines={o.lines} emph={o.emph} hl={o.hl} times={o.times.map((x) => x - o.from)} hlTimes={o.hlTimes.map((x) => x - o.from)} dimMax={o.dim} />;
       case 'etiqueta': return <Etiqueta title={o.title} lines={o.lines} />;
       case 'whats': return <WhatsCard header={o.header} msgs={o.msgs.map((m) => ({...m, at: rel(o, m.at)}))} />;
