@@ -27,4 +27,5 @@ Roteiro e direção visual: `criativos/2026-11-28-lote-1-final-dono.md` (só os 
 - NL02: conta "1 KIT · R$ 300 × 10 CLIENTES = R$ 3.000" com selo EXEMPLO (decisão do dono: 10 × 300, como no áudio).
 - NL05: o áudio não fala de custos → direção visual de custos ignorada (decisão do dono); na tela só "ATÉ R$ 3 MIL em um único dia".
 - Sem preço do produto na tela (nenhum áudio fala o preço).
+- **v2 (28/11, correção do dono):** ganchos refeitos, um design por vídeo e poucas palavras: NL01 modelo aprovado (cinético + caixa) · NL02 frase gigante "SEM UM REAL NO BOLSO?" · NL03 stickers "PERNIL?" · NL04 card com pergunta · NL05 ELOGIOS → R$ 3 MIL · NL06 calendário 25/DEZ + ALMOÇO · NL07 marca-texto em PAVÊ. Página atualizada.
 - Banco: Mixkit + Coverr, 25 clipes novos para reduzir repetição entre vídeos; marca "Ceia que Vende" das imagens do produto recortada/evitada.

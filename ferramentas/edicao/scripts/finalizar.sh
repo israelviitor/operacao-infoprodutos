@@ -12,6 +12,6 @@ echo "$OUT $(du -h "$OUT" | cut -f1) ${VB}k"
 I=$(ffmpeg -hide_banner -i "$OUT" -af ebur128 -f null - 2>&1 | grep -E '^\s+I:' | tail -1 | awk '{print $2}')
 G=$(python3 -c "g=-14-($I); print(round(g,2) if abs(g)>0.5 else 0)")
 if [ "$G" != "0" ]; then
-  ffmpeg -v error -y -i "$OUT" -c:v copy -af "volume=${G}dB,alimiter=limit=0.89" -c:a aac -b:a 160k -ar 48000 -movflags +faststart "${OUT%.mp4}.tmp.mp4" && mv "${OUT%.mp4}.tmp.mp4" "$OUT"
+  ffmpeg -v error -y -i "$OUT" -c:v copy -af "volume=${G}dB,alimiter=limit=0.89:level=disabled" -c:a aac -b:a 160k -ar 48000 -movflags +faststart "${OUT%.mp4}.tmp.mp4" && mv "${OUT%.mp4}.tmp.mp4" "$OUT"
   echo "ajuste de volume: ${G} dB (estava em ${I} LUFS)"
 fi

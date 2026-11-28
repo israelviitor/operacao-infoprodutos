@@ -52,6 +52,7 @@ Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ 
 Dono: colar `estrutura/pagina/prompt-chatgpt.md` no ChatGPT (com o zip) e configurar a Cakto pelo roteiro. Estrutura: produzir o entregável pela `ESPECIFICACAO.md` (Premium primeiro). Copy de Criativos pode começar (imagens em `estrutura/pagina/img/`).
 
 ## Histórico (mais recente em cima)
+- [2026-11-28] Edição: ganchos de NL02–NL07 refeitos com designs variados (correção do dono); página atualizada.
 - [2026-11-28] Edição: NL01–NL07 renderizados e entregues na página de download (abertura com som variado, NL02 10 × R$ 300, NL05 sem custos).
 - [2026-11-28] Edição: áudios C01–C07 ligados aos vídeos NL01–NL07; teste de estilo do NL01 entregue.
 - [2026-11-28] Dono: copy final dos 7 vídeos e 3 imagens ("Natal Lucrativo"); áudios no Drive; Edição só nos vídeos.
