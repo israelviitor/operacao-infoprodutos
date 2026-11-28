@@ -18,3 +18,4 @@ Roteiro e direção visual: `criativos/2026-11-28-lote-1-final-dono.md` (só os 
 ## Vídeos
 | Data | Vídeo | Versão | Status | Arquivo |
 |---|---|---|---|---|
+| 2026-11-28 | NL01 — teste de estilo (0–20 s) | teste | 🔵 aguardando aprovação do dono | `edicao/videos/NL01-teste-estilo.mp4` |

@@ -1,6 +1,6 @@
 import {AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {theme} from './theme';
-import {t, brandImg, brandName} from './i18n';
+import {t, brandImg, brandName, brandTags} from './i18n';
 
 const font = {fontFamily: theme.font, fontWeight: 900} as const;
 const useSpring = (delay = 0, damping = 12) => {
@@ -69,12 +69,18 @@ export const BrandReveal: React.FC<{dur: number}> = ({dur}) => {
   const t = useSpring(6, 12);
   const kb = interpolate(f, [0, dur], [1, 1.06]);
   return (
-    <AbsoluteFill style={{background: `radial-gradient(circle at 50% 40%, #2B3A86 0%, ${theme.navy} 55%, ${theme.navyDark} 100%)`, alignItems: 'center'}}>
+    <AbsoluteFill style={{background: `radial-gradient(circle at 50% 40%, ${theme.navyLight ?? theme.navy} 0%, ${theme.navy} 55%, ${theme.navyDark} 100%)`, alignItems: 'center'}}>
       <div style={{marginTop: 230, transform: `scale(${t})`, ...font, fontSize: 96, color: theme.white, textAlign: 'center', lineHeight: 1}}>
         {brandName()[0]}<br />
         <span style={{color: theme.yellow}}>{brandName()[1]}</span>
       </div>
-      <Img src={staticFile(brandImg())} style={{width: 880, marginTop: 50, borderRadius: 24, transform: `scale(${a * kb}) rotate(${(1 - a) * -8}deg)`, boxShadow: '0 40px 90px rgba(0,0,0,.6)'}} />
+      {brandImg() ? (
+        <Img src={staticFile(brandImg())} style={{width: 880, marginTop: 50, borderRadius: 24, transform: `scale(${a * kb}) rotate(${(1 - a) * -8}deg)`, boxShadow: '0 40px 90px rgba(0,0,0,.6)'}} />
+      ) : (
+        <div style={{marginTop: 70, display: 'flex', flexDirection: 'column', gap: 26, alignItems: 'center', transform: `scale(${a * kb})`}}>
+          {brandTags().map((tg, i) => <div key={i} style={{...font, fontSize: 64, color: theme.navyDark, background: i % 2 ? theme.white : theme.yellow, padding: '16px 44px', borderRadius: 22, transform: `rotate(${i % 2 ? 2 : -2}deg)`, boxShadow: '0 12px 0 rgba(0,0,0,.3)'}}>{tg}</div>)}
+        </div>
+      )}
     </AbsoluteFill>
   );
 };
@@ -232,14 +238,20 @@ export const CTA: React.FC<{phrase: string; price?: string}> = ({phrase, price})
   const shine = ((f * 22) % 1400) - 400;
   const arrow = Math.abs(Math.sin(f / 6)) * 30;
   return (
-    <AbsoluteFill style={{background: `radial-gradient(circle at 50% 35%, #2B3A86 0%, ${theme.navy} 55%, ${theme.navyDark} 100%)`, alignItems: 'center'}}>
+    <AbsoluteFill style={{background: `radial-gradient(circle at 50% 35%, ${theme.navyLight ?? theme.navy} 0%, ${theme.navy} 55%, ${theme.navyDark} 100%)`, alignItems: 'center'}}>
       <div style={{marginTop: 210, display: 'flex', alignItems: 'center', gap: 18, transform: `scale(${a})`}}>
         <Lupa size={100} />
         <div style={{...font, fontSize: 76, color: theme.white, lineHeight: 0.95}}>
           {brandName()[0]}<br /><span style={{color: theme.yellow}}>{brandName()[1]}</span>
         </div>
       </div>
-      <Img src={staticFile(brandImg())} style={{width: 560, marginTop: 34, borderRadius: 20, transform: `scale(${a})`, boxShadow: '0 30px 70px rgba(0,0,0,.6)'}} />
+      {brandImg() ? (
+        <Img src={staticFile(brandImg())} style={{width: 560, marginTop: 34, borderRadius: 20, transform: `scale(${a})`, boxShadow: '0 30px 70px rgba(0,0,0,.6)'}} />
+      ) : (
+        <div style={{marginTop: 40, display: 'flex', flexDirection: 'column', gap: 18, alignItems: 'center', transform: `scale(${a})`}}>
+          {brandTags().map((tg, i) => <div key={i} style={{...font, fontSize: 52, color: theme.navyDark, background: i % 2 ? theme.white : theme.yellow, padding: '12px 36px', borderRadius: 18}}>{tg}</div>)}
+        </div>
+      )}
       <div style={{marginTop: 34, ...font, fontSize: 66, color: theme.white, textAlign: 'center', padding: '0 60px', transform: `scale(${b})`}}>{phrase}</div>
       {price && <div style={{marginTop: 10, ...font, fontSize: 120, color: theme.yellow, transform: `scale(${b})`, lineHeight: 1.05}}>{price}</div>}
       <div style={{marginTop: 26, position: 'relative', overflow: 'hidden', transform: `scale(${b * pulse})`, background: theme.yellow, color: theme.navyDark, ...font, fontSize: 58, whiteSpace: 'nowrap', padding: '24px 64px', borderRadius: 999, boxShadow: `0 0 ${40 + 20 * Math.sin(f / 5)}px rgba(255,200,30,.7)`}}>
@@ -366,10 +378,10 @@ export const BarModel: React.FC<{total: string; parts: {label: string; w: number
 
 // Gancho "cinético": cada palavra entra quando é falada (pop), palavras fortes em amarelo,
 // fundo escurecido e caixa de destaque que entra com tremor e se preenche palavra a palavra.
-export const HookKinetic: React.FC<{lines: string[]; times: number[]; emph: string[]; hl: string[]; hlTimes: number[]}> = ({lines, times, emph, hl, hlTimes}) => {
+export const HookKinetic: React.FC<{lines: string[]; times: number[]; emph: string[]; hl: string[]; hlTimes: number[]; dimMax?: number}> = ({lines, times, emph, hl, hlTimes, dimMax = 0.5}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
-  const dim = interpolate(f, [0, 6], [0, 0.5], {extrapolateRight: 'clamp'});
+  const dim = interpolate(f, [0, 6], [0, dimMax], {extrapolateRight: 'clamp'});
   const size = Math.min(150, ...lines.map((l) => Math.floor(1000 / (l.length * 0.7))));
   const hlSize = Math.min(92, ...hl.map((l) => Math.floor(760 / (l.length * 0.72))));
   let k = 0;
@@ -409,5 +421,46 @@ export const HookKinetic: React.FC<{lines: string[]; times: number[]; emph: stri
         )}
       </AbsoluteFill>
     </>
+  );
+};
+
+// Etiqueta de encomenda (papel kraft com barbante)
+export const Etiqueta: React.FC<{title: string; lines: string[]}> = ({title, lines}) => {
+  const a = useSpring(0, 9);
+  const f = useCurrentFrame();
+  const sway = Math.sin(f / 10) * 2;
+  return (
+    <AbsoluteFill style={{justifyContent: 'center', alignItems: 'center'}}>
+      <div style={{marginTop: -260, position: 'relative', transform: `scale(${a}) rotate(${-5 + sway}deg)`, transformOrigin: '50% -40px'}}>
+        <div style={{position: 'absolute', left: '50%', top: -120, width: 6, height: 120, background: '#C0392B', marginLeft: -3}} />
+        <div style={{width: 720, background: '#D9B98C', borderRadius: 30, padding: '70px 50px 46px', boxShadow: '0 30px 70px rgba(0,0,0,.55)', border: '6px dashed rgba(90,60,30,.45)', textAlign: 'center', position: 'relative'}}>
+          <div style={{position: 'absolute', top: 18, left: '50%', marginLeft: -26, width: 52, height: 52, borderRadius: 99, background: '#F3E6D0', border: '6px solid #8C6A3F'}} />
+          <div style={{...font, fontSize: 70, color: '#7A1F1A', letterSpacing: 2}}>{title}</div>
+          {lines.map((l, i) => <div key={i} style={{...font, fontWeight: 800, fontSize: 50, color: '#3A2A18', marginTop: 14}}>{l}</div>)}
+        </div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+// Conversa de WhatsApp (mensagens entram uma a uma)
+export const WhatsCard: React.FC<{header: string; msgs: {me?: boolean; text: string; at: number}[]}> = ({header, msgs}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const a = useSpring(0, 12);
+  return (
+    <AbsoluteFill style={{justifyContent: 'flex-start', alignItems: 'center', paddingTop: 300}}>
+      <div style={{width: 860, borderRadius: 40, overflow: 'hidden', background: '#ECE5DD', boxShadow: '0 30px 80px rgba(0,0,0,.55)', transform: `scale(${a})`}}>
+        <div style={{background: '#075E54', color: '#fff', ...font, fontWeight: 800, fontSize: 46, padding: '26px 36px'}}>{header}</div>
+        <div style={{padding: '26px 28px 34px', display: 'flex', flexDirection: 'column', gap: 18, minHeight: 200}}>
+          {msgs.map((m, i) => {
+            const s = spring({frame: f - m.at, fps, config: {damping: 12, stiffness: 220}});
+            return f >= m.at ? (
+              <div key={i} style={{alignSelf: m.me ? 'flex-end' : 'flex-start', maxWidth: 680, background: m.me ? '#DCF8C6' : '#fff', borderRadius: 22, padding: '16px 24px', fontFamily: theme.font, fontWeight: 800, fontSize: 42, color: '#1B1B1B', lineHeight: 1.25, transform: `scale(${s})`, transformOrigin: m.me ? '100% 100%' : '0% 100%', boxShadow: '0 3px 0 rgba(0,0,0,.12)'}}>{m.text}</div>
+            ) : null;
+          })}
+        </div>
+      </div>
+    </AbsoluteFill>
   );
 };

@@ -5,4 +5,7 @@ export const theme = {
   cream: '#FFF6DF',
   white: '#FFFFFF',
   font: 'Montserrat',
+  navyLight: '#2B3A86' as string | undefined,
 };
+
+export const THEME_DEFAULT = {...theme};

@@ -2,6 +2,7 @@ import {Composition} from 'remotion';
 import {Criativo} from './Criativo';
 import * as V from './videos';
 import * as M from './mm';
+import * as N from './nl';
 const list = {C01: V.C01, C02: V.C02, C03: V.C03, C04: V.C04, C05: V.C05, C04H2: V.C04H2, C04H3: V.C04H3, C02H2: V.C02H2, C04H4: V.C04H4, C05H2: V.C05H2, C06: V.C06, C07: V.C07};
 export const Root: React.FC = () => (
   <>
@@ -10,6 +11,10 @@ export const Root: React.FC = () => (
     ))}
     <Composition id="MM01-teste" component={Criativo as any} durationInFrames={Math.round(20.4 * 30)} fps={30} width={1080} height={1920} defaultProps={{cfg: M.MM01}} />
     {Object.entries({MM01: M.MM01, MM02: M.MM02, MM03: M.MM03, MM04: M.MM04, MM05: M.MM05, MM06: M.MM06, MM07: M.MM07}).map(([id, cfg]) => (
+      <Composition key={id} id={id} component={Criativo as any} durationInFrames={Math.round(cfg.dur * 30)} fps={30} width={1080} height={1920} defaultProps={{cfg}} />
+    ))}
+    <Composition id="NL01-teste" component={Criativo as any} durationInFrames={Math.round(19.64 * 30)} fps={30} width={1080} height={1920} defaultProps={{cfg: N.NL01}} />
+    {Object.entries({NL01: N.NL01}).map(([id, cfg]) => (
       <Composition key={id} id={id} component={Criativo as any} durationInFrames={Math.round(cfg.dur * 30)} fps={30} width={1080} height={1920} defaultProps={{cfg}} />
     ))}
   </>
