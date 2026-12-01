@@ -5,6 +5,7 @@
 |---|---|
 | Pesquisar um nicho / achar produto / montar dossiê | `/diretor-mineracao <produto ou nicho>` |
 | Comparar ofertas e escolher o que modelar | `/diretor-mineracao avaliar e modelar as ofertas 8, 11 e 12 de 26/10` |
+| Garimpo de demanda escondida (ângulo vencedor) da oferta escolhida | `/garimpo oferta 7` (sessão Mineração) |
 | Promessa, copy da página de vendas, roteiro de VSL | `/diretor-copy-oferta <produto>` (sessão Copy) |
 | Traduzir para o idioma-alvo (só a versão aprovada em PT) | `/diretor-traducao <produto>, <peça>, <idioma-país>` (sessão Tradução) |
 | Criar roteiros de criativos | `/diretor-copy-criativos <produto>, <quantidade/formato>` |
