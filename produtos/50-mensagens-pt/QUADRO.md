@@ -46,6 +46,7 @@ Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ 
 O dono decide preço, gateway e bump. Depois: `/diretor-copy-oferta` (sessão Copy) e `/diretor-estrutura` (sessão Estrutura).
 
 ## Histórico (mais recente em cima)
+- [2026-12-02] Tradução: revisão de naturalidade PT-PT da LP (9 trocas, incluindo R$ → €) → `traducao/pt-PT/revisao-naturalidade-lp-2026-12-02.md`, com comando para o ChatGPT.
 - [2026-12-02] Dono: página no ar (PT-PT, adaptada da original); aprovou MB Way e bump no lugar da consulta; recusou garantia de 30 dias.
 - [2026-12-02] Dono: preço € 12,90 / € 19,90.
 - [2026-12-02] Mineração: dossiê criado e revisado pelo comitê (funil original, avatar PT, mercado PT, mecanismo).
