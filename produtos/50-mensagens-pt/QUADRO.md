@@ -12,6 +12,8 @@ Mineração (dossiê pronto) → aguardando as decisões do dono → Copy de Ofe
 ## Decisões do dono (valem para todas as áreas)
 - [2026-12-02] Modelar a "50 Mensagens Prontas" (Antonella) para **Portugal**, **sem mudar o produto**: adaptar só a linguagem, o preço em euro, as referências e as objeções do público português.
 - [2026-12-02] **Preço: Básico € 12,90 · Plus € 19,90** (pagamento único).
+- [2026-12-02] **Página montada pelo dono:** https://mensagenssecretas.vercel.app — texto copiado e adaptado da original, **já em PT-PT**.
+- [2026-12-02] Melhorias aprovadas: **gateway com MB Way (e Multibanco)** e **order bump no lugar da consulta**. **Garantia de 30 dias: não aprovada** (fica a da original / mínimo legal de 14 dias para conteúdo digital, conforme o checkout).
 - [2026-12-02] Toda a operação escreve em PT-BR. A versão em português de Portugal fica com a Tradução, na montagem final.
 
 ## Status por área
@@ -31,7 +33,7 @@ Mineração (dossiê pronto) → aguardando as decisões do dono → Copy de Ofe
 Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ pronto · ⛔ travado
 
 ## Pedidos entre áreas (abertos)
-- [ ] [2026-12-02] **De** Mineração **para** dono: aprovar as melhorias que faltam: gateway com MB Way, bump no lugar da consulta e garantia de 30 dias (o preço já foi decidido).
+- [x] [2026-12-02] **De** Mineração **para** dono: aprovar as melhorias que faltam → MB Way e bump aprovados; garantia de 30 dias não.
 - [ ] [2026-12-02] **De** Mineração **para** Copy de Oferta: promessa e página a partir do `dossie.md` (mecanismo "Ciclo Cobra-Foge" → "Mensagens de Porta Aberta"; objeção nº 1: "não vou correr atrás").
 - [ ] [2026-12-02] **De** Mineração **para** Estrutura:
   - entregável igual ao original: 50 mensagens em 8 categorias + bônus do Plus;
@@ -44,6 +46,7 @@ Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ 
 O dono decide preço, gateway e bump. Depois: `/diretor-copy-oferta` (sessão Copy) e `/diretor-estrutura` (sessão Estrutura).
 
 ## Histórico (mais recente em cima)
+- [2026-12-02] Dono: página no ar (PT-PT, adaptada da original); aprovou MB Way e bump no lugar da consulta; recusou garantia de 30 dias.
 - [2026-12-02] Dono: preço € 12,90 / € 19,90.
 - [2026-12-02] Mineração: dossiê criado e revisado pelo comitê (funil original, avatar PT, mercado PT, mecanismo).
 - [2026-12-01] Mineração: concorrência PT (coleta logada) e garimpo.
