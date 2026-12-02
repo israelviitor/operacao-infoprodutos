@@ -1,7 +1,7 @@
 # Persona-expert — 50 Mensagens Prontas (Portugal)
 
 > Pedido do dono em 2026-12-02. Escrito em PT-BR; a versão PT-PT fica com a Tradução.
-> **Status:** aguardando o dono escolher o nome. Depois da escolha, registrar no QUADRO.
+> **Status:** o dono escolheu **Marta Leal** em 2026-12-02 (registrado no QUADRO). Falta conferir o arroba com a conta logada.
 > **Conflito resolvido pelo pedido do dono:** o dossiê §7 e a Análise proibiam "persona de especialista inventada". O dono pediu a persona, e isso vale como decisão nova. A persona continua sem título profissional, sem credencial, sem resultado inventado e sem depoimento (ver "Limites").
 
 ## Perfil
@@ -11,11 +11,11 @@
 ## 5 nomes (pesquisa de 2026-12-02)
 | # | Nome | Homónimas achadas em PT | Arroba a conferir (logado) | Risco |
 |---|---|---|---|---|
-| 1 | **Filipa Antunes** ★ recomendado | Só académicas (Lusófona, Católica Porto, UMinho). Nenhuma coach, psicóloga ou figura pública. | @filipa.antunes · @filipaantunes · @asmensagensdafilipa | Baixo |
+| 1 | **Filipa Antunes** (era a recomendação do time) | Só académicas (Lusófona, Católica Porto, UMinho). Nenhuma coach, psicóloga ou figura pública. | @filipa.antunes · @filipaantunes · @asmensagensdafilipa | Baixo |
 | 2 | **Inês Valente** | Uma futebolista (Leixões SC), uma media planner e uma investigadora. Nenhuma na área. | @ines.valente · @inesvalente.pt | Baixo (a futebolista divide resultados de busca) |
 | 3 | **Rita Brandão** | Nenhum homónimo relevante. | @rita.brandao · @ritabrandao.pt | Baixo |
 | 4 | **Mafalda Simões** | Uma designer de moda (Coimbra). Nenhuma na área. | @mafalda.simoes · @mafaldasimoes.pt | Baixo |
-| 5 | **Marta Leal** | Nada em Portugal; uma psicóloga no Brasil (anos 90). | @marta.leal · @martaleal.pt | Baixo (o nome soa menos marcadamente português) |
+| 5 | **Marta Leal** ✅ ESCOLHIDO PELO DONO | Nada em Portugal; uma psicóloga no Brasil (anos 90). | @marta.leal · @martaleal.pt | Baixo (o nome soa menos marcadamente português) |
 
 - **Descartados:**
   - Vera Teixeira: psicóloga clínica ativa, com atendimento online.
@@ -33,7 +33,7 @@
   - **Antes de publicar, o dono confere os arrobas no app logado** e faz uma busca rápida no site da OPP.
 
 ## História (vale para qualquer um dos 5 nomes)
-Aos 33, a Filipa namorava um rapaz que, de um dia para o outro, começou a responder seco. Ela fazia o que quase todas fazem: "Está tudo bem?", "Porque não respondes?", três mensagens seguidas. Quanto mais ela perguntava, mais ele demorava, até que desapareceu.
+Aos 33, a Marta namorava um rapaz que, de um dia para o outro, começou a responder seco. Ela fazia o que quase todas fazem: "Está tudo bem?", "Porque não respondes?", três mensagens seguidas. Quanto mais ela perguntava, mais ele demorava, até que desapareceu.
 
 Anos depois, viu a mesma cena acontecer com as amigas, uma atrás da outra: o print da conversa no grupo, o "o que é que eu lhe respondo?", o visto sem resposta. Começou a reparar num padrão. As mensagens que cobravam afastavam. As que eram leves, que despertavam curiosidade e deixavam a porta aberta, eram as que tinham resposta.
 
