@@ -30,7 +30,7 @@
 - Preços reais de mercado: kit ceia R$ 179–479,90 (padaria Natal/RN 2025); R$ 299 p/ 6–8 pessoas = R$ 37,38/pessoa (Recife); chester ~3,5 kg vendido R$ 300–360; tender caseiro com farofa R$ 350; salpicão R$ 50–85/kg; rabanada R$ 52,90–74/kg; ceia pronta de mercado/restaurante R$ 219–1.860.
 - Custos (dez/2025): chester ~R$ 34/kg, peru ~R$ 32/kg, pernil R$ 18–40/kg, tender R$ 54–80/kg; bacalhau +23% a +84% (evitar).
 - Conta-exemplo (ticket e margem com fonte; volume [VALIDAR]), **antes de gás, embalagem e entrega**: iniciante com limite de pedidos — 8 a 10 kits × R$ 299 = R$ 2.392–2.990 de faturamento → lucro bruto ~R$ 1.400–2.000; quem já vende — 20 kits = R$ 5.980 → ~R$ 3.600–4.000. O sinal de 50% paga as compras. Kits com pernil cabem melhor na margem que com chester inteiro.
-- Autoridade: sem expert; persona sem título profissional.
+- Autoridade: sem expert real; persona-expert criada é permitida (regra geral de 2026-12-02).
 - Fontes completas: `pesquisa/2026-11-26-mecanismo-numeros.md`.
 
 ## 5. Oferta (sugestão para Copy/Estrutura)
@@ -52,7 +52,6 @@
 ## 7. Restrições
 - Promessa de renda: pode ser agressiva (regra de compliance 2026-11-17), mostrando a conta; não prometer na página fichas ou bônus que a Estrutura não vá entregar.
 - Vigilância sanitária depende do município (em SP capital o MEI é dispensado de licença mas faz cadastro — https://capital.sp.gov.br/documents/d/saude/perguntas-frequentes-pdf; Sebrae-MG exige boas práticas) — mencionar no produto; **não afirmar "MEI não precisa de licença"** sem fonte do município.
-- Sem "chef"/"nutricionista" falsos; persona comum.
 - Tom: próximo, de cozinha de casa, direto, com números.
 
 ## Histórico

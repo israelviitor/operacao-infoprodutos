@@ -71,7 +71,7 @@ Versão curta (para o anúncio e o topo da página): *"Seu aluno faz a conta, ma
 - Nada de "detetive", "Arquivo Secreto" ou "Caso Aberto" como nome/marca; nenhum personagem licenciado.
 - Nada que prometa nota ou meta no Saeb/Ideb ("sua turma vai bater a meta"). Usar "praticar os conteúdos que o Saeb cobra".
 - Sem logos ou selos de MEC/Inep/BNCC/Saeb. "Alinhado à BNCC" só com o índice por habilidade pronto.
-- Sem depoimentos, número de compradores ou avaliações que não sejam reais; sem persona com título falso.
+- Sem depoimentos, número de compradores ou avaliações que não sejam reais.
 - Não falar mal da turma nem da professora ("turma fraca", "você não sabe ensinar").
 - Âncora "de/por" e cronômetro só se forem reais. Bumps sempre desmarcados.
 - **Nada de anúncio antes de o lote 1 estar pronto** (missões, 3 níveis e gabarito; CDC arts. 30 e 35).

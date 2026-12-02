@@ -47,7 +47,7 @@
 
 ## 4. Provas
 - **Depoimentos / resultados:** NENHUM ainda. Produto novo → não usar depoimentos inventados (os concorrentes usam relatos com nome/cidade não verificáveis — não copiar). Plano: aplicar com 3–5 professoras conhecidas e coletar fotos/prints reais antes de escalar [VALIDAR].
-- **Autoridade:** não há expert; não criar persona com título ("Dra.", "Profª") falso. Autoridade vem de **BNCC + Saeb + pesquisas** e, se houver, de uma professora real que revise o material [VALIDAR: dono tem alguém?].
+- **Autoridade:** não há expert; persona-expert criada é permitida (regra geral de 2026-12-02). Autoridade vem de **BNCC + Saeb + pesquisas** e, se houver, de uma professora real que revise o material [VALIDAR: dono tem alguém?].
 - **Dados (com link — conferir no original antes de usar em anúncio):**
   - Saeb 2025: 50,6% do 5º ano com aprendizagem adequada em matemática → "1 em cada 2 alunos do 5º ano ainda não aprende o esperado em matemática" (recorte total x rede pública [VALIDAR]). https://todospelaeducacao.org.br/wordpress/wp-content/uploads/2026/08/estudo-evolucao-dos-niveis-de-aprendizagem-na-educacao-basica-2025-todos-pela-educacao.pdf
   - Saeb 2023: 43,5%. https://www.brasildefato.com.br/2025/04/28/aprendizagem-na-educacao-basica-ainda-nao-retomou-niveis-pre-pandemia/
@@ -96,7 +96,6 @@
   - Order bumps sempre desmarcados no checkout (CDC art. 39).
   - Não prometer nota/resultado no Saeb ("sua turma vai bater a meta", "garanta o Ideb"). Usar "revisar/praticar os conteúdos que o Saeb cobra".
   - Não usar depoimentos, número de compradores ("+2.400 professores") nem avaliação ("⭐ 4,9") que não sejam reais.
-  - Não criar persona com título falso (Dra./Profª inventada).
   - Não falar mal dos alunos nem da professora ("sua turma é fraca", "você não sabe ensinar").
   - Âncora "de/por" e cronômetro só se forem reais (lição do Decodifica: risco Meta/CDC).
   - Não usar personagens/marcas licenciados (Sherlock de série, desenhos) nem a palavra "detetive" como marca.

@@ -46,7 +46,7 @@
 
 ## 4. Provas
 - **Depoimentos:** nenhum nosso. Os da página original são de outro produto ("Método Mulher Magnética") e não podem ser usados.
-- **Autoridade:** nenhum expert real. Usar dados e estudos, não persona inventada. A frase atribuída a Gottman na página original não tem fonte: não reaproveitar.
+- **Autoridade:** nenhum expert real; o dono decidiu criar uma persona-expert (regra geral de 2026-12-02). A frase atribuída a Gottman na página original não tem fonte: não reaproveitar.
 - **Dados:** meta-análise Schrodt 2014; Christensen (UCLA); Steindl 2015 (reatância); Gottman (stonewalling); Loewenstein 1994; em Portugal, CNN Portugal 2023 (o ghosting aumenta "cada vez mais") e o estudo do ISPA (ghosting ligado a ansiedade e stress). Links em `pesquisa/2026-12-02-mecanismo.md`.
 - **Prova de mercado:** a oferta original roda com 100 anúncios no Brasil há mais de 100 dias.
 
@@ -94,7 +94,6 @@
 ## 7. Restrições
 - **Proibido (afirma o que não temos):**
   - depoimentos, números de compradoras ("+2.800") ou notas;
-  - persona de especialista inventada;
   - frase de Gottman sem fonte;
   - data de validade de bônus que se renova todo dia;
   - "comprovado pela ciência".
