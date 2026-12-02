@@ -28,11 +28,12 @@ Mineração (dossiê pronto) → aguardando as decisões do dono → Copy de Ofe
 | Tradução (PT-PT) | ⬜ | — | — |
 | Edição | ⬜ | — | — |
 | Tráfego | ⬜ | `trafego/` | — |
-| Análise | ⬜ | `analises/` | — |
+| Análise | ✅ auditoria da página no ar (12 correções; 4 bloqueios) | `analises/2026-12-02-analise.md` | 2026-12-02 |
 
 Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ pronto · ⛔ travado
 
 ## Pedidos entre áreas (abertos)
+- [ ] [2026-12-02] **De** Análise **para** dono/Estrutura: correções da página no ar (`analises/2026-12-02-analise.md`). Bloqueios: (1) checkout (botões desativados); (2) preços ainda em R$ e com "de" (R$ 147/97, 47/27) → € 19,90 / € 12,90 sem "de"; (3) tirar os 6 depoimentos do Brasil/"Método Mulher Magnética", o "+2.800" e o "4,9/5"; (4) tirar "bónus até 01/12/26" (já vencida). Depois: imagens (0 hoje), 1º botão na dobra, "14 bónus", garantia de 14 dias nos 2 pacotes, "[Nome da autora]", citação do Gottman, "oferta por tempo limitado", rodapé (responsável/NIF, termos, privacidade, cookies, aviso da Meta, livre resolução de 14 dias, IVA incluído).
 - [x] [2026-12-02] **De** Mineração **para** dono: aprovar as melhorias que faltam → MB Way e bump aprovados; garantia de 30 dias não.
 - [ ] [2026-12-02] **De** Mineração **para** Copy de Oferta: promessa e página a partir do `dossie.md` (mecanismo "Ciclo Cobra-Foge" → "Mensagens de Porta Aberta"; objeção nº 1: "não vou correr atrás").
 - [ ] [2026-12-02] **De** Mineração **para** Estrutura:
@@ -46,6 +47,7 @@ Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ 
 O dono decide preço, gateway e bump. Depois: `/diretor-copy-oferta` (sessão Copy) e `/diretor-estrutura` (sessão Estrutura).
 
 ## Histórico (mais recente em cima)
+- [2026-12-02] Análise: página PT-PT fiel à original e bem adaptada no texto, mas com preços em R$, depoimentos do Brasil, data de bónus vencida, 0 imagens, garantia em 3 versões e checkout desativado.
 - [2026-12-02] Tradução: revisão de naturalidade PT-PT da LP (9 trocas, incluindo R$ → €) → `traducao/pt-PT/revisao-naturalidade-lp-2026-12-02.md`, com comando para o ChatGPT.
 - [2026-12-02] Dono: página no ar (PT-PT, adaptada da original); aprovou MB Way e bump no lugar da consulta; recusou garantia de 30 dias.
 - [2026-12-02] Dono: preço € 12,90 / € 19,90.
