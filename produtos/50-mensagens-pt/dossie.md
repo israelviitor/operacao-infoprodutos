@@ -15,7 +15,7 @@
 ## 1. Produto
 - **Nome / formato:** "50 Mensagens Prontas", um guia digital (PDF/área de membros) com 50 mensagens para copiar e colar, divididas em 8 categorias. O nome em PT-PT fica com a Copy e a Tradução.
 - **Nicho e sub-nicho:** relacionamento → mulheres cujo homem esfriou, sumiu ou não responde (namorado, "curte", amigo colorido, ex ou marido).
-- **Preço proposto:** Básico **€ 9,90** · Plus **€ 19,90** [VALIDAR em teste; nenhum concorrente em Portugal mostra preço; referências: Gumroad US$ 2–10 [VALIDAR], His Secret Obsession US$ 49]. Original: Básico R$ 27 · Plus R$ 97 ("de R$ 147"). Pagamento único.
+- **Preço (decisão do dono, 02/12):** Básico **€ 12,90** · Plus **€ 19,90** [VALIDAR em teste; nenhum concorrente em Portugal mostra preço; referências: Gumroad US$ 2–10 [VALIDAR], His Secret Obsession US$ 49]. Original: Básico R$ 27 · Plus R$ 97 ("de R$ 147"). Pagamento único.
 - **Promessa principal (de partida, para a Copy refinar):** "Ele esfriou, sumiu ou te deixou no visto? Essas 50 mensagens fazem ele voltar a te procurar, sem você parecer desesperada."
 
 ## 2. Avatar
@@ -62,7 +62,7 @@
   8. mensagens de poder.
   Copiar e colar no WhatsApp ou no Instagram.
 - **Entrega (como na original):** por e-mail, com opção pelo WhatsApp.
-- **Básico (€ 9,90; original R$ 27):** só as 50 mensagens.
+- **Básico (€ 12,90; original R$ 27):** só as 50 mensagens.
 - **Plus (€ 19,90; original R$ 97, "de R$ 147"):** as 50 mensagens mais os 15 bônus da original:
   - Guia de Emergência (o que mandar em cada situação);
   - Fórmula do Controle Emocional;
@@ -110,7 +110,7 @@
 - **Tom de voz:** amiga franca e sem drama, leve e com humor; em PT-PT usa o "tu" informal (decisão da Tradução). Nunca culpar a mulher. A promessa é "ele vem até você", nunca "insista".
 
 ## Melhorias sugeridas (para o dono aprovar)
-1. **Preço:** Básico € 9,90 e Plus € 19,90, sem preço "de" inventado. Hipótese de teste: € 7,90 × € 14,90.
+1. **Preço:** ~~Básico € 9,90 e Plus € 19,90~~ → **decidido pelo dono: € 12,90 e € 19,90** (02/12). Sem preço "de" inventado.
 2. **Gateway com MB Way e Multibanco** (o MB Way é o meio mais usado nas compras online em Portugal):
    - **Hotmart:** documenta MB Way e Multibanco;
    - **Kiwify:** vende em EUR, mas só com cartão e Apple Pay;
@@ -125,4 +125,5 @@
 6. **Criativos:** testar os 3 recortes do garimpo como ângulos (voltou a dar sinal · está com outra · pai do meu filho), além do ângulo original.
 
 ## Histórico
+- [2026-12-02] Dono decidiu o preço: Básico € 12,90 · Plus € 19,90.
 - [2026-12-02] Criado pela Mineração a partir do funil original, do garimpo e de 3 frentes de pesquisa (avatar PT, mercado PT, mecanismo).

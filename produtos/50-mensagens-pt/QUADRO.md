@@ -4,13 +4,14 @@
 > O dossiê (`dossie.md`) diz O QUE é o produto. Este quadro diz EM QUE PÉ está e QUEM faz o quê agora.
 
 ## Em uma linha
-Guia digital com 50 mensagens prontas para mulheres em Portugal cujo homem esfriou ou sumiu. É uma modelagem da oferta brasileira da Antonella Roweder. Preço proposto: Básico € 9,90 e Plus € 19,90 [aguardando o dono].
+Guia digital com 50 mensagens prontas para mulheres em Portugal cujo homem esfriou ou sumiu. É uma modelagem da oferta brasileira da Antonella Roweder. Básico € 12,90 · Plus € 19,90.
 
 ## Fase atual
 Mineração (dossiê pronto) → aguardando as decisões do dono → Copy de Oferta + Estrutura.
 
 ## Decisões do dono (valem para todas as áreas)
 - [2026-12-02] Modelar a "50 Mensagens Prontas" (Antonella) para **Portugal**, **sem mudar o produto**: adaptar só a linguagem, o preço em euro, as referências e as objeções do público português.
+- [2026-12-02] **Preço: Básico € 12,90 · Plus € 19,90** (pagamento único).
 - [2026-12-02] Toda a operação escreve em PT-BR. A versão em português de Portugal fica com a Tradução, na montagem final.
 
 ## Status por área
@@ -30,7 +31,7 @@ Mineração (dossiê pronto) → aguardando as decisões do dono → Copy de Ofe
 Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ pronto · ⛔ travado
 
 ## Pedidos entre áreas (abertos)
-- [ ] [2026-12-02] **De** Mineração **para** dono: aprovar as melhorias do dossiê (preço, gateway com MB Way, bump no lugar da consulta, garantia de 30 dias).
+- [ ] [2026-12-02] **De** Mineração **para** dono: aprovar as melhorias que faltam: gateway com MB Way, bump no lugar da consulta e garantia de 30 dias (o preço já foi decidido).
 - [ ] [2026-12-02] **De** Mineração **para** Copy de Oferta: promessa e página a partir do `dossie.md` (mecanismo "Ciclo Cobra-Foge" → "Mensagens de Porta Aberta"; objeção nº 1: "não vou correr atrás").
 - [ ] [2026-12-02] **De** Mineração **para** Estrutura:
   - entregável igual ao original: 50 mensagens em 8 categorias + bônus do Plus;
@@ -43,5 +44,6 @@ Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ 
 O dono decide preço, gateway e bump. Depois: `/diretor-copy-oferta` (sessão Copy) e `/diretor-estrutura` (sessão Estrutura).
 
 ## Histórico (mais recente em cima)
+- [2026-12-02] Dono: preço € 12,90 / € 19,90.
 - [2026-12-02] Mineração: dossiê criado e revisado pelo comitê (funil original, avatar PT, mercado PT, mecanismo).
 - [2026-12-01] Mineração: concorrência PT (coleta logada) e garimpo.
