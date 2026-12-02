@@ -50,6 +50,7 @@ Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ 
 O dono decide preço, gateway e bump. Depois: `/diretor-copy-oferta` (sessão Copy) e `/diretor-estrutura` (sessão Estrutura).
 
 ## Histórico (mais recente em cima)
+- [2026-12-02] Copy de Oferta: prompt de aparência da Marta Leal para o ChatGPT (rosto por IA, decisão do dono) → `copy/PERSONA.md`.
 - [2026-12-02] Dono escolheu a persona: **Marta Leal**.
 - [2026-12-02] Copy de Oferta: persona-expert com 5 nomes conferidos no Google (arroba não verificável daqui) e história sem título profissional → `copy/PERSONA.md`.
 - [2026-12-02] Dono: garantia de 15 dias nos dois pacotes; comando para o ChatGPT trocar as 8 menções da página.

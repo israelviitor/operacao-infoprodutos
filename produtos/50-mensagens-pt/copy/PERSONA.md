@@ -47,3 +47,34 @@ Ela não é terapeuta nem promete milagres. É a amiga a quem se manda o print a
 - **Nenhuma foto de pessoa real** (banco de imagens com rosto identificável ou foto de outra pessoa) apresentada como "a Filipa". Se precisar de imagem, usar mãos, telemóvel ou ilustração.
 - **"Comprovado pela ciência" continua proibido** (dossiê §3). A Filipa pode dizer "li sobre isto" e citar o padrão perseguir-afastar como explicação, não como prova de resultado.
 - **Risco legal (UE/PT):** prática comercial enganosa (DL 57/2008) se a persona for usada para sugerir credencial ou experiência que não existe. Uma assinatura com nome de autora, sem credencial nem resultado, é o uso mais seguro.
+
+## Aparência (pedido do dono, 2026-12-02) — prompt para o ChatGPT
+> O dono decidiu dar um rosto à Marta, gerado por IA. Isso substitui o limite "sem foto". Continua valendo: nenhuma foto de pessoa real e nenhum rosto parecido com alguém conhecido.
+
+**Prompt 1: foto principal (perfil e página)**
+Crie uma fotografia realista de uma mulher portuguesa fictícia chamada Marta, com 40 anos, de Lisboa. Ela não deve se parecer com nenhuma celebridade ou pessoa real.
+- **Rosto:** traços mediterrânicos, pele clara oliva com algumas sardas leves no nariz, olhos castanhos calorosos e sobrancelhas naturais. Sorriso aberto e sincero, com pequenas rugas de expressão nos cantos dos olhos.
+- **Cabelo:** castanho-escuro, ondulado, na altura dos ombros, um pouco solto e despenteado de forma natural.
+- **Maquilhagem:** mínima.
+- **Roupa:** camisola de malha bege clara por cima de uma t-shirt branca, argolas pequenas douradas e um relógio simples.
+- **Cena:** sentada numa esplanada de um café em Lisboa, ao fim da tarde, com luz natural suave. Ao fundo, desfocado, uma parede de azulejos azuis e brancos. Ela segura um telemóvel numa mão e olha para a câmara como quem vai dar um conselho a uma amiga.
+- **Estilo:** fotografia espontânea, lente de 35 mm, profundidade de campo curta e cores naturais. Sem aspeto de estúdio, sem filtro de beleza e sem pele de plástico.
+- **Formato:** vertical 4:5.
+
+**Prompt 2: folha de referência (para manter o mesmo rosto)**
+Usando exatamente a mesma mulher da imagem anterior (mesmo rosto, cabelo, sardas e idade), crie uma folha de referência com 4 fotos realistas:
+1. Close do rosto de frente, sorrindo.
+2. Perfil a três quartos, a rir.
+3. Em casa, sentada no sofá com uma caneca, a escrever no telemóvel.
+4. A andar numa rua de Lisboa com calçada portuguesa, de casaco de ganga.
+Luz natural, mesmo estilo espontâneo, sem filtro.
+
+**Prompt 3: variações para criativos (pedir uma de cada vez)**
+A mesma Marta, mesmo rosto:
+- (a) a olhar para o telemóvel com ar de cumplicidade, como quem lê o print de uma amiga;
+- (b) a falar para a câmara, em plano de selfie, na cozinha de casa;
+- (c) a escrever num caderno, numa mesa de café com um galão.
+
+**Dicas:**
+- Gere tudo na mesma conversa do ChatGPT e comece sempre com "a mesma mulher da primeira imagem". Assim o rosto fica consistente.
+- Guarde a melhor foto como referência e envie-a de novo sempre que pedir uma imagem nova.
