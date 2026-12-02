@@ -1,0 +1,12 @@
+# Mercado Portugal — preço, pagamento e regras (aluno, 02/12/2026)
+- **Preços de referência:** His Secret Obsession US$ 49 (Digistore24, https://www.digistore24.com/product/302188, garantia de 60 dias); roteiros de mensagens no Gumroad entre US$ 2 e 10 (ex.: https://crosbycovell.gumroad.com/l/njpsr, US$ 9) [VALIDAR]; ebook em PT "Reconquistar ou Esquecer um Ex Amor" US$ 11,66 (https://www.barnesandnoble.com/w/reconquistar-ou-esquecer-um-ex-amor-mago-sidrak-yan/1123196306).
+- **Wook:** "reconquistar ex" devolve só 1 livro físico em espanhol (16,30 €). Nenhum ebook PT-PT com essa promessa (https://www.wook.pt/pesquisa?keyword=reconquistar+ex) [VALIDAR].
+- **Nenhum concorrente PT mostra preço em €.** Faixa coerente: €9,90–19,90 [VALIDAR em teste].
+- **Gateways:**
+  - Hotmart aceita MB WAY e Multibanco em Portugal (https://suportehotmart.zendesk.com/hc/en-us/articles/25648853025037-What-payment-methods-are-available-for-purchasing-on-Hotmart).
+  - Kiwify vende em EUR só com cartão e Apple Pay (https://ajuda.kiwify.com.br/pt-br/article/o-checkout-funciona-fora-do-brasil-1cdb1ri/).
+  - Cakto anuncia EUR (https://www.cakto.com.br/cobertura/uniao-europeia), mas a API exige que a Cakto habilite a moeda estrangeira; MB WAY e Multibanco não aparecem; uma resposta no Reclame Aqui diria "ainda não disponível" [VALIDAR com o suporte da Cakto].
+- **MB WAY:** 28 bancos, mais de 4 milhões de utilizadores, só EUR, sem recorrência (https://www.checkout.com/pt-pt/payment-methods/mb-way).
+- **Livre resolução de 14 dias (DL 24/2014, art. 17.º, m):** no conteúdo digital, só se perde com consentimento prévio expresso + declaração de que perde o direito + confirmação em suporte duradouro. A DECO diz que as exceções "não podem ser aplicadas de forma automática". O checkout precisa de caixa de consentimento e e-mail de confirmação [VALIDAR texto oficial].
+- **IVA:** vendedor de fora da UE usa o OSS extra-União; IVA do país do consumidor, 23% no continente. Plataformas que vendem como revendedoras (Hotmart, Digistore) costumam recolher o IVA [VALIDAR].
+- **Livro de Reclamações Eletrónico:** não é claro se vale para vendedor sem sede em PT [VALIDAR com jurista].

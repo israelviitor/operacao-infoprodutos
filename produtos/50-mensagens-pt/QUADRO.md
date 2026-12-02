@@ -1,0 +1,47 @@
+# Quadro da Oferta — 50 Mensagens Prontas (Portugal)
+
+> Memória compartilhada entre os diretores. **Todo diretor lê este quadro antes de trabalhar e atualiza ao terminar** (e faz commit e push).
+> O dossiê (`dossie.md`) diz O QUE é o produto. Este quadro diz EM QUE PÉ está e QUEM faz o quê agora.
+
+## Em uma linha
+Guia digital com 50 mensagens prontas para mulheres em Portugal cujo homem esfriou ou sumiu. É uma modelagem da oferta brasileira da Antonella Roweder. Preço proposto: Básico € 9,90 e Plus € 19,90 [aguardando o dono].
+
+## Fase atual
+Mineração (dossiê pronto) → aguardando as decisões do dono → Copy de Oferta + Estrutura.
+
+## Decisões do dono (valem para todas as áreas)
+- [2026-12-02] Modelar a "50 Mensagens Prontas" (Antonella) para **Portugal**, **sem mudar o produto**: adaptar só a linguagem, o preço em euro, as referências e as objeções do público português.
+- [2026-12-02] Toda a operação escreve em PT-BR. A versão em português de Portugal fica com a Tradução, na montagem final.
+
+## Status por área
+| Área | Status | Entrega (arquivo) | Atualizado |
+|---|---|---|---|
+| Mineração / dossiê | ✅ pronto (6 melhorias aguardam o dono) | `dossie.md` | 2026-12-02 |
+| Copy de Oferta (promessa, página, VSL) | ⬜ | `copy/` | — |
+| Estrutura — entregável | ⬜ | `estrutura/entregavel/` | — |
+| Estrutura — página montada | ⬜ | `estrutura/pagina/` | — |
+| Estrutura — Cakto/gateway | ⬜ (depende da escolha do gateway) | `estrutura/cakto-roteiro.md` | — |
+| Copy de Criativos | ⬜ | `criativos/` | — |
+| Tradução (PT-PT) | ⬜ | — | — |
+| Edição | ⬜ | — | — |
+| Tráfego | ⬜ | `trafego/` | — |
+| Análise | ⬜ | `analises/` | — |
+
+Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ pronto · ⛔ travado
+
+## Pedidos entre áreas (abertos)
+- [ ] [2026-12-02] **De** Mineração **para** dono: aprovar as melhorias do dossiê (preço, gateway com MB Way, bump no lugar da consulta, garantia de 30 dias).
+- [ ] [2026-12-02] **De** Mineração **para** Copy de Oferta: promessa e página a partir do `dossie.md` (mecanismo "Ciclo Cobra-Foge" → "Mensagens de Porta Aberta"; objeção nº 1: "não vou correr atrás").
+- [ ] [2026-12-02] **De** Mineração **para** Estrutura:
+  - entregável igual ao original: 50 mensagens em 8 categorias + bônus do Plus;
+  - confirmar com a Cakto se aceita EUR, MB Way e Multibanco, ou usar outro gateway;
+  - checkout com consentimento de conteúdo digital (livre resolução de 14 dias).
+- [ ] [2026-12-02] **De** Mineração **para** Tradução: versão PT-PT da página e dos criativos aprovados, com o vocabulário da seção 2 do dossiê.
+- [ ] [2026-12-02] **De** Mineração **para** Mineração (coleta logada no Mac): confirmar a concorrência dos recortes do garimpo (`_mineracao/2026-12-01-pt-reconquista/garimpo/`).
+
+## Próximo passo
+O dono decide preço, gateway e bump. Depois: `/diretor-copy-oferta` (sessão Copy) e `/diretor-estrutura` (sessão Estrutura).
+
+## Histórico (mais recente em cima)
+- [2026-12-02] Mineração: dossiê criado e revisado pelo comitê (funil original, avatar PT, mercado PT, mecanismo).
+- [2026-12-01] Mineração: concorrência PT (coleta logada) e garimpo.
