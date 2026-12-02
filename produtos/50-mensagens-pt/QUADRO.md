@@ -13,6 +13,7 @@ Mineração (dossiê pronto) → aguardando as decisões do dono → Copy de Ofe
 - [2026-12-02] Modelar a "50 Mensagens Prontas" (Antonella) para **Portugal**, **sem mudar o produto**: adaptar só a linguagem, o preço em euro, as referências e as objeções do público português.
 - [2026-12-02] **Preço: Básico € 12,90 · Plus € 19,90** (pagamento único).
 - [2026-12-02] **Página montada pelo dono:** https://mensagenssecretas.vercel.app — texto copiado e adaptado da original, **já em PT-PT**.
+- [2026-12-02] **Garantia: 15 dias nos dois pacotes** (Básico e Plus). Substitui a de 7 dias do Básico e a de 30 dias da página; acima do mínimo legal de 14 dias. Página, FAQ e checkout iguais.
 - [2026-12-02] Melhorias aprovadas: **gateway com MB Way (e Multibanco)** e **order bump no lugar da consulta**. **Garantia de 30 dias: não aprovada** (fica a da original / mínimo legal de 14 dias para conteúdo digital, conforme o checkout).
 - [2026-12-02] Toda a operação escreve em PT-BR. A versão em português de Portugal fica com a Tradução, na montagem final.
 
@@ -47,6 +48,7 @@ Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ 
 O dono decide preço, gateway e bump. Depois: `/diretor-copy-oferta` (sessão Copy) e `/diretor-estrutura` (sessão Estrutura).
 
 ## Histórico (mais recente em cima)
+- [2026-12-02] Dono: garantia de 15 dias nos dois pacotes; comando para o ChatGPT trocar as 8 menções da página.
 - [2026-12-02] Análise: página PT-PT fiel à original e bem adaptada no texto, mas com preços em R$, depoimentos do Brasil, data de bónus vencida, 0 imagens, garantia em 3 versões e checkout desativado.
 - [2026-12-02] Tradução: revisão de naturalidade PT-PT da LP (9 trocas, incluindo R$ → €) → `traducao/pt-PT/revisao-naturalidade-lp-2026-12-02.md`, com comando para o ChatGPT.
 - [2026-12-02] Dono: página no ar (PT-PT, adaptada da original); aprovou MB Way e bump no lugar da consulta; recusou garantia de 30 dias.
