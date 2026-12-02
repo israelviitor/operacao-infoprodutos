@@ -10,6 +10,7 @@ Guia digital com 50 mensagens prontas para mulheres em Portugal cujo homem esfri
 Mineração (dossiê pronto) → aguardando as decisões do dono → Copy de Oferta + Estrutura.
 
 ## Decisões do dono (valem para todas as áreas)
+- [2026-12-02] **A oferta terá uma persona-expert (autora) para Portugal**, sem título profissional, credencial, resultado ou depoimento inventado. Substitui, neste ponto, a proibição de "persona de especialista inventada" do dossiê §7. **Nome: aguardando a escolha do dono** (5 opções em `copy/PERSONA.md`; recomendado: Filipa Antunes).
 - [2026-12-02] Modelar a "50 Mensagens Prontas" (Antonella) para **Portugal**, **sem mudar o produto**: adaptar só a linguagem, o preço em euro, as referências e as objeções do público português.
 - [2026-12-02] **Preço: Básico € 12,90 · Plus € 19,90** (pagamento único).
 - [2026-12-02] **Página montada pelo dono:** https://mensagenssecretas.vercel.app — texto copiado e adaptado da original, **já em PT-PT**.
@@ -34,6 +35,7 @@ Mineração (dossiê pronto) → aguardando as decisões do dono → Copy de Ofe
 Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ pronto · ⛔ travado
 
 ## Pedidos entre áreas (abertos)
+- [ ] [2026-12-02] **De** Copy de Oferta **para** dono: escolher o nome da persona (`copy/PERSONA.md`) e conferir no Instagram, com a conta logada, se o arroba está livre (não deu para verificar daqui).
 - [ ] [2026-12-02] **De** Análise **para** dono: a página é esboço (links e imagens entram depois). Correções de conteúdo (`analises/2026-12-02-analise.md`, seção "Revisão"): preços → € 19,90 / € 12,90 sem "de"; tirar depoimentos do Brasil/"Método Mulher Magnética", "+2.800" e "4,9/5"; tirar a data dos bónus, a citação do Gottman e o "oferta por tempo limitado"; garantia de 14 dias nos 2 pacotes; "14 bónus"; autora real ou sem seção; texto do rodapé (responsável/NIF, Meta, livre resolução, IVA).
 - [x] [2026-12-02] **De** Mineração **para** dono: aprovar as melhorias que faltam → MB Way e bump aprovados; garantia de 30 dias não.
 - [ ] [2026-12-02] **De** Mineração **para** Copy de Oferta: promessa e página a partir do `dossie.md` (mecanismo "Ciclo Cobra-Foge" → "Mensagens de Porta Aberta"; objeção nº 1: "não vou correr atrás").
@@ -48,6 +50,7 @@ Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ 
 O dono decide preço, gateway e bump. Depois: `/diretor-copy-oferta` (sessão Copy) e `/diretor-estrutura` (sessão Estrutura).
 
 ## Histórico (mais recente em cima)
+- [2026-12-02] Copy de Oferta: persona-expert com 5 nomes conferidos no Google (arroba não verificável daqui) e história sem título profissional → `copy/PERSONA.md`.
 - [2026-12-02] Dono: garantia de 15 dias nos dois pacotes; comando para o ChatGPT trocar as 8 menções da página.
 - [2026-12-02] Análise: página PT-PT fiel à original e bem adaptada no texto, mas com preços em R$, depoimentos do Brasil, data de bónus vencida, 0 imagens, garantia em 3 versões e checkout desativado.
 - [2026-12-02] Tradução: revisão de naturalidade PT-PT da LP (9 trocas, incluindo R$ → €) → `traducao/pt-PT/revisao-naturalidade-lp-2026-12-02.md`, com comando para o ChatGPT.
