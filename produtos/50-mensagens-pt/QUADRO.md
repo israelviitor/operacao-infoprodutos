@@ -33,7 +33,7 @@ Mineração (dossiê pronto) → aguardando as decisões do dono → Copy de Ofe
 Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ pronto · ⛔ travado
 
 ## Pedidos entre áreas (abertos)
-- [ ] [2026-12-02] **De** Análise **para** dono/Estrutura: correções da página no ar (`analises/2026-12-02-analise.md`). Bloqueios: (1) checkout (botões desativados); (2) preços ainda em R$ e com "de" (R$ 147/97, 47/27) → € 19,90 / € 12,90 sem "de"; (3) tirar os 6 depoimentos do Brasil/"Método Mulher Magnética", o "+2.800" e o "4,9/5"; (4) tirar "bónus até 01/12/26" (já vencida). Depois: imagens (0 hoje), 1º botão na dobra, "14 bónus", garantia de 14 dias nos 2 pacotes, "[Nome da autora]", citação do Gottman, "oferta por tempo limitado", rodapé (responsável/NIF, termos, privacidade, cookies, aviso da Meta, livre resolução de 14 dias, IVA incluído).
+- [ ] [2026-12-02] **De** Análise **para** dono: a página é esboço (links e imagens entram depois). Correções de conteúdo (`analises/2026-12-02-analise.md`, seção "Revisão"): preços → € 19,90 / € 12,90 sem "de"; tirar depoimentos do Brasil/"Método Mulher Magnética", "+2.800" e "4,9/5"; tirar a data dos bónus, a citação do Gottman e o "oferta por tempo limitado"; garantia de 14 dias nos 2 pacotes; "14 bónus"; autora real ou sem seção; texto do rodapé (responsável/NIF, Meta, livre resolução, IVA).
 - [x] [2026-12-02] **De** Mineração **para** dono: aprovar as melhorias que faltam → MB Way e bump aprovados; garantia de 30 dias não.
 - [ ] [2026-12-02] **De** Mineração **para** Copy de Oferta: promessa e página a partir do `dossie.md` (mecanismo "Ciclo Cobra-Foge" → "Mensagens de Porta Aberta"; objeção nº 1: "não vou correr atrás").
 - [ ] [2026-12-02] **De** Mineração **para** Estrutura:
