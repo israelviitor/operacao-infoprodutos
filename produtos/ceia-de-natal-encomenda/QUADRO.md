@@ -31,12 +31,15 @@ Dono: montar a LP no ChatGPT (prompt pronto) e a Cakto (roteiro pronto) · Estru
 | Estrutura — Cakto | 🔵 roteiro pronto: dono executa no painel | `estrutura/cakto-roteiro.md` | 2026-11-26 |
 | Copy de Criativos | 🔵 lote 1 (7 vídeos + 3 imagens) aguardando o dono | `criativos/2026-11-27-lote-1.md` | 2026-11-27 |
 | Edição | ✅ 7 vídeos NL01–NL07 aprovados pelo dono (página de download) | `edicoes.md`, `edicao/videos/` | 2026-11-28 |
-| Tráfego | ⬜ | `trafego/` | — |
+| Tráfego | 🟡 rodando desde 03/12 (10 campanhas: 7 vídeos + 3 imagens) | `trafego/dados/` | 2026-12-03 |
 | Análise | ✅ página montada avaliada (pré-tráfego) | `analises/2026-11-27-analise.md` | 2026-11-27 |
 
 Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ pronto · ⛔ travado
 
 ## Pedidos entre áreas (abertos)
+- [ ] [2026-12-03] **De** Análise **para** dono/Tráfego: 1º dia: 2 vendas, CPA R$ 112,74, −R$ 172,64. **Imagens (08–10): CTR 5,05%, CPC R$ 1,67, as 2 vendas; vídeos: CTR 2,72%, CPC R$ 5,07, 0 venda.** Ligar o pixel (página ainda com `[PIXEL]`); manter 08/09/10 + vídeos 05 e 03; pausar 01/02/04/06/07; trava R$ 40 sem venda; escalar com ≥ 2 vendas e CPA ≤ R$ 26 (`analises/2026-12-03-analise.md`).
+- [ ] [2026-12-03] **De** Análise **para** Copy de Criativos/Edição: 3 a 5 imagens novas no estilo das 09-Img e 10-Img (as imagens têm 1/3 do custo de clique dos vídeos).
+- [ ] [2026-12-03] **De** Análise **para** Estrutura: produzir pelo menos 1 bump (Mensagens que fecham pedido, R$ 7,90) para subir o CPA máximo (~R$ 26 hoje).
 - [ ] [2026-11-28] **De** Edição **para** Tráfego: 7 criativos em vídeo NL01–NL07 prontos (`edicao/videos/`, página https://claude.ai/artifact/FwCvBDCGFCMXe9oX1Dz1a4) — aprovados pelo dono em 28/11, prontos para subir.
 - [x] [2026-11-27] **De** Estrutura **para** Copy de Oferta: no bloco 6, trocar "custo de R$ 1.000 a R$ 1.200" por "custo de cerca de R$ 1.170" (custo real do kit 6 a 8 no produto = R$ 117; com R$ 1.200, o preço ficaria abaixo de 2,5 × o custo). Os kits finais estão em `estrutura/entregavel/contas-conferidas.md`.
 - [ ] [2026-11-27] **De** Estrutura **para** dono: subir os arquivos de `estrutura/entregavel/final/` na Cakto Members (`LEIA-ME.md`) e trocar na LP as imagens `ficha-quantidade`, `ficha-preco`, `kits-prontos`, `calendario-anti-sufoco`, `planilha-pedidos` e `mockup-dobra` pelas novas do zip (recortadas do produto real).
@@ -52,6 +55,7 @@ Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ 
 Dono: colar `estrutura/pagina/prompt-chatgpt.md` no ChatGPT (com o zip) e configurar a Cakto pelo roteiro. Estrutura: produzir o entregável pela `ESPECIFICACAO.md` (Premium primeiro). Copy de Criativos pode começar (imagens em `estrutura/pagina/img/`).
 
 ## Histórico (mais recente em cima)
+- [2026-12-03] Análise: 1º dia de tráfego: −R$ 172,64; as imagens vendem e os vídeos não; pixel da página não ligado.
 - [2026-11-28] Dono aprovou os 7 vídeos (v2).
 - [2026-11-28] Edição: ganchos de NL02–NL07 refeitos com designs variados (correção do dono); página atualizada.
 - [2026-11-28] Edição: NL01–NL07 renderizados e entregues na página de download (abertura com som variado, NL02 10 × R$ 300, NL05 sem custos).
