@@ -10,6 +10,7 @@ Guia digital com 50 mensagens prontas para mulheres em Portugal cujo homem esfri
 Mineração (dossiê pronto) → aguardando as decisões do dono → Copy de Oferta + Estrutura.
 
 ## Decisões do dono (valem para todas as áreas)
+- [2026-12-05] **Pacote Plus com 6 bónus** (eram 15): Guia de Emergência das Mensagens · A Fórmula do Controlo Emocional · Desvendar a Concorrência · Começa por Aqui: a Primeira Mensagem (5 aulas curtas) · Ele Deixou-te no Visto (3 aulas curtas) · Já Enviei Mensagens a Mais: Estraguei Tudo? (2 aulas curtas). Sai a Linguagem Corporal. Vale para página, checkout, criativos e entregável (`estrutura/bonus-plus-6.md`).
 - [2026-12-02] **A oferta terá uma persona-expert (autora) para Portugal**, sem título profissional, credencial, resultado ou depoimento inventado. Substitui, neste ponto, a proibição de "persona de especialista inventada" do dossiê §7. **Nome escolhido pelo dono: Marta Leal** (`copy/PERSONA.md`).
 - [2026-12-02] Modelar a "50 Mensagens Prontas" (Antonella) para **Portugal**, **sem mudar o produto**: adaptar só a linguagem, o preço em euro, as referências e as objeções do público português.
 - [2026-12-02] **Preço: Básico € 12,90 · Plus € 19,90** (pagamento único).
@@ -23,7 +24,7 @@ Mineração (dossiê pronto) → aguardando as decisões do dono → Copy de Ofe
 |---|---|---|---|
 | Mineração / dossiê | ✅ pronto (6 melhorias aguardam o dono) | `dossie.md` | 2026-12-02 |
 | Copy de Oferta (promessa, página, VSL) | ⬜ | `copy/` | — |
-| Estrutura — entregável | 🔵 especificação pronta (Plus com 6 bônus, aguardando o dono); produção a fazer | `estrutura/entregavel/ESPECIFICACAO.md`, `estrutura/bonus-plus-6.md` | 2026-12-05 |
+| Estrutura — entregável | 🟡 especificação pronta (Plus com 6 bônus, aprovado); produção a fazer | `estrutura/entregavel/ESPECIFICACAO.md`, `estrutura/bonus-plus-6.md` | 2026-12-05 |
 | Estrutura — página montada | 🔵 comando pronto para trocar os bônus (15 → 6) | `estrutura/pagina/comando-chatgpt-bonus.md` | 2026-12-05 |
 | Estrutura — Cakto/gateway | ⬜ (depende da escolha do gateway) | `estrutura/cakto-roteiro.md` | — |
 | Copy de Criativos | ⬜ | `criativos/` | — |
@@ -35,7 +36,7 @@ Mineração (dossiê pronto) → aguardando as decisões do dono → Copy de Ofe
 Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ pronto · ⛔ travado
 
 ## Pedidos entre áreas (abertos)
-- [ ] [2026-12-05] **De** Estrutura **para** dono: aprovar o Plus com 6 bônus (`estrutura/bonus-plus-6.md`) e colar `estrutura/pagina/comando-chatgpt-bonus.md` no ChatGPT. Depois de aprovado, registrar em "Decisões do dono" e atualizar o dossiê §5.
+- [ ] [2026-12-05] **De** Estrutura **para** dono: colar `estrutura/pagina/comando-chatgpt-bonus.md` no ChatGPT (6 bónus aprovados) e mandar o link para a Estrutura conferir.
 - [ ] [2026-12-05] **De** Estrutura **para** Tradução: assumir o `traducao/pt-PT/GLOSSARIO.md` (criado pela Estrutura com o processo da Tradução, a pedido do dono).
 - [ ] [2026-12-05] **De** Estrutura **para** Copy de Oferta: quando escrever o order bump ("Respostas prontas para quando ele voltar a dar sinal"), deixar clara a diferença em relação ao bônus 5 ("Ele Deixou-te no Visto"), que ensina a manter a conversa mas não traz respostas prontas.
 - [ ] [2026-12-02] **De** Copy de Oferta **para** dono: ~~escolher o nome~~ (Marta Leal escolhida); falta conferir no Instagram, com a conta logada, se o arroba está livre (não deu para verificar daqui).
@@ -53,6 +54,7 @@ Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ 
 O dono decide preço, gateway e bump. Depois: `/diretor-copy-oferta` (sessão Copy) e `/diretor-estrutura` (sessão Estrutura).
 
 ## Histórico (mais recente em cima)
+- [2026-12-05] Dono aprovou o Plus com 6 bônus, com a contagem de aulas nos bônus 4 a 6; comando para o ChatGPT atualizado.
 - [2026-12-05] Estrutura: proposta do Plus com 6 bônus (sai Linguagem Corporal; as 10 aulas viram 3 bônus), textos PT-PT pelo processo da Tradução (2 tradutores + volta + comitê), comando para o ChatGPT e especificação do entregável. Comitê: Ajustar, aplicado.
 - [2026-12-02] Copy de Oferta: prompt de aparência da Marta Leal para o ChatGPT (rosto por IA, decisão do dono) → `copy/PERSONA.md`.
 - [2026-12-02] Dono escolheu a persona: **Marta Leal**.
