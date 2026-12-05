@@ -23,11 +23,11 @@ Mineração (dossiê pronto) → aguardando as decisões do dono → Copy de Ofe
 |---|---|---|---|
 | Mineração / dossiê | ✅ pronto (6 melhorias aguardam o dono) | `dossie.md` | 2026-12-02 |
 | Copy de Oferta (promessa, página, VSL) | ⬜ | `copy/` | — |
-| Estrutura — entregável | ⬜ | `estrutura/entregavel/` | — |
-| Estrutura — página montada | ⬜ | `estrutura/pagina/` | — |
+| Estrutura — entregável | 🔵 especificação pronta (Plus com 6 bônus, aguardando o dono); produção a fazer | `estrutura/entregavel/ESPECIFICACAO.md`, `estrutura/bonus-plus-6.md` | 2026-12-05 |
+| Estrutura — página montada | 🔵 comando pronto para trocar os bônus (15 → 6) | `estrutura/pagina/comando-chatgpt-bonus.md` | 2026-12-05 |
 | Estrutura — Cakto/gateway | ⬜ (depende da escolha do gateway) | `estrutura/cakto-roteiro.md` | — |
 | Copy de Criativos | ⬜ | `criativos/` | — |
-| Tradução (PT-PT) | ⬜ | — | — |
+| Tradução (PT-PT) | 🟡 bônus do Plus em PT-PT (feito pela Estrutura a pedido do dono) + glossário | `traducao/pt-PT/bonus-plus-6.md`, `traducao/pt-PT/GLOSSARIO.md` | 2026-12-05 |
 | Edição | ⬜ | — | — |
 | Tráfego | ⬜ | `trafego/` | — |
 | Análise | ✅ auditoria da página no ar (12 correções; 4 bloqueios) | `analises/2026-12-02-analise.md` | 2026-12-02 |
@@ -35,8 +35,11 @@ Mineração (dossiê pronto) → aguardando as decisões do dono → Copy de Ofe
 Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ pronto · ⛔ travado
 
 ## Pedidos entre áreas (abertos)
+- [ ] [2026-12-05] **De** Estrutura **para** dono: aprovar o Plus com 6 bônus (`estrutura/bonus-plus-6.md`) e colar `estrutura/pagina/comando-chatgpt-bonus.md` no ChatGPT. Depois de aprovado, registrar em "Decisões do dono" e atualizar o dossiê §5.
+- [ ] [2026-12-05] **De** Estrutura **para** Tradução: assumir o `traducao/pt-PT/GLOSSARIO.md` (criado pela Estrutura com o processo da Tradução, a pedido do dono).
+- [ ] [2026-12-05] **De** Estrutura **para** Copy de Oferta: quando escrever o order bump ("Respostas prontas para quando ele voltar a dar sinal"), deixar clara a diferença em relação ao bônus 5 ("Ele Deixou-te no Visto"), que ensina a manter a conversa mas não traz respostas prontas.
 - [ ] [2026-12-02] **De** Copy de Oferta **para** dono: ~~escolher o nome~~ (Marta Leal escolhida); falta conferir no Instagram, com a conta logada, se o arroba está livre (não deu para verificar daqui).
-- [ ] [2026-12-02] **De** Análise **para** dono: a página é esboço (links e imagens entram depois). Correções de conteúdo (`analises/2026-12-02-analise.md`, seção "Revisão"): preços → € 19,90 / € 12,90 sem "de"; tirar depoimentos do Brasil/"Método Mulher Magnética", "+2.800" e "4,9/5"; tirar a data dos bónus, a citação do Gottman e o "oferta por tempo limitado"; garantia de 14 dias nos 2 pacotes; "14 bónus"; autora real ou sem seção; texto do rodapé (responsável/NIF, Meta, livre resolução, IVA).
+- [ ] [2026-12-02] **De** Análise **para** dono: a página é esboço (links e imagens entram depois). Correções de conteúdo (`analises/2026-12-02-analise.md`, seção "Revisão"): preços → € 19,90 / € 12,90 sem "de"; tirar depoimentos do Brasil/"Método Mulher Magnética", "+2.800" e "4,9/5"; tirar a data dos bónus, a citação do Gottman e o "oferta por tempo limitado"; garantia de 14 dias nos 2 pacotes; "14 bónus" (superado pela proposta de 6 bónus, 05/12); autora real ou sem seção; texto do rodapé (responsável/NIF, Meta, livre resolução, IVA).
 - [x] [2026-12-02] **De** Mineração **para** dono: aprovar as melhorias que faltam → MB Way e bump aprovados; garantia de 30 dias não.
 - [ ] [2026-12-02] **De** Mineração **para** Copy de Oferta: promessa e página a partir do `dossie.md` (mecanismo "Ciclo Cobra-Foge" → "Mensagens de Porta Aberta"; objeção nº 1: "não vou correr atrás").
 - [ ] [2026-12-02] **De** Mineração **para** Estrutura:
@@ -50,6 +53,7 @@ Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ 
 O dono decide preço, gateway e bump. Depois: `/diretor-copy-oferta` (sessão Copy) e `/diretor-estrutura` (sessão Estrutura).
 
 ## Histórico (mais recente em cima)
+- [2026-12-05] Estrutura: proposta do Plus com 6 bônus (sai Linguagem Corporal; as 10 aulas viram 3 bônus), textos PT-PT pelo processo da Tradução (2 tradutores + volta + comitê), comando para o ChatGPT e especificação do entregável. Comitê: Ajustar, aplicado.
 - [2026-12-02] Copy de Oferta: prompt de aparência da Marta Leal para o ChatGPT (rosto por IA, decisão do dono) → `copy/PERSONA.md`.
 - [2026-12-02] Dono escolheu a persona: **Marta Leal**.
 - [2026-12-02] Copy de Oferta: persona-expert com 5 nomes conferidos no Google (arroba não verificável daqui) e história sem título profissional → `copy/PERSONA.md`.

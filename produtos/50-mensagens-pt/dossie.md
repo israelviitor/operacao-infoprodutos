@@ -70,6 +70,7 @@
   - Linguagem Corporal;
   - 10 aulas curtas: o erro que estraga a mensagem; quando responder; qual mandar primeiro; ele visualizou e não respondeu; respondeu seco; já mandei várias; posso adaptar?; como manter o ritmo; como tirar o máximo do guia.
   - Isso soma 14 itens; o 15.º bônus anunciado não aparece na página [VALIDAR].
+  - **[2026-12-05] Proposta da Estrutura, aguardando o dono:** Plus com **6 bônus**. Sai a Linguagem Corporal, e as 10 aulas viram os bônus 4 a 6 (`estrutura/bonus-plus-6.md`). Se o dono aprovar, a lista acima fica superada.
   - [VALIDAR com a Estrutura: as aulas podem virar áudio ou PDF curto.]
 - **Garantia:** **mínimo de 14 dias nos dois pacotes** (direito de livre resolução na UE). A original dá só 7 no Básico, o que não serve em Portugal. Sugestão: 30 dias nos dois.
 - **Order bump / upsell / downsell:** a original não mostra bump; tem um Plus mais barato em outros links (R$ 67 e R$ 47, provável downsell [VALIDAR]) e a "Consulta Premium" de R$ 2.997 (3 consultas por Zoom com a autora). Propostas para Portugal em "Melhorias sugeridas".
