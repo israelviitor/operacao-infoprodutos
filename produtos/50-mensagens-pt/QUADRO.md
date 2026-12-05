@@ -10,6 +10,7 @@ Guia digital com 50 mensagens prontas para mulheres em Portugal cujo homem esfri
 Mineração (dossiê pronto) → aguardando as decisões do dono → Copy de Oferta + Estrutura.
 
 ## Decisões do dono (valem para todas as áreas)
+- [2026-12-05] **Página no ar: o dono mantém como está** os depoimentos, os números (+2.800, 4,9/5), "resultados reais", a frase dos "estudos", a citação do Gottman, a bio da autora, a urgência ("tempo limitado") e o rodapé. **Nenhuma área volta a recomendar essas mudanças.** A única que ele considera válida é trocar o nome "Antonella" nos comentários (ele mesmo faz).
 - [2026-12-05] **Pacote Plus com 6 bónus** (eram 15): Guia de Emergência das Mensagens · A Fórmula do Controlo Emocional · Desvendar a Concorrência · Começa por Aqui: a Primeira Mensagem (5 aulas curtas) · Ele Deixou-te no Visto (3 aulas curtas) · Já Enviei Mensagens a Mais: Estraguei Tudo? (2 aulas curtas). Sai a Linguagem Corporal. Vale para página, checkout, criativos e entregável (`estrutura/bonus-plus-6.md`).
 - [2026-12-02] **A oferta terá uma persona-expert (autora) para Portugal**, sem título profissional, credencial, resultado ou depoimento inventado. Substitui, neste ponto, a proibição de "persona de especialista inventada" do dossiê §7. **Nome escolhido pelo dono: Marta Leal** (`copy/PERSONA.md`).
 - [2026-12-02] Modelar a "50 Mensagens Prontas" (Antonella) para **Portugal**, **sem mudar o produto**: adaptar só a linguagem, o preço em euro, as referências e as objeções do público português.
@@ -41,7 +42,7 @@ Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ 
 - [ ] [2026-12-05] **De** Estrutura **para** Tradução: assumir o `traducao/pt-PT/GLOSSARIO.md` (criado pela Estrutura com o processo da Tradução, a pedido do dono).
 - [ ] [2026-12-05] **De** Estrutura **para** Copy de Oferta: quando escrever o order bump ("Respostas prontas para quando ele voltar a dar sinal"), deixar clara a diferença em relação ao bônus 5 ("Ele Deixou-te no Visto"), que ensina a manter a conversa mas não traz respostas prontas.
 - [ ] [2026-12-02] **De** Copy de Oferta **para** dono: ~~escolher o nome~~ (Marta Leal escolhida); falta conferir no Instagram, com a conta logada, se o arroba está livre (não deu para verificar daqui).
-- [ ] [2026-12-02] **De** Análise **para** dono: a página é esboço (links e imagens entram depois). Correções de conteúdo (`analises/2026-12-02-analise.md`, seção "Revisão"): preços → € 19,90 / € 12,90 sem "de"; tirar depoimentos do Brasil/"Método Mulher Magnética", "+2.800" e "4,9/5"; tirar a data dos bónus, a citação do Gottman e o "oferta por tempo limitado"; garantia de 14 dias nos 2 pacotes; "14 bónus" (superado pela proposta de 6 bónus, 05/12); autora real ou sem seção; texto do rodapé (responsável/NIF, Meta, livre resolução, IVA).
+- [x] [2026-12-02] ~~**De** Análise **para** dono~~ (dono recusou as correções de conteúdo em 05/12; só a troca do nome "Antonella" vale): a página é esboço (links e imagens entram depois). Correções de conteúdo (`analises/2026-12-02-analise.md`, seção "Revisão"): preços → € 19,90 / € 12,90 sem "de"; tirar depoimentos do Brasil/"Método Mulher Magnética", "+2.800" e "4,9/5"; tirar a data dos bónus, a citação do Gottman e o "oferta por tempo limitado"; garantia de 14 dias nos 2 pacotes; "14 bónus" (superado pela proposta de 6 bónus, 05/12); autora real ou sem seção; texto do rodapé (responsável/NIF, Meta, livre resolução, IVA).
 - [x] [2026-12-02] **De** Mineração **para** dono: aprovar as melhorias que faltam → MB Way e bump aprovados; garantia de 30 dias não.
 - [ ] [2026-12-02] **De** Mineração **para** Copy de Oferta: promessa e página a partir do `dossie.md` (mecanismo "Ciclo Cobra-Foge" → "Mensagens de Porta Aberta"; objeção nº 1: "não vou correr atrás").
 - [ ] [2026-12-02] **De** Mineração **para** Estrutura:
@@ -55,6 +56,7 @@ Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ 
 O dono decide preço, gateway e bump. Depois: `/diretor-copy-oferta` (sessão Copy) e `/diretor-estrutura` (sessão Estrutura).
 
 ## Histórico (mais recente em cima)
+- [2026-12-05] Dono: mantém a página como está (depoimentos, números, Gottman, urgência, bio, rodapé) e não quer mais essas recomendações; só vale trocar "Antonella" nos comentários.
 - [2026-12-05] Estrutura: capas dos 6 bónus corrigidas e conferidas no ar (texto próprio, sem palavra partida, 0 erros na consola).
 - [2026-12-05] Estrutura: conferiu a página com 6 bónus. Texto, listas, FAQ e remoção do script certos, 0 erros na consola e 0 menções do que saiu; as capas dos bónus 4 a 6 repetem "Guia de Emergência" → comando de ajuste.
 - [2026-12-05] Dono aprovou o Plus com 6 bônus, com a contagem de aulas nos bônus 4 a 6; comando para o ChatGPT atualizado.
