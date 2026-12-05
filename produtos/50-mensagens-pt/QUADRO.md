@@ -25,7 +25,7 @@ Mineração (dossiê pronto) → aguardando as decisões do dono → Copy de Ofe
 | Mineração / dossiê | ✅ pronto (6 melhorias aguardam o dono) | `dossie.md` | 2026-12-02 |
 | Copy de Oferta (promessa, página, VSL) | ⬜ | `copy/` | — |
 | Estrutura — entregável | 🟡 especificação pronta (Plus com 6 bônus, aprovado); produção a fazer | `estrutura/entregavel/ESPECIFICACAO.md`, `estrutura/bonus-plus-6.md` | 2026-12-05 |
-| Estrutura — página montada | 🔵 comando pronto para trocar os bônus (15 → 6) | `estrutura/pagina/comando-chatgpt-bonus.md` | 2026-12-05 |
+| Estrutura — página montada | 🔵 6 bónus no ar e conferidos; falta o ajuste das capas | `estrutura/pagina/comando-chatgpt-capas-bonus.md` | 2026-12-05 |
 | Estrutura — Cakto/gateway | ⬜ (depende da escolha do gateway) | `estrutura/cakto-roteiro.md` | — |
 | Copy de Criativos | ⬜ | `criativos/` | — |
 | Tradução (PT-PT) | 🟡 bônus do Plus em PT-PT (feito pela Estrutura a pedido do dono) + glossário | `traducao/pt-PT/bonus-plus-6.md`, `traducao/pt-PT/GLOSSARIO.md` | 2026-12-05 |
@@ -36,7 +36,8 @@ Mineração (dossiê pronto) → aguardando as decisões do dono → Copy de Ofe
 Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ pronto · ⛔ travado
 
 ## Pedidos entre áreas (abertos)
-- [ ] [2026-12-05] **De** Estrutura **para** dono: colar `estrutura/pagina/comando-chatgpt-bonus.md` no ChatGPT (6 bónus aprovados) e mandar o link para a Estrutura conferir.
+- [x] [2026-12-05] **De** Estrutura **para** dono: colar `estrutura/pagina/comando-chatgpt-bonus.md` no ChatGPT (6 bónus aprovados) → publicado e conferido.
+- [ ] [2026-12-05] **De** Estrutura **para** dono: colar `estrutura/pagina/comando-chatgpt-capas-bonus.md` (as capas dos bónus 4 a 6 dizem "Guia de Emergência", e as palavras das capas partem a meio).
 - [ ] [2026-12-05] **De** Estrutura **para** Tradução: assumir o `traducao/pt-PT/GLOSSARIO.md` (criado pela Estrutura com o processo da Tradução, a pedido do dono).
 - [ ] [2026-12-05] **De** Estrutura **para** Copy de Oferta: quando escrever o order bump ("Respostas prontas para quando ele voltar a dar sinal"), deixar clara a diferença em relação ao bônus 5 ("Ele Deixou-te no Visto"), que ensina a manter a conversa mas não traz respostas prontas.
 - [ ] [2026-12-02] **De** Copy de Oferta **para** dono: ~~escolher o nome~~ (Marta Leal escolhida); falta conferir no Instagram, com a conta logada, se o arroba está livre (não deu para verificar daqui).
@@ -54,6 +55,7 @@ Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ 
 O dono decide preço, gateway e bump. Depois: `/diretor-copy-oferta` (sessão Copy) e `/diretor-estrutura` (sessão Estrutura).
 
 ## Histórico (mais recente em cima)
+- [2026-12-05] Estrutura: conferiu a página com 6 bónus. Texto, listas, FAQ e remoção do script certos, 0 erros na consola e 0 menções do que saiu; as capas dos bónus 4 a 6 repetem "Guia de Emergência" → comando de ajuste.
 - [2026-12-05] Dono aprovou o Plus com 6 bônus, com a contagem de aulas nos bônus 4 a 6; comando para o ChatGPT atualizado.
 - [2026-12-05] Estrutura: proposta do Plus com 6 bônus (sai Linguagem Corporal; as 10 aulas viram 3 bônus), textos PT-PT pelo processo da Tradução (2 tradutores + volta + comitê), comando para o ChatGPT e especificação do entregável. Comitê: Ajustar, aplicado.
 - [2026-12-02] Copy de Oferta: prompt de aparência da Marta Leal para o ChatGPT (rosto por IA, decisão do dono) → `copy/PERSONA.md`.
