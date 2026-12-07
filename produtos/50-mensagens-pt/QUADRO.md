@@ -25,7 +25,7 @@ Mineração (dossiê pronto) → aguardando as decisões do dono → Copy de Ofe
 |---|---|---|---|
 | Mineração / dossiê | ✅ pronto (6 melhorias aguardam o dono) | `dossie.md` | 2026-12-02 |
 | Copy de Oferta (promessa, página, VSL) | ⬜ | `copy/` | — |
-| Estrutura — entregável | 🟡 especificação pronta (Plus com 6 bônus, aprovado); produção a fazer | `estrutura/entregavel/ESPECIFICACAO.md`, `estrutura/bonus-plus-6.md` | 2026-12-05 |
+| Estrutura — entregável | 🟡 50 mensagens em texto (PT-BR) prontas, com gatilho, situação e próximo passo (comitê: 2 rodadas). Falta: PT-PT (Tradução) → diagramação em PDF; bónus do Plus a produzir | `estrutura/entregavel/fonte/mensagens-50.md`, `estrutura/entregavel/ESPECIFICACAO.md` | 2026-12-07 |
 | Estrutura — página montada | ✅ seção de bónus (6) no ar e conferida | `estrutura/pagina/conferencia-bonus-2026-12-05.png` | 2026-12-05 |
 | Estrutura — Cakto/gateway | ⬜ (depende da escolha do gateway) | `estrutura/cakto-roteiro.md` | — |
 | Copy de Criativos | 🔵 lote 1 (7 vídeos + 3 imagens, PT-BR) aguardando o dono; depois vai para a Tradução | `criativos/2026-12-07-lote-1.md` | 2026-12-07 |
@@ -37,6 +37,8 @@ Mineração (dossiê pronto) → aguardando as decisões do dono → Copy de Ofe
 Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ pronto · ⛔ travado
 
 ## Pedidos entre áreas (abertos)
+- [ ] [2026-12-07] **De** Estrutura **para** Tradução: passar `estrutura/entregavel/fonte/mensagens-50.md` para PT-PT ("tu", glossário; notas no fim do arquivo). Depois volta para a Estrutura diagramar o PDF.
+- [ ] [2026-12-07] **De** Estrutura **para** Copy de Oferta: escolher as 2 mensagens de vitrine **do guia** (sugestão: 1.1 "Lembrei de você" e 5.1 "Ele respondeu ok"), atendendo à etapa (2) do pedido de vitrine abaixo — a etapa (1) está feita.
 - [ ] [2026-12-07] **De** Análise **para** Estrutura + Copy de Oferta: **mensagens de vitrine na página** (dono aprovou mostrar 1–2 mensagens reais). (1) Estrutura produz primeiro as 50 mensagens (ESPECIFICACAO.md) ou pelo menos as categorias "Quando ele desaparece" e "Responder a mensagem seca"; (2) Copy escolhe 1 de cada categoria pelos critérios: curta (1–2 linhas), sem cobrança, abre curiosidade ("Porta Aberta"), não óbvia; (3) formato na página: situação em cima ("3 dias sem resposta"), balão de WhatsApp, 1 linha de "por que funciona" e "+ 48 mensagens no guia" desfocadas, dentro de "O que vais receber"; (4) Tradução passa para PT-PT; (5) só entra na página mensagem que está no guia entregue. Rascunhos em `analises/2026-12-07-analise.md` (anexo).
 - [ ] [2026-12-07] **De** Análise **para** dono/Estrutura: capacidade de venda (`analises/2026-12-07-analise.md`): (1) ligar o checkout (botões dos pacotes ainda desativados); (2) mostrar 1–2 mensagens reais num balão de WhatsApp em "O que vais receber" e o resto desfocado; (3) botão do Plus em verde e destaque, e o do Básico discreto; (4) linha "Só 7 € a mais e levas os 6 bónus" no Plus; (5) 1º botão dentro da 1ª tela (930 → < 844 px) e indo para #planos; (6) foto do Gottman guardada e comprimida no próprio site (hoje 754 KB vindo de gottman.com).
 - [x] [2026-12-05] **De** Estrutura **para** dono: colar `estrutura/pagina/comando-chatgpt-bonus.md` no ChatGPT (6 bónus aprovados) → publicado e conferido.
@@ -58,6 +60,7 @@ Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ 
 O dono decide preço, gateway e bump. Depois: `/diretor-copy-oferta` (sessão Copy) e `/diretor-estrutura` (sessão Estrutura).
 
 ## Histórico (mais recente em cima)
+- [2026-12-07] Estrutura (pedido do dono na sessão Análise): 50 mensagens do guia escritas em PT-BR, 8 categorias, 8 gatilhos explícitos, cada uma com situação / por que funciona / se ele responder. Comitê: 7 refeitas por soarem a cobrança, repetições cortadas; aplicado.
 - [2026-12-07] Copy de Criativos: lote 1 (10 ângulos, Marta Leal em 1ª pessoa, PT-BR) no estilo do modelo do dono; comitê aplicado → `criativos/2026-12-07-lote-1.md`. Depois da aprovação do dono, vai para `/diretor-traducao` (PT-PT).
 - [2026-12-07] Análise: capacidade de venda da página: oferta e texto fortes; limitam o checkout desligado, a falta de exemplo de mensagem, o botão do Plus apagado e a diferença de 7 € não dita.
 - [2026-12-05] Dono: mantém a página como está (depoimentos, números, Gottman, urgência, bio, rodapé) e não quer mais essas recomendações; só vale trocar "Antonella" nos comentários.
