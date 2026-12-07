@@ -1,39 +1,34 @@
-# Mineração rápida — atividades recreativas/cognitivas para idosos (Brasil, 07/12/2026)
+# Concorrência — atividades recreativas/cognitivas para idosos (Brasil, 07/12/2026)
 
-**Coleta:** logada no Mac, 20 termos, ~2.400 anúncios, 1.028 anunciantes. Depois do filtro, 14 candidatas de infoproduto para idosos. O resto é Método Supera (franquia presencial), casas de repouso, cursos de cuidador, suplementos e materiais infantis.
-**Totais** = página inteira no Brasil (`biblioteca-anuncios.js pagina`, 07/12). **Idade** = anúncio mais antigo visto.
+**Objetivo do dono:** ver a concorrência, não só aprovar ofertas.
+**Coleta:** logada no Mac, 20 termos, ~2.400 anúncios, 1.028 anunciantes; 16 vendem infoproduto para idosos. O resto: Método Supera (franquia presencial), casas de repouso, cursos de cuidador, suplementos e material infantil.
+**Contagem:** "Anúncios" é o total da página inteira no Brasil (`biblioteca-anuncios.js pagina`, 07/12). Quando a consulta falhou, aparece "total não confirmado (X vistos na busca)". "Dias" é a idade do anúncio mais antigo visto.
 
-## Lista A — caras para reposicionar
-| Oferta | O que vende | Preço | Anúncios | Dias | Nota | URLs |
-|---|---|---|---|---|---|---|
-| **Bem Pensar 50+** | apostilas de estimulação cognitiva (+400 atividades) em 4 níveis, impressas e em PDF, com clube mensal | PDF: avulsa R$ 60 · kit Volume 1 R$ 199 ("de R$ 240"); impressa R$ 250; clube R$ 115/mês | 8 | 308 (desde 02/02) | **7 · Média** (0+2+2+2+1) | Biblioteca: https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=107721468960891 · Anúncio: https://www.facebook.com/ads/library/?id=1670341130798741 · Landing: https://bempensar50.com.br/ · Checkout: dentro da loja Nuvemshop (https://bempensar50.com.br/apostilas1/pdf/) |
+## Mapa da concorrência (infoprodutos para idosos)
+| # | Oferta | O que vende / para quem | Preço | Anúncios | Dias | Nota | URLs |
+|---|---|---|---|---|---|---|---|
+| 1 | **Prof.ª Selma** — "Mente Viva: Exercícios para uma Mente Ativa" | exercícios para a mente; venda pelo WhatsApp | não visível (WhatsApp) | total não confirmado (13 anúncios vistos; 54 contando criativos iguais) | 53 (desde 15/10) | a confirmar | Biblioteca: https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1176425608892864 · Anúncio: https://www.facebook.com/ads/library/?id=2358929848243963 · Landing/checkout: sem gateway (WhatsApp) |
+| 2 | **Cantinho das Atividades** — "Mente Ativa 250" + cartilha de 160 exercícios | atividades e exercícios em casa; fala com a filha ("sua mãe, seu pai…") | não visível (WhatsApp) | 21 | 105 (desde 24/08) | 6 ou 7, conforme o preço (1+2+2+0/1+1) | Biblioteca: https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1298386586686189 · Anúncio: https://www.facebook.com/ads/library/?id=1550205529743043 · Landing/checkout: sem gateway (WhatsApp) |
+| 3 | **Projeto Corpo Ativo** | 120 exercícios físicos em PDF para aplicar com idosos (cuidador/profissional) | R$ 29,90 (+ itens de R$ 3,90–13,90) | 17 | 28 | 5 (1+1+2+0+1) | Biblioteca: https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1197528780099375 · Anúncio: https://www.facebook.com/ads/library/?id=1299667762300682 · Landing: https://projeto-corpo-ativo.metodogo.com/ · Checkout: na própria plataforma (metodogo, /go/checkout) |
+| 4 | **Projeto Memória Viva** (página "Vida Ativa 60+") | guia de estimulação cognitiva (anúncios em PT e ES) | R$ 3,90 (visto na busca) | 14 | 28 (desde 09/11) | 4 | Biblioteca: https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=108894961890412 · Landing: https://projeto-memoria-viva.metodogo.com/ |
+| 5 | **Bem Pensar 50+** (já citada em 19/10 como referência) | apostilas de +400 atividades em 4 níveis, impressas e em PDF, com clube mensal; parte dos anúncios vai para um 2.º funil (estimulacaocognitivaidosos.lovable.app) | PDF: avulsa R$ 60 · kit R$ 199; impressa R$ 250; clube R$ 115/mês | 8 | 308 (desde 02/02) | 7 (0+2+2+2+1) | Biblioteca: https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=107721468960891 · Anúncio: https://www.facebook.com/ads/library/?id=1670341130798741 · Landing: https://bempensar50.com.br/ · Checkout: dentro da loja Nuvemshop |
+| 6 | **Prof.ª Dulce** — "Revitalizar a Mente" | +100 atividades; fala com o cuidador profissional | não visível (WhatsApp) | 8 | 17 | 4 | Biblioteca: https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1360937867110755 · Anúncio: https://www.facebook.com/ads/library/?id=2446616805873263 |
+| 7 | **Mari Indica** — "Mente e Movimento" | exercícios bilaterais para idosos | R$ 27 (também R$ 17,90 e R$ 57,90 na página) | 7 | 6 | a observar | Biblioteca: https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1126813497188266 · Anúncio: https://www.facebook.com/ads/library/?id=2164653744182691 · Landing: https://site.atalhopratico.site/exercicios-bilaterais-para-idosos · Checkout: https://pay.kirvano.com/2d84d336-8e61-464b-9638-a65e11d194a9 |
+| 8 | **NeuroAtivação** | +550 atividades cognitivas para pais e avós | R$ 9,90–47 (Cakto) | 7 | 4 | a observar | Biblioteca: https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1434474913083158 · Landing: https://neuroativacao.netlify.app/ · Checkout: https://pay.cakto.com.br/37sbsti_1349946 |
+| 9 | **Acolher na Fé** — "Tarde Tranquila" | 100 atividades por fase do Alzheimer, "visual de adulto" | R$ 19,90 | 4 | 28 | 4 | Biblioteca: https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1404381036092604 · Anúncio: https://www.facebook.com/ads/library/?id=1608841364348704 · Landing: https://acolhernafe.com/tarde-tranquila/ · Checkout: https://pay.kiwify.com.br/4CTpZZi |
+| 10 | **Código da Conversa** — "Vida Ativa 60+" | 400 atividades ilustradas para idosos (uma das ofertas da página) | R$ 27 ("de R$ 127,90") | 55 na página inteira, quase todos de outras ofertas | 3 (esta oferta) | — | Biblioteca: https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1313307705208779 · Landing: https://essenzadigital.vercel.app/ |
+| 11 | **Ana Paula Fernandes** — 304 fichas de estimulação cognitiva | para profissionais (fonoaudiólogos, terapeutas ocupacionais) | R$ 9,90–19,90 (Wiapy) | 15 na página (também vende fichas infantis) | 14 | — | Biblioteca: https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1343040035549014 · Landing: https://estimulacaocognitiva.netlify.app/ |
+| 12 | **AtivaMente** | ebook de atividades para a memória | R$ 37–97 (Kiwify) | 2 | 26 | — | Biblioteca: https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=722903740904295 · Landing: https://8donline.com.br/ativamente |
+| 13 | **NeuroativaMente** | loja de atividades para imprimir; a maior parte é infantil/TDAH, só ~1 anúncio é para idosos | R$ 17,90–47 | 16 (loja inteira) | 10 | — | Biblioteca: https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=121380859260541 · Landing: https://www.lojaneuroativamente.com.br/ |
 
-Sugestão: reposicionar o kit de R$ 199 em PDF por R$ 19,90–27 (atividades por nível de dificuldade), com o volume 2 como upsell. Escala por orçamento: poucos anúncios, mas quase 10 meses no ar.
+**Fora (não é infoproduto modelável):** Memorivex (suplemento com VSL, 60 anúncios); Segredo Milenar da Memória (nutra); Imersão Cognitiva (curso de expert para profissionais); Método Supera (franquia presencial, dezenas de páginas locais).
 
-## Lista B — low ticket
-Nenhuma com nota ≥ 6.
-
-## A confirmar
-| Oferta | O que vende | Anúncios | Dias | Falta | URLs |
-|---|---|---|---|---|---|
-| Cantinho das Atividades ("Mente Ativa 250" + cartilha de 160 exercícios) | atividades e exercícios para o idoso fazer em casa | 21 | 105 (desde 24/08) | preço: a venda é pelo WhatsApp. Com preço ≥ R$ 37 fica nota 7; abaixo disso, 6 (1+2+2+0/1+1) | Biblioteca: https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1298386586686189 · Anúncio: https://www.facebook.com/ads/library/?id=1550205529743043 · Landing/checkout: WhatsApp (api.whatsapp.com) |
-
-Em 25/11 ficou de fora com nota abaixo de 6. Desde então, cresceu.
-
-## A observar (menos de 14 dias, ≥ 6 anúncios)
-| Oferta | O que vende | Preço | Anúncios | Dias | URLs |
-|---|---|---|---|---|---|
-| Mari Indica — "Mente e Movimento" | exercícios bilaterais para idosos | R$ 27 (outros valores na página: R$ 17,90, R$ 57,90) | 7 | 6 | Biblioteca: https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=1126813497188266 · Anúncio: https://www.facebook.com/ads/library/?id=2164653744182691 · Landing: https://site.atalhopratico.site/exercicios-bilaterais-para-idosos · Checkout: https://pay.kirvano.com/2d84d336-8e61-464b-9638-a65e11d194a9 |
-| NeuroativaMente | loja de atividades de estimulação cognitiva para imprimir (crianças e idosos) | R$ 17,90–47 | 16 | 10 | Biblioteca: https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&view_all_page_id=121380859260541 · Anúncio: https://www.facebook.com/ads/library/?id=1015097964429192 · Landing: https://www.lojaneuroativamente.com.br/ · Checkout: dentro da loja Nuvemshop |
-
-## Cortadas (nota < 6 ou fora do critério)
-- **Projeto Corpo Ativo:** 120 exercícios em PDF, R$ 29,90, 17 anúncios, 28 dias → 1+1+2+0+1 = 5. Tem versão em espanhol ("Vida Ativa 60+") na mesma plataforma, com 0 anúncios no Brasil.
-- **Prof.ª Dulce, "Revitalizar a Mente":** 8 anúncios, 17 dias, venda pelo WhatsApp → 4.
-- **Acolher na Fé, "Tarde Tranquila":** 100 atividades por fase do Alzheimer, R$ 19,90, 4 anúncios, 28 dias → 4.
-- **AtivaMente** (R$ 37–97, 2 anúncios), **Vida Ativa 60+ / Código da Conversa** (R$ 27, 3 dias), **NeuroAtivação** (R$ 9,90–47, 4 dias), **Fichas de estimulação cognitiva** (para profissionais, R$ 9,90–19,90): poucos anúncios ou muito novas.
-- **Fora (não é infoproduto modelável):** Memorivex (Silvia Gosewinkel, 60 anúncios: suplemento com VSL); Segredo Milenar da Memória (nutra); Imersão Cognitiva (curso de expert); Método Supera (franquia presencial).
-
-## Leitura do nicho
-- Demanda e anunciantes há muitos: Supera, clínicas e casas de repouso falam de memória e Alzheimer todos os dias. **Infoproduto escalado, quase nenhum:** o maior tem 21 anúncios.
-- Quem compra é a filha ou o cuidador ("sua mãe, seu pai…", "cuidador que leva algo novo se destaca"), não o idoso.
-- Os únicos com tempo de casa (Bem Pensar com 308 dias, Cantinho com 105) vendem kit grande em níveis. Os novos entram a R$ 19,90–27.
+## Leitura da concorrência
+- **Nicho com muita demanda e pouco infoproduto escalado.** Os maiores vendem pelo WhatsApp (Selma e Cantinho), sem página nem checkout, o que sugere que vendem a ofertas de gente mais velha e no "boca a boca digital".
+- **Dois compradores diferentes:**
+  1. a filha ou o filho que cuida dos pais em casa ("sua mãe, seu pai…", "seus pais ou avós");
+  2. o cuidador ou o profissional (Corpo Ativo, Dulce, fichas, Imersão).
+- **Preço:** os novos entram a R$ 19,90–29,90. Só a Bem Pensar sustenta ticket alto (kit de R$ 199, clube de R$ 115/mês) e é a mais antiga (308 dias).
+- **Ângulos em uso:** "+N atividades" (100, 250, 400, 550), "por fase do Alzheimer / com visual de adulto" (Acolher na Fé), "exercícios bilaterais" (Mari), "por níveis de dificuldade" (Bem Pensar), "mente + corpo" (Corpo Ativo).
+- **Lacuna aparente:** ninguém com volume combina página própria, checkout e kit em níveis para a família. Os que têm volume vendem pelo WhatsApp; os que têm página têm poucos anúncios [VALIDAR com garimpo, se for modelar].
+- **Compliance:** memória, Alzheimer e demência são tema de saúde. Prometer prevenir ou tratar tem risco na Meta.
