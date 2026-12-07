@@ -32,11 +32,12 @@ Mineração (dossiê pronto) → aguardando as decisões do dono → Copy de Ofe
 | Tradução (PT-PT) | 🟡 bônus do Plus em PT-PT (feito pela Estrutura a pedido do dono) + glossário | `traducao/pt-PT/bonus-plus-6.md`, `traducao/pt-PT/GLOSSARIO.md` | 2026-12-05 |
 | Edição | ⬜ | — | — |
 | Tráfego | ⬜ | `trafego/` | — |
-| Análise | ✅ auditoria da página no ar (12 correções; 4 bloqueios) | `analises/2026-12-02-analise.md` | 2026-12-02 |
+| Análise | ✅ capacidade de venda da página (07/12) | `analises/2026-12-07-analise.md` | 2026-12-07 |
 
 Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ pronto · ⛔ travado
 
 ## Pedidos entre áreas (abertos)
+- [ ] [2026-12-07] **De** Análise **para** dono/Estrutura: capacidade de venda (`analises/2026-12-07-analise.md`): (1) ligar o checkout (botões dos pacotes ainda desativados); (2) mostrar 1–2 mensagens reais num balão de WhatsApp em "O que vais receber" e o resto desfocado; (3) botão do Plus em verde e destaque, e o do Básico discreto; (4) linha "Só 7 € a mais e levas os 6 bónus" no Plus; (5) 1º botão dentro da 1ª tela (930 → < 844 px) e indo para #planos; (6) foto do Gottman guardada e comprimida no próprio site (hoje 754 KB vindo de gottman.com).
 - [x] [2026-12-05] **De** Estrutura **para** dono: colar `estrutura/pagina/comando-chatgpt-bonus.md` no ChatGPT (6 bónus aprovados) → publicado e conferido.
 - [x] [2026-12-05] **De** Estrutura **para** dono: colar `estrutura/pagina/comando-chatgpt-capas-bonus.md` (as capas dos bónus 4 a 6 dizem "Guia de Emergência", e as palavras das capas partem a meio).
 - [ ] [2026-12-05] **De** Estrutura **para** Tradução: assumir o `traducao/pt-PT/GLOSSARIO.md` (criado pela Estrutura com o processo da Tradução, a pedido do dono).
@@ -56,6 +57,7 @@ Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ 
 O dono decide preço, gateway e bump. Depois: `/diretor-copy-oferta` (sessão Copy) e `/diretor-estrutura` (sessão Estrutura).
 
 ## Histórico (mais recente em cima)
+- [2026-12-07] Análise: capacidade de venda da página: oferta e texto fortes; limitam o checkout desligado, a falta de exemplo de mensagem, o botão do Plus apagado e a diferença de 7 € não dita.
 - [2026-12-05] Dono: mantém a página como está (depoimentos, números, Gottman, urgência, bio, rodapé) e não quer mais essas recomendações; só vale trocar "Antonella" nos comentários.
 - [2026-12-05] Estrutura: capas dos 6 bónus corrigidas e conferidas no ar (texto próprio, sem palavra partida, 0 erros na consola).
 - [2026-12-05] Estrutura: conferiu a página com 6 bónus. Texto, listas, FAQ e remoção do script certos, 0 erros na consola e 0 menções do que saiu; as capas dos bónus 4 a 6 repetem "Guia de Emergência" → comando de ajuste.
