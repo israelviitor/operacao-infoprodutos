@@ -32,3 +32,25 @@
 - **Ângulos em uso:** "+N atividades" (100, 250, 400, 550), "por fase do Alzheimer / com visual de adulto" (Acolher na Fé), "exercícios bilaterais" (Mari), "por níveis de dificuldade" (Bem Pensar), "mente + corpo" (Corpo Ativo).
 - **Lacuna aparente:** ninguém com volume combina página própria, checkout e kit em níveis para a família. Os que têm volume vendem pelo WhatsApp; os que têm página têm poucos anúncios [VALIDAR com garimpo, se for modelar].
 - **Compliance:** memória, Alzheimer e demência são tema de saúde. Prometer prevenir ou tratar tem risco na Meta.
+
+## Comparação com a oferta do dono (07/12)
+Oferta: https://atividades-criativas-idosos.ai.studio. Básico R$ 14,90 (checkout https://pay.cakto.com.br/ejjzenx) · Completo R$ 29,90 com 4 bônus (checkout https://pay.cakto.com.br/3cqxnjn_1376603). +150 atividades, 4 áreas, 3 níveis, letra grande; público: filhos e cuidadores.
+
+**Concorrentes diretos no leilão** (mesma compradora, a filha ou o filho):
+| Concorrente | Anúncios | Funil | Preço | Atividades |
+|---|---|---|---|---|
+| Cantinho das Atividades | 21 | WhatsApp | não visível | 250 + cartilha de 160 |
+| Prof.ª Selma | total não confirmado (13 vistos) | WhatsApp | não visível | — |
+| NeuroAtivação | 7 | página + Cakto | R$ 9,90–47 | +550 |
+| Código da Conversa, "Vida Ativa 60+" | oferta nova (página com 55, quase todos de outras ofertas) | página | R$ 27 | 400 |
+| Acolher na Fé | 4 | página + Kiwify | R$ 19,90 | 100, por fase do Alzheimer |
+| Bem Pensar 50+ | 8 | loja | R$ 60–199 | +400, em níveis |
+
+**Diferenciais visíveis do dono:**
+- página + checkout com níveis e "não é infantil" (letra grande, tema da época), voltada para a família;
+- preço de entrada abaixo de quase todos;
+- único com "Caderno de Memórias da Família" para os netos.
+
+**Ponto fraco:** o número. 150 é o menor do grupo (250/400/550).
+
+**Quem encarece o leilão** (o mesmo público de interesse em memória e idosos): Método Supera (dezenas de páginas locais), casas de repouso, cursos de cuidador e suplementos de memória (Memorivex, 60 anúncios).
