@@ -28,7 +28,7 @@ Mineração (dossiê pronto) → aguardando as decisões do dono → Copy de Ofe
 | Estrutura — entregável | 🟡 especificação pronta (Plus com 6 bônus, aprovado); produção a fazer | `estrutura/entregavel/ESPECIFICACAO.md`, `estrutura/bonus-plus-6.md` | 2026-12-05 |
 | Estrutura — página montada | ✅ seção de bónus (6) no ar e conferida | `estrutura/pagina/conferencia-bonus-2026-12-05.png` | 2026-12-05 |
 | Estrutura — Cakto/gateway | ⬜ (depende da escolha do gateway) | `estrutura/cakto-roteiro.md` | — |
-| Copy de Criativos | ⬜ | `criativos/` | — |
+| Copy de Criativos | 🔵 lote 1 (7 vídeos + 3 imagens, PT-BR) aguardando o dono; depois vai para a Tradução | `criativos/2026-12-07-lote-1.md` | 2026-12-07 |
 | Tradução (PT-PT) | 🟡 bônus do Plus em PT-PT (feito pela Estrutura a pedido do dono) + glossário | `traducao/pt-PT/bonus-plus-6.md`, `traducao/pt-PT/GLOSSARIO.md` | 2026-12-05 |
 | Edição | ⬜ | — | — |
 | Tráfego | ⬜ | `trafego/` | — |
@@ -58,6 +58,7 @@ Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ 
 O dono decide preço, gateway e bump. Depois: `/diretor-copy-oferta` (sessão Copy) e `/diretor-estrutura` (sessão Estrutura).
 
 ## Histórico (mais recente em cima)
+- [2026-12-07] Copy de Criativos: lote 1 (10 ângulos, Marta Leal em 1ª pessoa, PT-BR) no estilo do modelo do dono; comitê aplicado → `criativos/2026-12-07-lote-1.md`. Depois da aprovação do dono, vai para `/diretor-traducao` (PT-PT).
 - [2026-12-07] Análise: capacidade de venda da página: oferta e texto fortes; limitam o checkout desligado, a falta de exemplo de mensagem, o botão do Plus apagado e a diferença de 7 € não dita.
 - [2026-12-05] Dono: mantém a página como está (depoimentos, números, Gottman, urgência, bio, rodapé) e não quer mais essas recomendações; só vale trocar "Antonella" nos comentários.
 - [2026-12-05] Estrutura: capas dos 6 bónus corrigidas e conferidas no ar (texto próprio, sem palavra partida, 0 erros na consola).
