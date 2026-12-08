@@ -97,7 +97,7 @@ export const Counter: React.FC<{to: number; label: string; dur?: number}> = ({to
   const done = f >= dur;
   return (
     <Panel>
-      <div style={{transform: `scale(${a})`, display: 'flex', flexDirection: 'column', alignItems: 'center', background: 'rgba(15,22,56,.88)', border: `6px solid ${theme.yellow}`, borderRadius: 40, padding: '30px 70px', marginTop: -140}}>
+      <div style={{transform: `scale(${a})`, display: 'flex', flexDirection: 'column', alignItems: 'center', background: theme.navyDark + 'E6', border: `6px solid ${theme.yellow}`, borderRadius: 40, padding: '30px 70px', marginTop: -140}}>
         <div style={{...font, fontSize: 300, lineHeight: 1, color: theme.yellow, transform: `scale(${done ? 1 + 0.06 * Math.sin((f - dur) / 3) * Math.exp(-(f - dur) / 12) : 1})`}}>{n}</div>
         <div style={{...font, fontSize: 64, color: theme.white, textAlign: 'center', maxWidth: 820}}>{label}</div>
       </div>

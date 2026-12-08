@@ -3,7 +3,7 @@ import {Take, Look} from './Take';
 import {Captions, Word} from './Captions';
 import {HookTitle, Checklist, BrandReveal, Selo, Counter, Badges, Stars, PriceTag, BigText, Versus, OpCard, CTA, Continhas, CodeWord, BarModel, HookKinetic, Etiqueta, WhatsCard, Conta, HookPunch, HookSticker, HookCard, HookTroca, HookCalendario, HookMarca} from './Graphics';
 import {loadFonts} from './Fonts';
-import {Phone, Notif, NomeTag, CTAFoto, ChatMsg} from './Chat';
+import {Phone, Notif, NomeTag, CTAFoto, ChatMsg, HookBalao} from './Chat';
 import {setLocale} from './i18n';
 import {theme, THEME_DEFAULT} from './theme';
 
@@ -25,6 +25,7 @@ export type Overlay =
   | {t: 'cta'; from: number; to: number; phrase: string; price?: string}
   | {t: 'continhas'; from: number; to: number; marks: {at: number; kind: 'x' | 'risco'; row: number}[]}
   | {t: 'code'; from: number; to: number; word: string; wrong: {idx: number; letter: string; fixAt: number}; at: number[]}
+  | {t: 'hbalao'; from: number; to: number; who: string; text: string; hora: string}
   | {t: 'phone'; from: number; to: number; name: string; msgs: ChatMsg[]; typing?: [number, number][]; status?: string; top?: number; scale?: number}
   | {t: 'notif'; from: number; to: number; hora: string; data: string; app: string; title: string; text: string; at: number}
   | {t: 'nome'; from: number; to: number; name: string; sub?: string; foto?: string; top?: number}
@@ -69,7 +70,8 @@ export const Criativo: React.FC<{cfg: Config}> = ({cfg}) => {
       case 'op': return <OpCard chuteAt={rel(o, o.chuteAt)} certoAt={rel(o, o.certoAt)} />;
       case 'cta': return <CTA phrase={o.phrase} price={o.price} />;
       case 'continhas': return <Continhas marks={o.marks.map((m) => ({...m, at: rel(o, m.at)}))} />;
-      case 'phone': return <Phone name={o.name} status={o.status} top={o.top} scale={o.scale} typing={(o.typing ?? []).map(([a, b]) => [rel(o, a), rel(o, b)] as [number, number])} msgs={o.msgs.map((m) => ({...m, at: rel(o, m.at), del: m.del === undefined ? undefined : rel(o, m.del), typed: m.typed === undefined ? undefined : rel(o, m.typed)}))} />;
+      case 'hbalao': return <HookBalao from={o.who} text={o.text} hora={o.hora} />;
+      case 'phone': return <Phone name={o.name} status={o.status} top={o.top} scale={o.scale} typing={(o.typing ?? []).map(([a, b]) => [rel(o, a), rel(o, b)] as [number, number])} msgs={o.msgs.map((m) => ({...m, at: rel(o, m.at), del: m.del === undefined ? undefined : rel(o, m.del), typed: m.typed === undefined ? undefined : rel(o, m.typed), until: m.until === undefined ? undefined : rel(o, m.until)}))} />;
       case 'notif': return <Notif hora={o.hora} data={o.data} app={o.app} title={o.title} text={o.text} at={rel(o, o.at)} />;
       case 'nome': return <NomeTag name={o.name} sub={o.sub} foto={o.foto} top={o.top} />;
       case 'ctafoto': return <CTAFoto foto={o.foto} name={o.name} phrase={o.phrase} button={o.button} />;
@@ -100,7 +102,7 @@ export const Criativo: React.FC<{cfg: Config}> = ({cfg}) => {
       {cfg.overlays.map((o, i) => (
         <Sequence key={i} from={F(o.from)} durationInFrames={F(o.to) - F(o.from)}>{render(o)}</Sequence>
       ))}
-      <Captions lang={cfg.lang ?? 'pt'} words={cfg.words} keywords={cfg.keys} hide={[...cfg.hide, ...cfg.overlays.filter((o) => !['selo', 'continhas', 'code', 'bar', 'etiqueta', 'whats', 'phone', 'nome'].includes(o.t)).map((o) => [o.from, o.to] as [number, number])]} />
+      <Captions lang={cfg.lang ?? 'pt'} words={cfg.words} keywords={cfg.keys} hide={[...cfg.hide, ...cfg.overlays.filter((o) => !['selo', 'continhas', 'code', 'bar', 'etiqueta', 'whats', 'phone', 'nome', 'notif'].includes(o.t)).map((o) => [o.from, o.to] as [number, number])]} />
       <Audio src={staticFile(cfg.audio)} />
       <Audio src={staticFile(cfg.music)} volume={(f) => cfg.musicVol * interpolate(f, [0, 10, durationInFrames - 45, durationInFrames], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})} />
       {[...cfg.sfx, ...counterSfx].map((s, i) => (

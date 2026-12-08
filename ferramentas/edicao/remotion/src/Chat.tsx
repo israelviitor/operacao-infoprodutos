@@ -2,7 +2,7 @@ import {AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, use
 import {theme} from './theme';
 
 // Tela de WhatsApp (PT-PT) dentro de um telemóvel. Todos os tempos em frames relativos ao início do overlay.
-export type ChatMsg = {me?: boolean; text: string; at: number; del?: number; typed?: number; hora?: string};
+export type ChatMsg = {me?: boolean; text: string; at: number; del?: number; typed?: number; until?: number; hora?: string};
 const f6 = {fontFamily: 'Montserrat', fontWeight: 600} as const;
 const f8 = {fontFamily: 'Montserrat', fontWeight: 800} as const;
 
@@ -22,7 +22,7 @@ export const Phone: React.FC<{name: string; msgs: ChatMsg[]; typing?: [number, n
   const isTyping = typing.some(([s, e]) => f >= s && f < e);
   // texto a ser escrito na caixa (mensagem com typed)
   const draft = msgs.find((m) => m.typed !== undefined && f >= m.typed && f < m.at);
-  const draftText = draft ? draft.text.slice(0, Math.round(interpolate(f, [draft.typed!, draft.at - 3], [0, draft.text.length], {extrapolateRight: 'clamp'}))) : '';
+  const draftText = draft ? draft.text.slice(0, Math.round(interpolate(f, [draft.typed!, draft.until ?? draft.at - 3], [0, draft.text.length], {extrapolateRight: 'clamp'}))) : '';
   const visible = msgs.filter((m) => f >= m.at && !(m.del !== undefined && f >= m.del + 10));
   return (
     <AbsoluteFill style={{alignItems: 'center', paddingTop: top}}>
@@ -129,5 +129,26 @@ export const CTAFoto: React.FC<{foto: string; name: string; phrase: string; butt
       </div>
       <svg width="120" height="130" viewBox="0 0 120 130" style={{marginTop: 20 + arrow, transform: `scale(${b})`}}><path d="M60 5 V95 M20 60 L60 115 L100 60" stroke={theme.yellow} strokeWidth="22" strokeLinecap="round" strokeLinejoin="round" fill="none" /></svg>
     </AbsoluteFill>
+  );
+};
+
+// Gancho "balão": uma mensagem gigante de WhatsApp (de uma amiga), centrada
+export const HookBalao: React.FC<{from: string; text: string; hora: string}> = ({from, text, hora}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const a = spring({frame: f, fps, config: {damping: 10, stiffness: 200}});
+  const fs = text.length < 40 ? 100 : 78;
+  return (
+    <>
+      <AbsoluteFill style={{background: `rgba(20,8,16,${interpolate(f, [0, 6], [0, 0.45], {extrapolateRight: 'clamp'})})`}} />
+      <AbsoluteFill style={{justifyContent: 'center', alignItems: 'center', paddingBottom: 320}}>
+        <div style={{position: 'relative', width: 900, background: '#fff', borderRadius: '50px 50px 50px 8px', padding: '36px 46px 26px', boxShadow: '0 30px 80px rgba(0,0,0,.55)', transform: `scale(${a}) rotate(-2deg)`, transformOrigin: '0% 100%'}}>
+          <div style={{...f8, fontSize: 38, color: '#D6336C'}}>{from}</div>
+          <div style={{...f8, fontWeight: 900, fontSize: fs, color: '#111B21', lineHeight: 1.12, marginTop: 8}}>{text}</div>
+          <div style={{...f6, fontSize: 30, color: '#667781', textAlign: 'right', marginTop: 10}}>{hora}</div>
+          <svg width="60" height="50" viewBox="0 0 60 50" style={{position: 'absolute', left: -26, bottom: 0}}><path d="M60 0 L60 50 L0 50 Q30 40 60 0 Z" fill="#fff" /></svg>
+        </div>
+      </AbsoluteFill>
+    </>
   );
 };

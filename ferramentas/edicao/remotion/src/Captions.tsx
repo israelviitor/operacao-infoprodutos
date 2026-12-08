@@ -53,7 +53,7 @@ export const Captions: React.FC<{words: Word[]; keywords: string[]; hide: [numbe
   const c = chunks.find((ch, i) => t >= ch[0].s && t < (chunks[i + 1] ? chunks[i + 1][0].s : ch[ch.length - 1].e + 0.4));
   if (!c) return null;
   const enter = spring({frame: f - Math.round(c[0].s * fps), fps, config: {damping: 14, stiffness: 220}});
-  const clean = (s: string) => s.replace(/[.,?!]/g, '').toUpperCase();
+  const clean = (s: string) => s.replace(/[.,;:…"“”]/g, '').toUpperCase(); // mantém ? e ! (regra 08/12)
   return (
     <AbsoluteFill style={{top: '61%', height: 'auto', alignItems: 'center'}}>
       <div style={{display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '6px 40px', width: 960, transform: `scale(${0.85 + 0.15 * enter})`}}>
