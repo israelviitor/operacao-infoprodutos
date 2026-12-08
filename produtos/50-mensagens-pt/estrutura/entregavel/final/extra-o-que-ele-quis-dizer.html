@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>O Que Ele Quis Dizer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: bónus e extras do guia, para ler no telemóvel e copiar respostas
+   IDEA a mesma conversa de WhatsApp do guia principal: secções como cartões sobre o papel de parede do chat
+   PICTURE balões de conversa (recebida e enviada) onde há respostas prontas
+   COLOUR fundo bege do chat, topo verde-escuro, balão verde-claro (igual ao guia)
+   TYPE Nunito Sans
+   LAYOUT topo verde com sobretítulo e título; índice de secções fixo; cartões numa coluna de leitura */
+:root{color-scheme:light dark;--bg:light-dark(#efeae2,#0b141a);--paper:light-dark(#fff,#111b21);--ink:light-dark(#111b21,#e9edef);--mute:light-dark(#54656f,#8696a0);--top:light-dark(#008069,#1f2c34);--out:light-dark(#d9fdd3,#005c4b);--in:light-dark(#fff,#202c33);--line:light-dark(#e3ddd3,#26343d);--acc:light-dark(#008069,#00a884);--soft:light-dark(#f6f3ee,#16232b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Nunito Sans",system-ui,sans-serif;margin:0;overflow-x:clip}
+.pad{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:820px;margin:0 auto}
+header{background:var(--top);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 30px);padding-bottom:26px}
+.kick{font-size:14px;font-weight:700;opacity:.85;margin:0 0 6px}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.08;letter-spacing:-.02em;margin:0;font-weight:800}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--paper);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-inset-top,0px);background:var(--paper);z-index:6}
+.tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.tabs a{flex:none;font-size:14px;font-weight:600;white-space:nowrap;color:var(--mute);text-decoration:none;padding:13px 11px;border-bottom:3px solid transparent}
+.tabs a:hover,.tabs a.on{color:var(--acc);border-color:var(--acc)}
+main{padding-block:22px 48px}
+.sec{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 18px 8px;margin:0 0 16px;scroll-margin-top:60px}
+.sec h2{font-size:21px;line-height:1.2;letter-spacing:-.01em;margin:0 0 12px;font-weight:800}
+.sub{background:var(--soft);border-radius:10px;padding:12px 14px 4px;margin:0 0 12px}
+.sub h3{font-size:17px;margin:0 0 8px;font-weight:800;color:var(--acc)}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 12px;padding-left:22px}
+li{margin:0 0 7px}
+li::marker{color:var(--acc);font-weight:800}
+li.chk{list-style:none;margin-left:-22px;display:flex;gap:10px;align-items:flex-start}
+.box{flex:none;width:20px;height:20px;border:2px solid var(--acc);border-radius:5px;margin-top:2px}
+.scroll{overflow-x:auto;margin:0 0 12px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{background:var(--top);color:#fff;text-align:left;padding:8px 10px;font-weight:700}
+td{border-bottom:1px solid var(--line);padding:8px 10px;vertical-align:top}
+.in,.out{position:relative;border-radius:10px;padding:7px 11px 19px;max-width:86%;font-size:16px;line-height:1.4;box-shadow:0 1px .5px rgba(11,20,26,.13)}
+.in{background:var(--in);border-radius:0 10px 10px 10px;margin:0 0 14px;border:1px solid var(--line)}
+.out{background:var(--out);border-radius:10px 0 10px 10px;margin-left:auto}
+.tm{position:absolute;right:8px;bottom:3px;font-size:11px;color:var(--mute);white-space:nowrap}
+.tm b{color:#53bdeb;font-weight:400;margin-left:3px}
+ul:has(.li-resp){list-style:none;padding:0;background:var(--bg);background-image:radial-gradient(color-mix(in srgb,var(--mute) 14%,transparent) 1px,transparent 1.5px);background-size:14px 14px;border-radius:10px;padding:12px}
+.li-resp{margin:0 0 10px}
+.resp{display:flex;flex-direction:column;gap:6px}
+.rot{align-self:flex-start;font-size:13px;font-weight:700;color:var(--acc);background:var(--paper);border-radius:999px;padding:2px 10px;border:1px solid var(--line)}
+.nota{font-size:14px;color:var(--mute);margin:0}
+.copy{align-self:flex-end;font:inherit;font-size:14px;font-weight:700;background:none;border:0;color:var(--acc);cursor:pointer;padding:6px 2px;min-height:40px}
+footer{color:var(--mute);font-size:13px;padding-bottom:40px}
+@media(max-width:600px){.sec{padding:16px 14px 6px}.in,.out{max-width:94%}table{font-size:14px}th,td{padding:6px 6px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);font-weight:700;color:var(--mute);flex:none;max-width:45%}}
+@media print{
+ @page{size:A4;margin:13mm 13mm 14mm}
+ html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ :root{color-scheme:light}
+ body{background:#fff;font-size:11.5pt}
+ nav,.copy,footer{display:none}
+ header.pad{margin:0;padding:10mm 9mm 8mm;border-radius:8px}
+ .wrap{max-width:none}
+ main{padding:6mm 0 0}
+ .pad{padding-left:0;padding-right:0}
+ .sec{break-inside:auto;border-color:#ddd}
+ .sec h2,.sub h3{break-after:avoid}
+ .sub,li,.li-resp,tr,.in{break-inside:avoid}
+ .stack thead{display:table-header-group}.stack tr{display:table-row}.stack td{display:table-cell}.stack td::before{content:none}
+}
+</style>
+</head>
+<body>
+<header class="pad"><div class="wrap"><p class="kick">Extra · Mensagens Secretas</p><h1>O Que Ele Quis Dizer</h1></div></header>
+<nav class="pad" aria-label="Nesta página"><div class="wrap tabs" id="tabs"><a href="#s1">Antes de começar</a><a href="#s2">Parte 1 · Respostas curtas</a><a href="#s3">Parte 2 · Adiamentos</a><a href="#s4">Parte 3 · Silêncios</a><a href="#s5">Parte 4 · Comportamentos</a><a href="#s6">Parte 5 · Frases que pedem cuidado</a><a href="#s7">Cábula rápida</a></div></nav>
+<main class="pad"><div class="wrap">
+<section class="sec" id="s1"><h2>Antes de começar</h2>
+<p>Ninguém lê pensamentos, e este dicionário também não. O que ele faz é mostrar <b>as leituras mais comuns</b> de cada resposta e <b>os sinais</b> que ajudam a decidir qual é a mais provável.</p>
+<p><b>A regra que te protege:</b> quando não tiveres a certeza da leitura, escolhe a mensagem que <b>funciona nas duas</b>. É por isso que as mensagens do guia são leves e sem cobrança: servem tanto se ele estava sem tempo como se estava sem vontade.</p>
+<p><b>Como ler cada entrada:</b></p>
+<ul><li><b>Pode querer dizer:</b> as leituras possíveis, da mais comum para a menos comum.</li><li><b>Como saber:</b> os sinais que distinguem uma leitura da outra.</li><li><b>Usa:</b> a mensagem do guia (com o número) para cada caso.</li></ul>
+</section>
+<section class="sec" id="s2"><h2>Parte 1 · Respostas curtas</h2>
+<div class="sub"><h3>1. "Ok"</h3>
+<ul><li><b>Pode querer dizer:</b> (a) "Percebi, estou no meio de outra coisa"; (b) "Não tenho nada a acrescentar"; (c) "Não me apetece conversar agora".</li><li><b>Como saber:</b> se ele costuma escrever pouco, é (a) ou (b). Se antes escrevia mais e agora só envia "ok", pode ser (c).</li><li><b>Usa:</b> <b>5.1</b> nos três casos. Não cobra e deixa uma isca para ele voltar quando quiser.</li></ul>
+</div>
+<div class="sub"><h3>2. "Ok." (com ponto) ou "Certo."</h3>
+<ul><li><b>Pode querer dizer:</b> (a) maneira seca de escrever, sem intenção; (b) incómodo com algo que disseste.</li><li><b>Como saber:</b> relê <b>a tua</b> última mensagem. Tinha cobrança, ironia ou uma pergunta difícil? Se sim, pode ser (b).</li><li><b>Usa:</b> (a) <b>5.1</b>. (b) Não comentes a resposta e deixa passar 1 dia; depois, se aconteceu mesmo alguma coisa engraçada, a <b>3.5 "Aconteceu agora"</b>.</li></ul>
+</div>
+<div class="sub"><h3>3. Só um riso ("ahah", "eheh", "haha")</h3>
+<ul><li><b>Pode querer dizer:</b> (a) achou piada, mas está sem tempo; (b) achou piada e não sabe como continuar.</li><li><b>Como saber:</b> se o riso veio depressa, é interesse com pouco tempo. Se demorou horas, é falta de assunto.</li><li><b>Usa:</b> <b>5.2</b> (devolve uma pergunta fácil).</li></ul>
+</div>
+<div class="sub"><h3>4. Só um emoji (👍, 😂, ❤️)</h3>
+<ul><li><b>Pode querer dizer:</b> (a) "vi e gostei"; (b) "vi e não tenho resposta"; (c) com ❤️ ou 😍, um carinho sem compromisso.</li><li><b>Como saber:</b> o emoji diz o tom: 👍 é neutro, 😂 é interesse, ❤️ é afeto.</li><li><b>Usa:</b> (a) e (b) <b>5.2</b>. (c) Não respondas com outro coração; espera que ele escreva ou, no dia seguinte, usa a <b>2.3 "Quase"</b>.</li></ul>
+</div>
+<div class="sub"><h3>5. "Fixe" (ou "que bom")</h3>
+<ul><li><b>Pode querer dizer:</b> (a) "fico feliz por ti, mas estou sem energia"; (b) "não percebi porque é que isso é importante".</li><li><b>Como saber:</b> se era uma novidade grande e ele não perguntou nada, pode ser (b): tens de mostrar, não contar.</li><li><b>Usa:</b> <b>5.6</b> (mostra uma foto ou um pormenor em vez de cobrar entusiasmo).</li></ul>
+</div>
+<div class="sub"><h3>6. "Não sei"</h3>
+<ul><li><b>Pode querer dizer:</b> (a) não pensou no assunto; (b) não se quer comprometer com uma resposta.</li><li><b>Como saber:</b> se a pergunta era sobre vocês ("o que é que sentes?"), é quase sempre (b).</li><li><b>Usa:</b> (a) <b>5.4</b>. (b) Não insistas na pergunta; muda o ambiente com a <b>3.2 "Decide por mim"</b>, que é fácil de responder.</li></ul>
+</div>
+</section>
+<section class="sec" id="s3"><h2>Parte 2 · Adiamentos</h2>
+<div class="sub"><h3>7. "Depois falamos"</h3>
+<ul><li><b>Pode querer dizer:</b> (a) "agora não dá mesmo"; (b) "não sei o que dizer agora"; (c) "estou a fugir do assunto".</li><li><b>Como saber:</b> se ele <b>volta</b> no mesmo dia ou no seguinte, era (a). Se o "depois" não chega, é (b) ou (c).</li><li><b>Usa:</b> na leitura (a), a <b>5.3</b> na hora. Nas leituras (b) e (c), basta um "Combinado 🙂" e silêncio. Se ele não voltar em 3 dias, a <b>1.1 "Lembrei-me de ti"</b> (sem referir o "depois" dele).</li></ul>
+</div>
+<div class="sub"><h3>8. "Estou ocupado" ou "Agora não dá"</h3>
+<ul><li><b>Pode querer dizer:</b> (a) ocupado a sério; (b) uma maneira educada de encerrar.</li><li><b>Como saber:</b> quem está ocupado a sério costuma dar um prazo ("saio às 18h") ou voltar depois.</li><li><b>Usa:</b> <b>5.3</b>. Depois, deixa que seja ele a voltar. Se não voltar em alguns dias e ele te tiver contado alguma coisa dele antes, a <b>3.7 "Lembrei-me do que disseste"</b>; se não, a <b>1.1 "Lembrei-me de ti"</b>.</li></ul>
+</div>
+<div class="sub"><h3>9. "Vou ver" (a um convite teu)</h3>
+<ul><li><b>Pode querer dizer:</b> (a) depende mesmo da agenda dele; (b) não quer, mas não quer dizer "não".</li><li><b>Como saber:</b> se ele propõe outra data, é (a). Se não diz mais nada, trata como (b).</li><li><b>Usa:</b> não cobres a resposta e não repitas o convite. Segue com o plano que já tinhas. Dias depois, mete conversa sobre outro assunto com a <b>3.1 "Opinião sincera"</b>: se ele quiser, o convite volta por ele.</li></ul>
+</div>
+<div class="sub"><h3>10. "Talvez"</h3>
+<ul><li><b>Pode querer dizer:</b> (a) quer, mas está inseguro; (b) está a deixar a porta entreaberta sem se comprometer.</li><li><b>Como saber:</b> um "talvez" com pergunta de volta ("a que horas?") é quase um sim.</li><li><b>Usa:</b> na hora, nada além de "Combinado, depois diz-me 🙂". (a) Dias depois, com a conversa outra vez boa, a <b>7.6 "Convite sem pressão"</b> para outro programa. (b) Não insistas no convite; segue com a tua semana.</li></ul>
+</div>
+</section>
+<section class="sec" id="s4"><h2>Parte 3 · Silêncios</h2>
+<div class="sub"><h3>11. Deixou-te no visto (há horas)</h3>
+<ul><li><b>Pode querer dizer:</b> (a) leu à pressa e vai responder depois; (b) não soube o que responder.</li><li><b>Como saber:</b> horas não são dias. Nesta fase, ainda não quer dizer nada.</li><li><b>Usa:</b> <b>nenhuma mensagem.</b> Espera 2 a 3 dias antes de voltares a escrever (é o mesmo prazo do Guia de Emergência e do bónus 5 do Plus).</li></ul>
+</div>
+<div class="sub"><h3>12. Deixou-te no visto (há dias)</h3>
+<ul><li><b>Pode querer dizer:</b> (a) a conversa perdeu o ritmo; (b) ele está a arrefecer; (c) uma fase difícil dele.</li><li><b>Como saber:</b> se ele continua a publicar e a responder a outras pessoas, é (a) ou (b). Se desapareceu de tudo, pode ser (c).</li><li><b>Usa:</b> (a) e (b) <b>1.4 "Pergunta rápida"</b>. (c) <b>1.2 "Sem pressão"</b> (sem perguntar porque é que ele desapareceu).</li></ul>
+</div>
+<div class="sub"><h3>13. Nem viu (desaparecimento total)</h3>
+<ul><li><b>Pode querer dizer:</b> (a) está sem tempo ou sem bateria para conversas; (b) silenciou-te; (c) está a afastar-se.</li><li><b>Como saber:</b> daqui não dá para saber. Por isso a escolha é pelo tempo, e é <b>uma mensagem só</b>, não três seguidas.</li><li><b>Usa:</b> a que combina com o tempo de silêncio:<ul><li>3 dias: <b>1.1 "Lembrei-me de ti"</b>;</li><li>1 semana: <b>1.3 "A música"</b>;</li><li>2 semanas ou mais: <b>1.5 "Bons desejos"</b>.</li></ul></li></ul>
+</div>
+<div class="sub"><h3>14. Vê todos os teus stories, mas não escreve</h3>
+<ul><li><b>Pode querer dizer:</b> (a) curiosidade por ti, sem coragem de meter conversa; (b) hábito de ver tudo, sem intenção.</li><li><b>Como saber:</b> daqui não dá para saber. A mensagem certa serve para as duas leituras.</li><li><b>Usa:</b> <b>1.7 "Foto do momento"</b> ou <b>3.5 "Aconteceu agora"</b>: dão-lhe uma porta fácil para entrar.</li></ul>
+</div>
+</section>
+<section class="sec" id="s5"><h2>Parte 4 · Comportamentos</h2>
+<div class="sub"><h3>15. Responde depressa, mas sempre curto</h3>
+<ul><li><b>Pode querer dizer:</b> (a) gosta de falar contigo, mas escreve pouco; (b) responde por educação.</li><li><b>Como saber:</b> se, além de responder depressa, às vezes faz uma pergunta, é (a).</li><li><b>Usa:</b> <b>4.1 "Pergunta que não me sai da cabeça"</b> ou <b>4.2 "Não vais adivinhar"</b>: a curiosidade puxa respostas maiores.</li></ul>
+</div>
+<div class="sub"><h3>16. Responde, mas nunca pergunta nada de volta</h3>
+<ul><li><b>Pode querer dizer:</b> (a) é tímido ou de poucas palavras; (b) a conversa é mais importante para ti do que para ele.</li><li><b>Como saber:</b> vê quem puxou os últimos assuntos. Se os dois últimos foram teus, o próximo é dele.</li><li><b>Usa:</b> <b>2.3 "Quase"</b> e depois espera que ele puxe o próximo assunto.</li></ul>
+</div>
+<div class="sub"><h3>17. Demora horas, sempre</h3>
+<ul><li><b>Pode querer dizer:</b> (a) é o ritmo dele (trabalho, rotina); (b) não dá prioridade à conversa.</li><li><b>Como saber:</b> se ele demora mas responde bem e com perguntas, é (a).</li><li><b>Usa:</b> (a) acompanha o ritmo dele, sem cobrar a demora. (b) Deixa de responder em segundos e, quando ele aparecer, a <b>8.1 "Agenda cheia"</b>.</li></ul>
+</div>
+<div class="sub"><h3>18. Só aparece à noite ou de madrugada</h3>
+<ul><li><b>Pode querer dizer:</b> (a) é o único horário livre dele; (b) procura companhia, não conversa.</li><li><b>Como saber:</b> se de dia desaparece e de madrugada fica carinhoso, é (b).</li><li><b>Usa:</b> <b>8.5 "Limite com carinho"</b>.</li></ul>
+</div>
+<div class="sub"><h3>19. Despede-se cedo com "Boa noite"</h3>
+<ul><li><b>Pode querer dizer:</b> (a) está mesmo cansado; (b) a conversa não estava a ser boa para ele.</li><li><b>Como saber:</b> se a conversa vinha a correr bem e ele encerrou, é (a).</li><li><b>Usa:</b> não estiques a conversa e não escrevas na manhã seguinte. Deixa que seja ele a puxar o próximo assunto; se em 2 ou 3 dias não o fizer, a <b>3.3 "Teoria"</b>.</li></ul>
+</div>
+<div class="sub"><h3>20. "Estou cansado" ou "dia puxado"</h3>
+<ul><li><b>Pode querer dizer:</b> (a) quer desabafar; (b) quer ficar sossegado.</li><li><b>Como saber:</b> se ele conta o que aconteceu, quer (a). Se fica pelo "cansado", quer (b).</li><li><b>Usa:</b> (a) agora, ouve-o e faz uma pergunta sobre o que ele contou; no dia seguinte, a <b>6.3 "Dia difícil"</b>. (b) Uma mensagem curta e acolhedora e deixa-o descansar; se o cansaço se arrastar durante dias, a <b>5.5</b>.</li></ul>
+</div>
+<div class="sub"><h3>21. "E tu?" (devolve a pergunta)</h3>
+<ul><li><b>Pode querer dizer:</b> interesse. É um bom sinal.</li><li><b>Usa:</b> responde a sério e aproveita o momento para aprofundar com a <b>6.5 "Pergunta profunda"</b> (à noite) ou a <b>3.1 "Opinião sincera"</b>.</li></ul>
+</div>
+<div class="sub"><h3>22. "Ahah, és doida" ou outra brincadeira</h3>
+<ul><li><b>Pode querer dizer:</b> carinho em tom de brincadeira. Ele está à vontade contigo.</li><li><b>Usa:</b> entra no jogo. À noite, com a conversa boa, a <b>4.6 "Frase a meio"</b>; se for hora de encerrar, a <b>2.6 "Boa noite"</b>.</li></ul>
+</div>
+</section>
+<section class="sec" id="s6"><h2>Parte 5 · Frases que pedem cuidado</h2>
+<div class="sub"><h3>23. "Preciso de um tempo" ou "Preciso de espaço"</h3>
+<ul><li><b>Pode querer dizer:</b> exatamente isso. Não há leitura escondida que valha a pena forçar.</li><li><b>Usa:</b> respeita. Uma resposta curta e serena (ex.: "Está bem, respeito. Fica bem 🙂") e silêncio. Se quiseres deixar a porta aberta mais tarde, a <b>8.6 "Porta aberta"</b>.</li></ul>
+</div>
+<div class="sub"><h3>24. "Estou a conhecer outra pessoa"</h3>
+<ul><li><b>Pode querer dizer:</b> que ele está noutra história agora.</li><li><b>Usa:</b> nenhuma mensagem para "reconquistar". Se quiseres, responde com educação ("Obrigada por me dizeres. Fica bem 🙂") e dedica a tua energia a ti.</li></ul>
+</div>
+</section>
+<section class="sec" id="s7"><h2>Cábula rápida (para tirar print)</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Ele enviou</th><th>Usa</th></tr></thead><tbody><tr><td data-l="Ele enviou">"Ok" / "Ok."</td><td data-l="Usa">5.1</td></tr><tr><td data-l="Ele enviou">Riso ou emoji</td><td data-l="Usa">5.2</td></tr><tr><td data-l="Ele enviou">"Fixe" / "Que bom"</td><td data-l="Usa">5.6</td></tr><tr><td data-l="Ele enviou">"Não sei"</td><td data-l="Usa">5.4 ou 3.2</td></tr><tr><td data-l="Ele enviou">"Depois falamos" / "Estou ocupado"</td><td data-l="Usa">5.3</td></tr><tr><td data-l="Ele enviou">No visto há horas</td><td data-l="Usa">Nada (espera 2 a 3 dias)</td></tr><tr><td data-l="Ele enviou">No visto há dias</td><td data-l="Usa">1.4</td></tr><tr><td data-l="Ele enviou">Desaparecimento de 3 dias / 1 semana / 2 semanas</td><td data-l="Usa">1.1 / 1.3 / 1.5</td></tr><tr><td data-l="Ele enviou">Vê os stories e não escreve</td><td data-l="Usa">1.7 ou 3.5</td></tr><tr><td data-l="Ele enviou">Rápido mas curto</td><td data-l="Usa">4.1 ou 4.2</td></tr><tr><td data-l="Ele enviou">Nunca pergunta de volta</td><td data-l="Usa">2.3</td></tr><tr><td data-l="Ele enviou">Só de madrugada</td><td data-l="Usa">8.5</td></tr><tr><td data-l="Ele enviou">"Estou cansado"</td><td data-l="Usa">6.3</td></tr><tr><td data-l="Ele enviou">"E tu?"</td><td data-l="Usa">6.5 ou 3.1</td></tr><tr><td data-l="Ele enviou">"Preciso de espaço"</td><td data-l="Usa">Respeita (8.6 mais tarde)</td></tr><tr><td data-l="Ele enviou">"Estou a conhecer outra pessoa"</td><td data-l="Usa">Nenhuma mensagem para reconquistar</td></tr></tbody></table></div>
+</section>
+</div></main>
+<footer class="pad"><div class="wrap">Mensagens Secretas · Uso pessoal: não partilhes este material.</div></footer>
+<script>
+{
+document.addEventListener("click",async e=>{const b=e.target.closest(".copy");if(!b)return;try{await navigator.clipboard.writeText(b.dataset.t);b.textContent="Copiada ✓"}catch(_){b.textContent="Seleciona o texto para copiar"}setTimeout(()=>b.textContent="Copiar resposta",1800)});
+const links=[...document.querySelectorAll("#tabs a")];
+if("IntersectionObserver" in window&&links.length){const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+en.target.id));const on=links.find(a=>a.classList.contains("on"));if(on)on.scrollIntoView({block:"nearest",inline:"nearest"})}})},{rootMargin:"-30% 0px -60% 0px"});document.querySelectorAll(".sec").forEach(s=>io.observe(s))}
+}
+</script>
+</body>
+</html>

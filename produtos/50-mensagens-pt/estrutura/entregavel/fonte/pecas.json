@@ -1,0 +1,56 @@
+[
+ {
+  "slug": "bonus-1-guia-de-emergencia",
+  "kicker": "Bónus 1 · Pacote Plus",
+  "titulo": "Guia de Emergência das Mensagens",
+  "secoes": 15
+ },
+ {
+  "slug": "bonus-2-formula-do-controlo-emocional",
+  "kicker": "Bónus 2 · Pacote Plus",
+  "titulo": "A Fórmula do Controlo Emocional",
+  "secoes": 6
+ },
+ {
+  "slug": "bonus-3-desvendar-a-concorrencia",
+  "kicker": "Bónus 3 · Pacote Plus",
+  "titulo": "Desvendar a Concorrência",
+  "secoes": 5
+ },
+ {
+  "slug": "bonus-4-comeca-por-aqui",
+  "kicker": "Bónus 4 · Pacote Plus",
+  "titulo": "Começa por Aqui: a Primeira Mensagem (5 aulas curtas)",
+  "secoes": 5
+ },
+ {
+  "slug": "bonus-5-ele-deixou-te-no-visto",
+  "kicker": "Bónus 5 · Pacote Plus",
+  "titulo": "Ele Deixou-te no Visto (3 aulas curtas)",
+  "secoes": 3
+ },
+ {
+  "slug": "bonus-6-ja-enviei-mensagens-a-mais",
+  "kicker": "Bónus 6 · Pacote Plus",
+  "titulo": "Já Enviei Mensagens a Mais: Estraguei Tudo? (2 aulas curtas)",
+  "secoes": 2
+ },
+ {
+  "slug": "extra-respostas-prontas",
+  "kicker": "Extra · Mensagens Secretas",
+  "titulo": "Respostas Prontas para Quando Ele Voltar a Dar Sinal",
+  "secoes": 12
+ },
+ {
+  "slug": "extra-plano-contacto-zero-7-dias",
+  "kicker": "Extra · Mensagens Secretas",
+  "titulo": "Plano Contacto Zero de 7 Dias",
+  "secoes": 12
+ },
+ {
+  "slug": "extra-o-que-ele-quis-dizer",
+  "kicker": "Extra · Mensagens Secretas",
+  "titulo": "O Que Ele Quis Dizer",
+  "secoes": 7
+ }
+]

@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Desvendar a Concorrência</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: bónus e extras do guia, para ler no telemóvel e copiar respostas
+   IDEA a mesma conversa de WhatsApp do guia principal: secções como cartões sobre o papel de parede do chat
+   PICTURE balões de conversa (recebida e enviada) onde há respostas prontas
+   COLOUR fundo bege do chat, topo verde-escuro, balão verde-claro (igual ao guia)
+   TYPE Nunito Sans
+   LAYOUT topo verde com sobretítulo e título; índice de secções fixo; cartões numa coluna de leitura */
+:root{color-scheme:light dark;--bg:light-dark(#efeae2,#0b141a);--paper:light-dark(#fff,#111b21);--ink:light-dark(#111b21,#e9edef);--mute:light-dark(#54656f,#8696a0);--top:light-dark(#008069,#1f2c34);--out:light-dark(#d9fdd3,#005c4b);--in:light-dark(#fff,#202c33);--line:light-dark(#e3ddd3,#26343d);--acc:light-dark(#008069,#00a884);--soft:light-dark(#f6f3ee,#16232b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Nunito Sans",system-ui,sans-serif;margin:0;overflow-x:clip}
+.pad{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:820px;margin:0 auto}
+header{background:var(--top);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 30px);padding-bottom:26px}
+.kick{font-size:14px;font-weight:700;opacity:.85;margin:0 0 6px}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.08;letter-spacing:-.02em;margin:0;font-weight:800}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--paper);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-inset-top,0px);background:var(--paper);z-index:6}
+.tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.tabs a{flex:none;font-size:14px;font-weight:600;white-space:nowrap;color:var(--mute);text-decoration:none;padding:13px 11px;border-bottom:3px solid transparent}
+.tabs a:hover,.tabs a.on{color:var(--acc);border-color:var(--acc)}
+main{padding-block:22px 48px}
+.sec{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 18px 8px;margin:0 0 16px;scroll-margin-top:60px}
+.sec h2{font-size:21px;line-height:1.2;letter-spacing:-.01em;margin:0 0 12px;font-weight:800}
+.sub{background:var(--soft);border-radius:10px;padding:12px 14px 4px;margin:0 0 12px}
+.sub h3{font-size:17px;margin:0 0 8px;font-weight:800;color:var(--acc)}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 12px;padding-left:22px}
+li{margin:0 0 7px}
+li::marker{color:var(--acc);font-weight:800}
+li.chk{list-style:none;margin-left:-22px;display:flex;gap:10px;align-items:flex-start}
+.box{flex:none;width:20px;height:20px;border:2px solid var(--acc);border-radius:5px;margin-top:2px}
+.scroll{overflow-x:auto;margin:0 0 12px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{background:var(--top);color:#fff;text-align:left;padding:8px 10px;font-weight:700}
+td{border-bottom:1px solid var(--line);padding:8px 10px;vertical-align:top}
+.in,.out{position:relative;border-radius:10px;padding:7px 11px 19px;max-width:86%;font-size:16px;line-height:1.4;box-shadow:0 1px .5px rgba(11,20,26,.13)}
+.in{background:var(--in);border-radius:0 10px 10px 10px;margin:0 0 14px;border:1px solid var(--line)}
+.out{background:var(--out);border-radius:10px 0 10px 10px;margin-left:auto}
+.tm{position:absolute;right:8px;bottom:3px;font-size:11px;color:var(--mute);white-space:nowrap}
+.tm b{color:#53bdeb;font-weight:400;margin-left:3px}
+ul:has(.li-resp){list-style:none;padding:0;background:var(--bg);background-image:radial-gradient(color-mix(in srgb,var(--mute) 14%,transparent) 1px,transparent 1.5px);background-size:14px 14px;border-radius:10px;padding:12px}
+.li-resp{margin:0 0 10px}
+.resp{display:flex;flex-direction:column;gap:6px}
+.rot{align-self:flex-start;font-size:13px;font-weight:700;color:var(--acc);background:var(--paper);border-radius:999px;padding:2px 10px;border:1px solid var(--line)}
+.nota{font-size:14px;color:var(--mute);margin:0}
+.copy{align-self:flex-end;font:inherit;font-size:14px;font-weight:700;background:none;border:0;color:var(--acc);cursor:pointer;padding:6px 2px;min-height:40px}
+footer{color:var(--mute);font-size:13px;padding-bottom:40px}
+@media(max-width:600px){.sec{padding:16px 14px 6px}.in,.out{max-width:94%}table{font-size:14px}th,td{padding:6px 6px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);font-weight:700;color:var(--mute);flex:none;max-width:45%}}
+@media print{
+ @page{size:A4;margin:13mm 13mm 14mm}
+ html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ :root{color-scheme:light}
+ body{background:#fff;font-size:11.5pt}
+ nav,.copy,footer{display:none}
+ header.pad{margin:0;padding:10mm 9mm 8mm;border-radius:8px}
+ .wrap{max-width:none}
+ main{padding:6mm 0 0}
+ .pad{padding-left:0;padding-right:0}
+ .sec{break-inside:auto;border-color:#ddd}
+ .sec h2,.sub h3{break-after:avoid}
+ .sub,li,.li-resp,tr,.in{break-inside:avoid}
+ .stack thead{display:table-header-group}.stack tr{display:table-row}.stack td{display:table-cell}.stack td::before{content:none}
+}
+</style>
+</head>
+<body>
+<header class="pad"><div class="wrap"><p class="kick">Bónus 3 · Pacote Plus</p><h1>Desvendar a Concorrência</h1></div></header>
+<nav class="pad" aria-label="Nesta página"><div class="wrap tabs" id="tabs"><a href="#s1">Abertura</a><a href="#s2">Parte 1 · Porque é que competir não resulta</a><a href="#s3">Parte 2 · Os 4 pilares de quem é escolhida</a><a href="#s4">Parte 3 · Situações reais</a><a href="#s5">Parte 4 · Checklist da mulher escolhida</a></div></nav>
+<main class="pad"><div class="wrap">
+<section class="sec" id="s1"><h2>Abertura</h2>
+<p>Vai haver sempre outras mulheres interessantes por perto: no trabalho, no Instagram, nas apps. Competir com elas é cansativo e não resulta. Este bónus mostra o que faz um homem continuar a escolher-te, sem disputas.</p>
+</section>
+<section class="sec" id="s2"><h2>Parte 1 · Porque é que competir não resulta</h2>
+<ul><li><b>Comparares-te tira-te do teu jogo.</b> Quando tentas ser mais bonita, mais engraçada ou mais disponível do que outra, deixas de ser tu, e foste tu que ele achou interessante.</li><li><b>Disponibilidade total não é vantagem.</b> Quem está sempre à distância de um "olá" perde o mistério.</li><li><b>Ciúmes por mensagem afastam.</b> "Quem é esta que pôs gosto na tua foto?" é cobrança, e a cobrança ativa o Ciclo Cobra-Foge.</li></ul>
+</section>
+<section class="sec" id="s3"><h2>Parte 2 · Os 4 pilares de quem é escolhida</h2>
+<div class="sub"><h3>1. Ser fácil de conversar</h3>
+<p>Ele volta para onde a conversa é leve. Mensagens sem cobrança, com humor e curiosidade (as das categorias 3 e 4 do guia) fazem com que a conversa contigo seja a melhor parte do dia dele.</p>
+</div>
+<div class="sub"><h3>2. Ter vida própria</h3>
+<p>Tens planos, assuntos e amigas. Isso cria o que mais ninguém pode copiar: histórias tuas. Usa as mensagens 1.6 "Novidade" e 7.4 "Mudança real".</p>
+</div>
+<div class="sub"><h3>3. Lembrar-te do que é dele</h3>
+<p>Lembrar-te da entrevista que ele tinha, do jogo, do dia difícil. Atenção aos pormenores é rara e marca. Usa as mensagens 3.7 e 6.3.</p>
+</div>
+<div class="sub"><h3>4. Saber sair de cena</h3>
+<p>Quem sabe terminar uma conversa no ponto alto deixa vontade de mais. Usa a 2.6 "Boa noite" e a 6.4 "Boa conversa".</p>
+</div>
+</section>
+<section class="sec" id="s4"><h2>Parte 3 · Situações reais</h2>
+<div class="sub"><h3>"Uma colega dele está sempre a comentar as fotos dele"</h3>
+<ul><li><b>Não faças:</b> comentar logo a seguir nem perguntar quem é.</li><li><b>Faz:</b> nada nas redes. Na conversa, sê a pessoa com quem ele fala a sério, não a que vigia.</li></ul>
+</div>
+<div class="sub"><h3>"Ele falou-me de uma mulher que conheceu"</h3>
+<ul><li><b>Não faças:</b> interrogatórios.</li><li><b>Faz:</b> responde com tranquilidade e muda de assunto para algo vosso. A segurança atrai mais do que os ciúmes.</li></ul>
+</div>
+<div class="sub"><h3>"Ele anda a falar com outras nas apps"</h3>
+<ul><li>Enquanto não tiverem combinado exclusividade, ele é livre, e tu também.</li><li><b>Faz:</b> continua com a tua vida e com a tua rotina de mensagens leves, sem pressão. Se queres exclusividade, isso é uma conversa ao vivo, com calma, não um ultimato por mensagem.</li></ul>
+</div>
+<div class="sub"><h3>"Ele está numa relação com outra pessoa"</h3>
+<ul><li><b>Respeita.</b> Se ele está com alguém, a decisão é dele, e o teu valor não muda por isso.</li><li><b>Não faças:</b> enviar mensagem para "testar", falar mal da outra pessoa ou oferecer-te como opção.</li><li><b>Faz:</b> cuida de ti e segue em frente. Se um dia ele te voltar a procurar, livre, responde como na Situação 12 do Guia de Emergência e vê se a conversa ainda faz sentido para ti.</li></ul>
+</div>
+</section>
+<section class="sec" id="s5"><h2>Parte 4 · Checklist da mulher escolhida</h2>
+<ul><li class="chk"><span class="box"></span>As minhas mensagens são leves e sem cobrança.</li><li class="chk"><span class="box"></span>Tenho planos esta semana que não dependem dele.</li><li class="chk"><span class="box"></span>Lembro-me de algo que ele me contou e que posso mencionar.</li><li class="chk"><span class="box"></span>Sei terminar a conversa no melhor momento.</li><li class="chk"><span class="box"></span>Não vigio as redes dele.</li><li class="chk"><span class="box"></span>Respeito o espaço e as escolhas dele, e as minhas.</li></ul>
+</section>
+</div></main>
+<footer class="pad"><div class="wrap">Mensagens Secretas · Uso pessoal: não partilhes este material.</div></footer>
+<script>
+{
+document.addEventListener("click",async e=>{const b=e.target.closest(".copy");if(!b)return;try{await navigator.clipboard.writeText(b.dataset.t);b.textContent="Copiada ✓"}catch(_){b.textContent="Seleciona o texto para copiar"}setTimeout(()=>b.textContent="Copiar resposta",1800)});
+const links=[...document.querySelectorAll("#tabs a")];
+if("IntersectionObserver" in window&&links.length){const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+en.target.id));const on=links.find(a=>a.classList.contains("on"));if(on)on.scrollIntoView({block:"nearest",inline:"nearest"})}})},{rootMargin:"-30% 0px -60% 0px"});document.querySelectorAll(".sec").forEach(s=>io.observe(s))}
+}
+</script>
+</body>
+</html>
