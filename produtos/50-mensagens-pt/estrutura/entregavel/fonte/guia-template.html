@@ -1,0 +1,125 @@
+<title>50 Mensagens Prontas</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: um guia para ler e escolher a mensagem certa (versão final PT-PT, igual ao protótipo aprovado)
+   IDEA uma conversa de WhatsApp: cada mensagem é um balão enviado, com a situação no "carimbo" de data
+   PICTURE os próprios balões de conversa, sobre o papel de parede do chat
+   COLOUR fundo bege do chat, verde-escuro do topo, balão verde-claro, um tom por gatilho
+   TYPE Nunito Sans em todo o texto
+   LAYOUT topo verde com título, regras e filtros; separadores de categoria fixos; cartões em 2–3 colunas; no telemóvel, uma coluna */
+:root{color-scheme:light dark;--bg:light-dark(#efeae2,#0b141a);--paper:light-dark(#fff,#111b21);--ink:light-dark(#111b21,#e9edef);--mute:light-dark(#54656f,#8696a0);--top:light-dark(#008069,#1f2c34);--topink:#fff;--out:light-dark(#d9fdd3,#005c4b);--pill:light-dark(#fff,#182229);--line:light-dark(#e3ddd3,#26343d);--acc:light-dark(#008069,#00a884)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 "Nunito Sans",system-ui,sans-serif;margin:0;overflow-x:clip}
+.pad{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--top);color:var(--topink);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 32px);padding-bottom:28px}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0 0 8px;font-weight:800}
+.lead{margin:0 0 20px;max-width:62ch;opacity:.92}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:0 0 16px;padding:0;list-style:none}
+.rules li{background:rgba(255,255,255,.12);border-radius:10px;padding:10px 12px;font-size:14px;line-height:1.4}
+.rules b{display:block;font-size:15px}
+details.gat{margin:0 0 20px;background:rgba(255,255,255,.08);border-radius:10px;padding:0 12px}
+details.gat summary{cursor:pointer;font-weight:700;font-size:15px;padding:10px 0;min-height:44px;display:flex;align-items:center}
+details.gat ul{list-style:none;margin:0 0 12px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:8px}
+details.gat li{font-size:14px;line-height:1.4}
+details.gat li b{display:block;font-size:15px}
+details.gat li i,.chip i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:7px;font-style:normal;vertical-align:0}
+.flab{font-size:14px;margin:0 0 8px;opacity:.9}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:inherit;font-size:14px;font-weight:600;border:0;border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer;background:rgba(255,255,255,.16);color:#fff}
+.chip:hover{background:rgba(255,255,255,.26)}
+.chip[aria-pressed=true]{background:#fff;color:#0b3d33}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--paper);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-inset-top,0px);background:var(--paper);z-index:6}
+.tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.tab{flex:none;font:inherit;font-size:15px;font-weight:600;white-space:nowrap;border:0;background:none;color:var(--mute);padding:14px 12px;border-bottom:3px solid transparent;cursor:pointer}
+.tab[aria-selected=true]{color:var(--acc);border-color:var(--acc)}
+.tab small{font-weight:400;margin-left:4px}
+main{padding-block:24px 56px}
+.status{color:var(--mute);font-size:14px;margin:0 0 14px}
+.cat{margin:0 0 34px}
+.cat h2{font-size:24px;line-height:1.15;letter-spacing:-.01em;margin:0 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px;align-items:start}
+.card{background:var(--paper);border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.chat{background:var(--bg);background-image:radial-gradient(color-mix(in srgb,var(--mute) 14%,transparent) 1px,transparent 1.5px);background-size:14px 14px;padding:14px 12px 16px;display:flex;flex-direction:column;gap:10px}
+.head{display:flex;align-items:baseline;gap:8px}
+.num{font-weight:800;color:var(--acc);font-size:15px}
+.ttl{font-weight:800;font-size:16px}
+.sit{align-self:center;background:var(--pill);color:var(--mute);font-size:13px;line-height:1.35;border-radius:8px;padding:5px 10px;text-align:center;max-width:94%;box-shadow:0 1px .5px rgba(11,20,26,.13)}
+.att{align-self:flex-end;background:var(--out);border-radius:8px;padding:5px;max-width:78%}
+.att div{height:88px;border-radius:6px;display:grid;place-items:center;text-align:center;font-size:13px;color:var(--mute);padding:8px;background:repeating-linear-gradient(135deg,color-mix(in srgb,var(--mute) 12%,transparent) 0 8px,transparent 8px 16px)}
+.out{align-self:flex-end;position:relative;background:var(--out);border-radius:10px 0 10px 10px;padding:7px 10px 18px;max-width:86%;font-size:16px;line-height:1.4;box-shadow:0 1px .5px rgba(11,20,26,.13)}
+.out::after{content:"";position:absolute;right:-7px;top:0;border:0 solid transparent;border-left:8px solid var(--out);border-bottom:9px solid transparent}
+.out .tm{position:absolute;right:8px;bottom:3px;font-size:11px;color:var(--mute);white-space:nowrap}
+.out .tm b{color:#53bdeb;font-weight:400;margin-left:3px}
+.copy{align-self:flex-end;font:inherit;font-size:13px;font-weight:600;background:none;border:0;color:var(--acc);cursor:pointer;padding:4px 2px;min-height:32px}
+.body{padding:12px 14px 14px;display:grid;gap:10px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:13px;font-weight:600;border-radius:999px;padding:3px 10px;background:color-mix(in srgb,var(--c) 16%,var(--paper));color:var(--ink);border:1px solid color-mix(in srgb,var(--c) 45%,transparent)}
+.row{font-size:15px;line-height:1.45;margin:0}
+.row b{display:block;font-size:13px;color:var(--mute);font-weight:700}
+.empty{background:var(--paper);border-radius:14px;padding:28px;text-align:center;color:var(--mute)}
+footer{color:var(--mute);font-size:13px;padding-bottom:40px}
+@media(max-width:600px){.out{max-width:92%}.rules{grid-template-columns:1fr 1fr}.rules li:last-child{grid-column:1/-1}}
+@media(max-width:340px){.rules{grid-template-columns:1fr}}
+</style>
+
+<header class="pad"><div class="wrap">
+  <h1>50 Mensagens Prontas</h1>
+  <p class="lead">Escolhe pela situação, não pela ordem. Cada mensagem mostra quando a usar, o gatilho que ativa e o que fazer se ele responder.</p>
+  <ul class="rules">__REGRAS__</ul>
+  <details class="gat"><summary>O que faz cada gatilho?</summary><ul>__GATILHOS__</ul></details>
+  <p class="flab">Filtrar por gatilho</p>
+  <div class="chips" id="chips"></div>
+</div></header>
+
+<nav class="pad"><div class="wrap tabs" id="tabs" role="tablist"></div></nav>
+
+<main class="pad"><div class="wrap">
+  <p class="status" id="status"></p>
+  <div id="list"></div>
+</div></main>
+<footer class="pad"><div class="wrap">Mensagens Secretas · 50 Mensagens Prontas · Uso pessoal: não partilhes este material.</div></footer>
+
+<script>
+{
+const DATA=__DATA__;
+const G=__GCOR__;
+const FILT=__FILT__;
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+const colorOf=t=>{const k=t.toLowerCase();const g=G.find(([n])=>k.includes(n.toLowerCase()));return g?g[1]:"#8696a0"};
+const tagsOf=m=>m.gat.split(/\s\+\s/).map(t=>t.trim()).filter(Boolean);
+const matches=(m,f)=>{if(!f)return true;const k=m.gat.toLowerCase();return f.split(" / ").some(x=>k.includes(x.toLowerCase().slice(0,7)))};
+let cat=0,filt="";
+const chips=document.getElementById("chips"),tabs=document.getElementById("tabs"),list=document.getElementById("list"),status=document.getElementById("status");
+chips.innerHTML=['<button class="chip" data-f="" aria-pressed="true">Todos</button>'].concat(FILT.map(f=>`<button class="chip" data-f="${esc(f)}" aria-pressed="false"><i style="background:${colorOf(f)}"></i>${esc(f)}</button>`)).join("");
+tabs.innerHTML=['<button class="tab" role="tab" data-c="0" aria-selected="true">Todas<small>50</small></button>'].concat(DATA.map(c=>`<button class="tab" role="tab" data-c="${c.n}" aria-selected="false">${esc(c.name)}<small>${c.items.length}</small></button>`)).join("");
+const card=m=>`<article class="card">
+<div class="chat">
+<div class="head"><span class="num">${esc(m.id)}</span><span class="ttl">${esc(m.title)}</span></div>
+<div class="sit">${esc(m.sit)}</div>
+${m.att?`<div class="att"><div>${esc(m.att)}</div></div>`:""}
+<div class="out">${esc(m.msg)}<span class="tm">enviada<b>✓✓</b></span></div>
+<button class="copy" data-t="${esc(m.msg)}">Copiar mensagem</button>
+</div>
+<div class="body">
+<div class="tags">${tagsOf(m).map(t=>`<span class="tag" style="--c:${colorOf(t)}">${esc(t)}</span>`).join("")}</div>
+<p class="row"><b>Porque funciona</b>${esc(m.why)}</p>
+<p class="row"><b>${esc(m.ifq)}</b>${esc(m.if)}</p>
+${m.adapt?`<p class="row"><b>Adapta</b>${esc(m.adapt)}</p>`:""}
+</div></article>`;
+function render(){
+  let shown=0;
+  const html=DATA.filter(c=>!cat||c.n===cat).map(c=>{const it=c.items.filter(m=>matches(m,filt));shown+=it.length;return it.length?`<section class="cat"><h2>${c.n}. ${esc(c.name)}</h2><div class="grid">${it.map(card).join("")}</div></section>`:""}).join("");
+  list.innerHTML=html||'<div class="empty">Nenhuma mensagem com esse gatilho nesta categoria. Escolhe outro separador ou “Todos”.</div>';
+  status.textContent=`${shown} mensage${shown===1?"m":"ns"}${filt?` com o gatilho ${filt.toLowerCase()}`:""}${cat?` em “${DATA.find(c=>c.n===cat).name}”`:""}`;
+}
+chips.addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;filt=b.dataset.f;chips.querySelectorAll(".chip").forEach(x=>x.setAttribute("aria-pressed",x===b));render()});
+tabs.addEventListener("click",e=>{const b=e.target.closest(".tab");if(!b)return;cat=+b.dataset.c;tabs.querySelectorAll(".tab").forEach(x=>x.setAttribute("aria-selected",x===b));render();const h=document.querySelector("header").offsetHeight;if(window.scrollY>h)window.scrollTo({top:h,behavior:"smooth"})});
+list.addEventListener("click",async e=>{const b=e.target.closest(".copy");if(!b)return;try{await navigator.clipboard.writeText(b.dataset.t);b.textContent="Copiada ✓"}catch(_){b.textContent="Seleciona o texto para copiar"}setTimeout(()=>b.textContent="Copiar mensagem",1800)});
+render();
+}
+</script>

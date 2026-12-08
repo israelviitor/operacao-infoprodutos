@@ -27,7 +27,7 @@ Mineração (dossiê pronto) → aguardando as decisões do dono → Copy de Ofe
 |---|---|---|---|
 | Mineração / dossiê | ✅ pronto (6 melhorias aguardam o dono) | `dossie.md` | 2026-12-02 |
 | Copy de Oferta (promessa, página, VSL) | ⬜ | `copy/` | — |
-| Estrutura — entregável | 🟡 PT-BR pronto: 50 mensagens + 6 bónus do Plus + order bump (comitê). PT-PT das 50 mensagens ✅. Falta: PT-PT dos bónus e do bump (Tradução) → montagem no formato do protótipo + PDF | `estrutura/entregavel/fonte/` (`mensagens-50.md`, `bonus/`, `bump-respostas-prontas.md`) | 2026-12-08 |
+| Estrutura — entregável | 🔵 guia principal PT-PT pronto (interativo + PDF de 20 p.), aguardando conferência do dono. Bónus e bump: PT-BR pronto, aguardando PT-PT (Tradução) | `estrutura/entregavel/final/guia-50-mensagens.html`, `guia-50-mensagens.pdf` · https://claude.ai/artifact/R8jq8TPjuz9MbAJt3JzxeK | 2026-12-08 |
 | Estrutura — página montada | ✅ seção de bónus (6) no ar e conferida | `estrutura/pagina/conferencia-bonus-2026-12-05.png` | 2026-12-05 |
 | Estrutura — Hotmart | ⬜ roteiro depois da Tradução (pedido do dono, 08/12) | `estrutura/hotmart-roteiro.md` | — |
 | Copy de Criativos | 🔵 lote 1 (7 vídeos + 3 imagens, PT-BR) aguardando o dono; depois vai para a Tradução | `criativos/2026-12-07-lote-1.md` | 2026-12-07 |
@@ -42,7 +42,7 @@ Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ 
 - [ ] [2026-12-08] **De** Edição **para** Tráfego: 7 criativos em vídeo MS01–MS07 (PT-PT) em `edicao/videos/` e na página https://claude.ai/artifact/37FuRvKL3qXZn7DNuNm4tq — subir depois da aprovação do dono.
 - [ ] [2026-12-08] **De** Tradução **para** Estrutura: os 6 bónus do Plus e o order bump estão em PT-PT → `traducao/pt-PT/bonus-plus-conteudo-final.md` (só texto final; as notas ">" são internas, não diagramar). Montar o guia interativo, os PDFs e o roteiro da Hotmart.
 - [x] [2026-12-08] (feito em 2026-12-08 → `traducao/pt-PT/bonus-plus-conteudo-final.md`) **De** Estrutura **para** Tradução: passar para PT-PT ("tu", `traducao/pt-PT/GLOSSARIO.md`) os 6 bónus do Plus (`estrutura/entregavel/fonte/bonus/bonus-1` a `bonus-6`) e o order bump (`estrutura/entregavel/fonte/bump-respostas-prontas.md`). Os nomes dos bónus têm de ficar iguais aos do ar (`traducao/pt-PT/bonus-plus-6.md`). Os números (1.1, 5.3…) referem-se às 50 mensagens. Depois volta para a Estrutura montar no formato do protótipo + PDF e fazer o roteiro da Hotmart.
-- [ ] [2026-12-08] **De** Tradução **para** Estrutura: diagramar o PDF das 50 mensagens a partir de `traducao/pt-PT/mensagens-50-final.md` (só PT-PT).
+- [x] [2026-12-08] (feito: `estrutura/entregavel/final/guia-50-mensagens.html` + `.pdf`; interativo em https://claude.ai/artifact/R8jq8TPjuz9MbAJt3JzxeK) **De** Tradução **para** Estrutura: diagramar o PDF das 50 mensagens a partir de `traducao/pt-PT/mensagens-50-final.md` (só PT-PT).
 - [ ] [2026-12-08] **De** Tradução **para** Estrutura/dono: vitrine na página (em "O que vais receber", balão de WhatsApp) com o texto PT-PT final — **1.1** (situação: "Ele não responde há 3 dias") "Vi uma coisa hoje que me lembrou de ti e ri-me sozinha. Depois conto-te 😄" e **5.1** (situação: "Ele respondeu só 'ok'") "Combinado! Depois conto-te uma história boa 😉"; resto desfocado com "+ 48 mensagens no guia".
 - [x] [2026-12-07] (feito em 2026-12-08 → `traducao/pt-PT/mensagens-50-final.md`) **De** Estrutura **para** Tradução: passar `estrutura/entregavel/fonte/mensagens-50.md` para PT-PT ("tu", glossário; notas no fim do arquivo). Depois volta para a Estrutura diagramar o PDF.
 - [x] [2026-12-07] **De** Estrutura **para** Copy de Oferta (decidido pelo dono em 2026-12-08: 1.1 e 5.1): escolher as 2 mensagens de vitrine **do guia** (sugestão: 1.1 "Lembrei de você" e 5.1 "Ele respondeu ok"), atendendo à etapa (2) do pedido de vitrine abaixo — a etapa (1) está feita.
@@ -67,6 +67,7 @@ Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ 
 O dono decide preço, gateway e bump. Depois: `/diretor-copy-oferta` (sessão Copy) e `/diretor-estrutura` (sessão Estrutura).
 
 ## Histórico (mais recente em cima)
+- [2026-12-08] Estrutura: guia principal em PT-PT montado no formato do protótipo (interativo, interface em PT-PT, filtros, separadores e botão de copiar; 0 erros, 390 px sem scroll lateral) + PDF diagramado de 20 p. Gerado por `fonte/montar-guia.py` a partir de `traducao/pt-PT/mensagens-50-final.md`.
 - [2026-12-08] Edição: MS01–MS07 renderizados (PT-PT, ganchos variados, Marta só em 1ª pessoa com "2.800 mulheres ajudadas") e publicados na página de download.
 - [2026-12-08] Tradução: conteúdo dos 6 bónus do Plus e do order bump em PT-PT (fiel, "tu", nomes iguais aos do ar; volta para PT-BR sem diferença de sentido; comitê: 6 correções aplicadas) → `traducao/pt-PT/bonus-plus-conteudo.md` e `-final.md`. Estrutura avisada.
 - [2026-12-08] Estrutura: conteúdo completo em PT-BR dos 6 bónus do Plus (Guia de Emergência com 13 situações, Controle Emocional, Concorrência e as aulas 5/3/2) e do order bump (30 respostas prontas para 10 formas de ele voltar, diferente do bónus 5). Comitê: Ajustar, aplicado. Pedido aberto para a Tradução.
