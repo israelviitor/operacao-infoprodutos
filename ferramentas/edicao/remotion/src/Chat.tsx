@@ -98,11 +98,11 @@ export const NomeTag: React.FC<{name: string; sub?: string; foto?: string; top?:
   const a = spring({frame: f - 4, fps, config: {damping: 12, stiffness: 200}});
   return (
     <AbsoluteFill style={{alignItems: 'center', paddingTop: top}}>
-      <div style={{display: 'flex', alignItems: 'center', gap: 18, background: '#fff', borderRadius: 999, padding: foto ? '10px 40px 10px 10px' : '16px 44px', boxShadow: '0 14px 40px rgba(0,0,0,.45)', transform: `scale(${a}) rotate(-2deg)`}}>
+      <div style={{display: 'flex', alignItems: 'center', gap: 18, background: '#fff', borderRadius: 999, padding: foto ? '10px 40px 10px 10px' : '18px 48px', borderRadius: 40, boxShadow: '0 14px 40px rgba(0,0,0,.45)', transform: `scale(${a}) rotate(-2deg)`}}>
         {foto && <Img src={staticFile(foto)} style={{width: 92, height: 92, borderRadius: 99, objectFit: 'cover', border: `5px solid ${theme.yellow}`}} />}
         <div>
-          <div style={{...f8, fontSize: 52, color: theme.navyDark, lineHeight: 1}}>{name}</div>
-          {sub && <div style={{...f6, fontSize: 28, color: '#555', marginTop: 4}}>{sub}</div>}
+          <div style={{...f8, fontWeight: 900, fontSize: 58, color: theme.navyDark, lineHeight: 1}}>{name}</div>
+          {sub && <div style={{...f8, fontSize: 34, color: theme.navyLight, marginTop: 6}}>{sub}</div>}
         </div>
       </div>
     </AbsoluteFill>

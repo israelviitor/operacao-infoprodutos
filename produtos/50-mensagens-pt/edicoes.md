@@ -20,4 +20,5 @@ Fotos da Marta (Drive "Fotos - Marta"): café (principal), "três momentos" (tel
 ## Vídeos
 | Data | Vídeo | Versão | Status | Arquivo |
 |---|---|---|---|---|
-| 2026-12-08 | MS01 — teste de estilo (0–28 s) | teste | 🔵 aguardando aprovação do dono | `edicao/videos/MS01-teste-estilo.mp4` |
+| 2026-12-08 | MS01 — teste de estilo (0–28 s) | teste | ↩️ dono gostou do celular/digitação; pediu foto da Marta só em 1ª pessoa, com nome | `edicao/videos/MS01-teste-estilo.mp4` |
+| 2026-12-08 | MS01 — teste de estilo v2 | teste | 🔵 aguardando o dono | `edicao/videos/MS01-teste-estilo-v2.mp4` |
