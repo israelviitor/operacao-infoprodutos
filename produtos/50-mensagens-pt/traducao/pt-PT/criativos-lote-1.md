@@ -114,4 +114,4 @@ Com tanta prática que já tive, fiz com que amigas que não sabiam o que respon
 - "tarô" → "tarot" · "amarração" → "amarrações".
 
 ## Frases incompletas no original
-- Criativo 5, Body: "vai deixá-lo curioso ele estará lá" — acrescentei só o "e" para a frase fechar.
+- Criativo 5, Body: "vai deixá-lo curioso ele estará lá" — acrescentado o "e" (confirmado pelo dono).
