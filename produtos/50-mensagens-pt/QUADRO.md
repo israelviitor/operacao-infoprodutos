@@ -10,6 +10,7 @@ Guia digital com 50 mensagens prontas para mulheres em Portugal cujo homem esfri
 Mineração (dossiê pronto) → aguardando as decisões do dono → Copy de Oferta + Estrutura.
 
 ## Decisões do dono (valem para todas as áreas)
+- [2026-12-08] **Gateway: Hotmart** (substitui a busca de gateway com MB Way/Cakto). Entregável no formato do protótipo interativo (https://claude.ai/artifact/7sCnmPybaUF8hL1MWP3UnV), em PT-PT, pronto para a Hotmart.
 - [2026-12-08] **50 mensagens do guia aprovadas** (`estrutura/entregavel/fonte/mensagens-50.md`, PT-BR) → seguem para PT-PT. **Vitrine na página: mensagens 1.1 ("Lembrei de você") e 5.1 ("Ele respondeu ok")**.
 - [2026-12-05] **Página no ar: o dono mantém como está** os depoimentos, os números (+2.800, 4,9/5), "resultados reais", a frase dos "estudos", a citação do Gottman, a bio da autora, a urgência ("tempo limitado") e o rodapé. **Nenhuma área volta a recomendar essas mudanças.** A única que ele considera válida é trocar o nome "Antonella" nos comentários (ele mesmo faz).
 - [2026-12-05] **Pacote Plus com 6 bónus** (eram 15): Guia de Emergência das Mensagens · A Fórmula do Controlo Emocional · Desvendar a Concorrência · Começa por Aqui: a Primeira Mensagem (5 aulas curtas) · Ele Deixou-te no Visto (3 aulas curtas) · Já Enviei Mensagens a Mais: Estraguei Tudo? (2 aulas curtas). Sai a Linguagem Corporal. Vale para página, checkout, criativos e entregável (`estrutura/bonus-plus-6.md`).
@@ -63,6 +64,7 @@ Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ 
 O dono decide preço, gateway e bump. Depois: `/diretor-copy-oferta` (sessão Copy) e `/diretor-estrutura` (sessão Estrutura).
 
 ## Histórico (mais recente em cima)
+- [2026-12-08] Dono: gateway Hotmart; entregável no formato do protótipo interativo, em PT-PT.
 - [2026-12-08] Edição: áudios C01–C07 ligados aos vídeos MS01–MS07 (C03, C04 e C07 gravados com a variação 1 do gancho); teste de estilo do MS01.
 - [2026-12-08] Tradução: 7 criativos em vídeo (versão do dono) em PT-PT, trato por tu, CTA "Saber mais" → `traducao/pt-PT/criativos-lote-1.md`.
 - [2026-12-08] Tradução (feita na sessão Análise): 50 mensagens em PT-PT. Dono aprovou o texto PT-BR e a vitrine 1.1 + 5.1. Comitê: Ajustar (1 item), aplicado; volta sem diferença de sentido.
