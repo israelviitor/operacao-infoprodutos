@@ -63,6 +63,7 @@ Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ 
 O dono decide preço, gateway e bump. Depois: `/diretor-copy-oferta` (sessão Copy) e `/diretor-estrutura` (sessão Estrutura).
 
 ## Histórico (mais recente em cima)
+- [2026-12-08] Tradução: 7 criativos em vídeo (versão do dono) em PT-PT, trato por tu, CTA "Saber mais" → `traducao/pt-PT/criativos-lote-1.md`.
 - [2026-12-08] Tradução (feita na sessão Análise): 50 mensagens em PT-PT. Dono aprovou o texto PT-BR e a vitrine 1.1 + 5.1. Comitê: Ajustar (1 item), aplicado; volta sem diferença de sentido.
 - [2026-12-07] Estrutura (pedido do dono na sessão Análise): 50 mensagens do guia escritas em PT-BR, 8 categorias, 8 gatilhos explícitos, cada uma com situação / por que funciona / se ele responder. Comitê: 7 refeitas por soarem a cobrança, repetições cortadas; aplicado.
 - [2026-12-07] Copy de Criativos: lote 1 (10 ângulos, Marta Leal em 1ª pessoa, PT-BR) no estilo do modelo do dono; comitê aplicado → `criativos/2026-12-07-lote-1.md`. Depois da aprovação do dono, vai para `/diretor-traducao` (PT-PT).
