@@ -27,3 +27,20 @@
 | jeito de falar | maneira de falar |
 | dar espaço a ele | dar-lhe espaço |
 | apoio / suporte | apoio |
+
+### Acrescentado em 2026-12-08 (50 mensagens)
+| PT-BR | PT-PT (usar) |
+|---|---|
+| você (ele, nas mensagens) | tu ("lembrou-me de ti", "conto-te") |
+| sumiço | desaparecimento |
+| conexão (gatilho) | ligação |
+| legal (resposta seca) | fixe |
+| textão | testamentos |
+| briga / brigar | discussão / discutir |
+| lugar | sítio |
+| detalhe | pormenor |
+| boba (coisa) | parva |
+| clima (da conversa) | ambiente |
+| curtir (gostar de algo) | gostar de |
+| chuveiro | duche |
+| Ciclo Cobra-Foge / cobrança | mantido (nome do mecanismo) |
