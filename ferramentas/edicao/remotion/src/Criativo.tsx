@@ -3,6 +3,7 @@ import {Take, Look} from './Take';
 import {Captions, Word} from './Captions';
 import {HookTitle, Checklist, BrandReveal, Selo, Counter, Badges, Stars, PriceTag, BigText, Versus, OpCard, CTA, Continhas, CodeWord, BarModel, HookKinetic, Etiqueta, WhatsCard, Conta, HookPunch, HookSticker, HookCard, HookTroca, HookCalendario, HookMarca} from './Graphics';
 import {loadFonts} from './Fonts';
+import {Phone, Notif, NomeTag, CTAFoto, ChatMsg} from './Chat';
 import {setLocale} from './i18n';
 import {theme, THEME_DEFAULT} from './theme';
 
@@ -24,6 +25,10 @@ export type Overlay =
   | {t: 'cta'; from: number; to: number; phrase: string; price?: string}
   | {t: 'continhas'; from: number; to: number; marks: {at: number; kind: 'x' | 'risco'; row: number}[]}
   | {t: 'code'; from: number; to: number; word: string; wrong: {idx: number; letter: string; fixAt: number}; at: number[]}
+  | {t: 'phone'; from: number; to: number; name: string; msgs: ChatMsg[]; typing?: [number, number][]; status?: string; top?: number; scale?: number}
+  | {t: 'notif'; from: number; to: number; hora: string; data: string; app: string; title: string; text: string; at: number}
+  | {t: 'nome'; from: number; to: number; name: string; sub?: string; foto?: string; top?: number}
+  | {t: 'ctafoto'; from: number; to: number; foto: string; name: string; phrase: string; button: string}
   | {t: 'hpunch'; from: number; to: number; lines: string[]; at: number[]; emph: string[]; dim?: number}
   | {t: 'hsticker'; from: number; to: number; items: {text: string; at: number; yellow?: boolean; size?: number; rot?: number}[]; dim?: number}
   | {t: 'hcard'; from: number; to: number; label: string; q: string; qAt: number; emph: string[]}
@@ -39,7 +44,7 @@ export type Config = {
   audio: string; words: Word[]; music: string; musicVol: number; dur: number;
   scenes: Scene[]; overlays: Overlay[]; hide: [number, number][]; keys: string[];
   sfx: {at: number; name: 'impact' | 'pop' | 'boom' | 'ding' | 'tick' | 'whoosh' | 'sinos' | 'riser' | 'brilho' | 'carrilhao'; vol?: number}[];
-  lang?: 'pt' | 'en'; brandImg?: string; brandName?: [string, string]; brandTags?: string[]; theme?: Partial<typeof THEME_DEFAULT>;
+  lang?: 'pt' | 'en' | 'ptpt'; brandImg?: string; brandName?: [string, string]; brandTags?: string[]; theme?: Partial<typeof THEME_DEFAULT>;
 };
 const DEF_VOL = {impact: 0.45, pop: 0.3, boom: 0.4, ding: 0.35, tick: 0.2, whoosh: 0.35, sinos: 0.3, riser: 0.3, brilho: 0.3, carrilhao: 0.3};
 
@@ -64,6 +69,10 @@ export const Criativo: React.FC<{cfg: Config}> = ({cfg}) => {
       case 'op': return <OpCard chuteAt={rel(o, o.chuteAt)} certoAt={rel(o, o.certoAt)} />;
       case 'cta': return <CTA phrase={o.phrase} price={o.price} />;
       case 'continhas': return <Continhas marks={o.marks.map((m) => ({...m, at: rel(o, m.at)}))} />;
+      case 'phone': return <Phone name={o.name} status={o.status} top={o.top} scale={o.scale} typing={(o.typing ?? []).map(([a, b]) => [rel(o, a), rel(o, b)] as [number, number])} msgs={o.msgs.map((m) => ({...m, at: rel(o, m.at), del: m.del === undefined ? undefined : rel(o, m.del), typed: m.typed === undefined ? undefined : rel(o, m.typed)}))} />;
+      case 'notif': return <Notif hora={o.hora} data={o.data} app={o.app} title={o.title} text={o.text} at={rel(o, o.at)} />;
+      case 'nome': return <NomeTag name={o.name} sub={o.sub} foto={o.foto} top={o.top} />;
+      case 'ctafoto': return <CTAFoto foto={o.foto} name={o.name} phrase={o.phrase} button={o.button} />;
       case 'hpunch': return <HookPunch lines={o.lines} emph={o.emph} dim={o.dim} at={o.at.map((x) => rel(o, x))} />;
       case 'hsticker': return <HookSticker dim={o.dim} items={o.items.map((x) => ({...x, at: rel(o, x.at)}))} />;
       case 'hcard': return <HookCard label={o.label} q={o.q} emph={o.emph} qAt={rel(o, o.qAt)} />;
@@ -84,14 +93,14 @@ export const Criativo: React.FC<{cfg: Config}> = ({cfg}) => {
     <AbsoluteFill style={{background: '#000'}}>
       {cfg.scenes.map((s, i) => (
         <Sequence key={i} from={F(s.from)} durationInFrames={F(s.to) - F(s.from)}>
-          <Take src={s.src} kind={/\.(png|jpe?g)$/i.test(s.src) ? 'folha' : 'video'} dur={F(s.to) - F(s.from)} zoomIn={s.zoomIn ?? i % 2 === 0} startFrom={s.startFrom} focusY={s.focusY} />
+          <Take src={s.src} kind={/marta-/.test(s.src) ? 'foto' : /\.(png|jpe?g)$/i.test(s.src) ? 'folha' : 'video'} dur={F(s.to) - F(s.from)} zoomIn={s.zoomIn ?? i % 2 === 0} startFrom={s.startFrom} focusY={s.focusY} />
         </Sequence>
       ))}
       <Look />
       {cfg.overlays.map((o, i) => (
         <Sequence key={i} from={F(o.from)} durationInFrames={F(o.to) - F(o.from)}>{render(o)}</Sequence>
       ))}
-      <Captions lang={cfg.lang ?? 'pt'} words={cfg.words} keywords={cfg.keys} hide={[...cfg.hide, ...cfg.overlays.filter((o) => !['selo', 'continhas', 'code', 'bar', 'etiqueta', 'whats'].includes(o.t)).map((o) => [o.from, o.to] as [number, number])]} />
+      <Captions lang={cfg.lang ?? 'pt'} words={cfg.words} keywords={cfg.keys} hide={[...cfg.hide, ...cfg.overlays.filter((o) => !['selo', 'continhas', 'code', 'bar', 'etiqueta', 'whats', 'phone', 'nome'].includes(o.t)).map((o) => [o.from, o.to] as [number, number])]} />
       <Audio src={staticFile(cfg.audio)} />
       <Audio src={staticFile(cfg.music)} volume={(f) => cfg.musicVol * interpolate(f, [0, 10, durationInFrames - 45, durationInFrames], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})} />
       {[...cfg.sfx, ...counterSfx].map((s, i) => (

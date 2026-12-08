@@ -5,7 +5,7 @@ export const loadFonts = () => {
   loaded = true;
   const h = delayRender('fonts');
   Promise.all(
-    [800, 900].map((w) => {
+    [600, 700, 800, 900].map((w) => {
       const f = new FontFace('Montserrat', `url(${staticFile(`fonts/montserrat-latin-${w}-normal.woff2`)})`, {weight: String(w)});
       return f.load().then((ff) => (document as any).fonts.add(ff));
     })

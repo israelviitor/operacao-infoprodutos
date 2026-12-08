@@ -31,7 +31,7 @@ Mineração (dossiê pronto) → aguardando as decisões do dono → Copy de Ofe
 | Estrutura — Cakto/gateway | ⬜ (depende da escolha do gateway) | `estrutura/cakto-roteiro.md` | — |
 | Copy de Criativos | 🔵 lote 1 (7 vídeos + 3 imagens, PT-BR) aguardando o dono; depois vai para a Tradução | `criativos/2026-12-07-lote-1.md` | 2026-12-07 |
 | Tradução (PT-PT) | 🟡 50 mensagens do guia em PT-PT ✅ (2 tradutores + volta + comitê) · bônus do Plus em PT-PT · glossário | `traducao/pt-PT/mensagens-50-final.md`, `traducao/pt-PT/mensagens-50.md`, `traducao/pt-PT/bonus-plus-6.md`, `traducao/pt-PT/GLOSSARIO.md` | 2026-12-08 |
-| Edição | ⬜ | — | — |
+| Edição | 🔵 teste de estilo do MS01 aguardando o dono; correspondência áudio → criativo em `edicoes.md` | `edicoes.md`, `edicao/videos/` | 2026-12-08 |
 | Tráfego | ⬜ | `trafego/` | — |
 | Análise | ✅ capacidade de venda da página (07/12) | `analises/2026-12-07-analise.md` | 2026-12-07 |
 
@@ -63,6 +63,7 @@ Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ 
 O dono decide preço, gateway e bump. Depois: `/diretor-copy-oferta` (sessão Copy) e `/diretor-estrutura` (sessão Estrutura).
 
 ## Histórico (mais recente em cima)
+- [2026-12-08] Edição: áudios C01–C07 ligados aos vídeos MS01–MS07 (C03, C04 e C07 gravados com a variação 1 do gancho); teste de estilo do MS01.
 - [2026-12-08] Tradução: 7 criativos em vídeo (versão do dono) em PT-PT, trato por tu, CTA "Saber mais" → `traducao/pt-PT/criativos-lote-1.md`.
 - [2026-12-08] Tradução (feita na sessão Análise): 50 mensagens em PT-PT. Dono aprovou o texto PT-BR e a vitrine 1.1 + 5.1. Comitê: Ajustar (1 item), aplicado; volta sem diferença de sentido.
 - [2026-12-07] Estrutura (pedido do dono na sessão Análise): 50 mensagens do guia escritas em PT-BR, 8 categorias, 8 gatilhos explícitos, cada uma com situação / por que funciona / se ele responder. Comitê: 7 refeitas por soarem a cobrança, repetições cortadas; aplicado.

@@ -605,6 +605,9 @@ export const HookMarca: React.FC<{lines: string[]; mark: string; markAt: number}
   const {fps} = useVideoConfig();
   const a = popIn(f, 0, fps, 12);
   const sweep = interpolate(f, [markAt, markAt + 7], [0, 100], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const words = lines.join(' ').split(' ');
+  const baseFs = Math.min(130, ...lines.map((l) => Math.floor(900 / (l.replace(mark, '').length * 0.7 + 0.01))));
+  const markFs = Math.min(170, Math.floor(880 / (mark.length * 0.74)));
   return (
     <>
       <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,0) 30%, rgba(0,0,0,.65) 75%)'}} />
@@ -614,9 +617,9 @@ export const HookMarca: React.FC<{lines: string[]; mark: string; markAt: number}
             {l.split(' ').map((w, k) => w === mark ? (
               <span key={k} style={{position: 'relative', display: 'inline-block', margin: '0 18px 0 0'}}>
                 <span style={{position: 'absolute', left: -14, top: 18, bottom: 6, width: `calc(${sweep}% + ${sweep > 0 ? 28 : 0}px)`, background: theme.yellow, transform: 'skewX(-8deg)', borderRadius: 8}} />
-                <span style={{position: 'relative', ...font, fontSize: 170, lineHeight: 1.05, color: sweep > 50 ? theme.navyDark : theme.white}}>{w}</span>
+                <span style={{position: 'relative', ...font, fontSize: markFs, lineHeight: 1.05, color: sweep > 50 ? theme.navyDark : theme.white}}>{w}</span>
               </span>
-            ) : <span key={k} style={{display: 'inline-block', margin: '0 26px 0 0', ...font, fontSize: 130, lineHeight: 1.05, color: theme.white, textShadow: '0 10px 30px rgba(0,0,0,.7)'}}>{w}</span>)}
+            ) : <span key={k} style={{display: 'inline-block', margin: '0 26px 0 0', ...font, fontSize: baseFs, lineHeight: 1.05, color: theme.white, textShadow: '0 10px 30px rgba(0,0,0,.7)'}}>{w}</span>)}
           </div>
         ))}
       </AbsoluteFill>

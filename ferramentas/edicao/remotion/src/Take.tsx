@@ -1,7 +1,7 @@
 import {AbsoluteFill, Img, OffthreadVideo, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 
 // Take de vídeo (já padronizado 1080x1920) ou folha (PNG) com Ken Burns + entrada "punch"
-export const Take: React.FC<{src: string; kind: 'video' | 'folha'; dur: number; zoomIn?: boolean; startFrom?: number; focusY?: number}> = ({src, kind, dur, zoomIn = true, startFrom = 0, focusY = 50}) => {
+export const Take: React.FC<{src: string; kind: 'video' | 'folha' | 'foto'; dur: number; zoomIn?: boolean; startFrom?: number; focusY?: number}> = ({src, kind, dur, zoomIn = true, startFrom = 0, focusY = 50}) => {
   const f = useCurrentFrame();
   const kb = interpolate(f, [0, dur], zoomIn ? [1.0, 1.12] : [1.12, 1.0], {extrapolateRight: 'clamp'});
   const punch = interpolate(f, [0, 6], [1.16, 1], {extrapolateRight: 'clamp'});
@@ -11,6 +11,13 @@ export const Take: React.FC<{src: string; kind: 'video' | 'folha'; dur: number; 
     return (
       <AbsoluteFill style={{transform: `scale(${kb * punch})`, filter: `${grade} blur(${blur}px)`}}>
         <OffthreadVideo src={staticFile(src)} startFrom={startFrom} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+      </AbsoluteFill>
+    );
+  }
+  if (kind === 'foto') {
+    return (
+      <AbsoluteFill style={{transform: `scale(${kb * punch})`, transformOrigin: `50% ${focusY}%`, filter: `${grade} blur(${blur}px)`}}>
+        <Img src={staticFile(src)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: `50% ${focusY}%`}} />
       </AbsoluteFill>
     );
   }

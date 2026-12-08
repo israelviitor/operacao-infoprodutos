@@ -44,7 +44,7 @@ export const chunk = (ws: Word[], fnSet: Set<string> = FN): Word[][] => {
   return res;
 };
 
-export const Captions: React.FC<{words: Word[]; keywords: string[]; hide: [number, number][]; lang?: 'pt' | 'en'}> = ({words, keywords, hide, lang = 'pt'}) => {
+export const Captions: React.FC<{words: Word[]; keywords: string[]; hide: [number, number][]; lang?: 'pt' | 'en' | 'ptpt'}> = ({words, keywords, hide, lang = 'pt'}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const t = f / fps;
