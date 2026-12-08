@@ -22,7 +22,7 @@ Fotos da Marta (Drive "Fotos - Marta"): café (principal), "três momentos" (tel
 |---|---|---|---|---|
 | 2026-12-08 | MS01 — teste de estilo (0–28 s) | teste | ↩️ dono gostou do celular/digitação; pediu foto da Marta só em 1ª pessoa, com nome | `edicao/videos/MS01-teste-estilo.mp4` |
 | 2026-12-08 | MS01 — teste de estilo v2 | teste | ✅ aprovado (com ajuste: pontuação da legenda só ? e !) | `edicao/videos/MS01-teste-estilo-v2.mp4` |
-| 2026-12-08 | MS01 a MS07 — lote 1 completo | v1 | 🔵 entregue, aguardando o dono | `edicao/videos/MS0N.mp4` · página: https://claude.ai/artifact/37FuRvKL3qXZn7DNuNm4tq |
+| 2026-12-08 | MS01 a MS07 — lote 1 completo | v1 | ✅ aprovado pelo dono (08/12) | `edicao/videos/MS0N.mp4` · página: https://claude.ai/artifact/37FuRvKL3qXZn7DNuNm4tq |
 
 ### Notas do lote 1 (08/12)
 - Gancho com design diferente em cada vídeo: MS01 marca-texto · MS02 frase gigante · MS03 notificação no ecrã bloqueado · MS04 "Bom dia ☀️" a chegar no WhatsApp · MS05 card com pergunta · MS06 stickers · MS07 balão de mensagem de uma amiga.
