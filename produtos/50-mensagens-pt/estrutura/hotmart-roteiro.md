@@ -3,14 +3,11 @@
 > Estrutura, 2026-12-08. Para o dono executar no painel (app.hotmart.com). Nós não temos acesso ao painel.
 > Fontes: Central de Ajuda oficial da Hotmart, lida em 08/12/2026 (artigos no fim). O que a Central não documenta está marcado **[CONFERIR NO PAINEL]**.
 > Textos de cada produto: `copy/hotmart-descricoes.md` (PT-PT, prontos para colar). Logos: `estrutura/hotmart-logos-prompts.md`.
-> Arquivos para subir: `estrutura/entregavel/final/hotmart/` (um .zip por peça, cada um com a versão interativa .html e o .pdf).
+> Arquivos para subir: os **PDFs** de `estrutura/entregavel/final/` (decisão do dono, 08/12: a entrega é só em PDF).
 
 ## 0. O que a Hotmart mudou no plano (ler antes)
 1. **MB Way não funciona no order bump.** A Hotmart aceita **Multibanco e MB Way** em Portugal nos produtos principais, mas diz que o MB Way "não está disponível para ofertas em Order Bump". Nos bumps também não entram SEPA, Klarna, Pay by Bank nem Google Pay. Quem pagar o pacote com MB Way pode não ter como levar o bump. **[CONFERIR NO PAINEL]** com uma compra teste em MB Way.
-2. **A área de membros e o "Conteúdo" não aceitam HTML.** Só aceitam PDF, ePub, ZIP e outros. A entrega é feita com:
-   - o **PDF** de cada peça, que abre direto;
-   - um **.zip com a versão interativa** (.html + .pdf), para baixar.
-   A decisão está no fim do arquivo.
+2. **Entrega só em PDF** (decisão do dono, 08/12). A Hotmart não aceita HTML na área de membros nem no "Conteúdo", e o PDF abre direto no telemóvel.
 3. **Garantia:** na Europa o mínimo exigido é **15 dias**, e é exatamente o que você decidiu.
 4. **IVA:** por padrão, a Hotmart **soma o IVA ao preço**. Para o checkout mostrar 12,90 € e 19,90 €, como na página, escolha **"Impostos embutidos no preço"** (passo 2.4).
 
@@ -47,24 +44,19 @@ Caminho: **Produtos > Cadastrar produto** (formato: eBook / produto digital, **n
    - Básico e Plus: https://mensagenssecretas.vercel.app
    - Bumps: o mesmo link.
 
-## 3. Entrega de cada produto
-Recomendação: **Área de Membros** (ex-Hotmart Club), com um módulo por produto. O comprador recebe o acesso por e-mail.
+## 3. Entrega de cada produto (só PDF)
+Caminho: **Produtos > produto > aba Conteúdo**. Suba os PDFs (até 20 arquivos de 250 MB cada). O comprador recebe o acesso por e-mail logo após o pagamento.
 
-Na página de conteúdo:
-- **texto curto:** "Abre o PDF no telemóvel ou descarrega o .zip para usar a versão interativa, com botões para copiar as mensagens.";
-- **materiais complementares** (até 10 arquivos, 100 MB cada; aceita PDF e ZIP).
+| Produto | PDFs (em `estrutura/entregavel/final/`) |
+|---|---|
+| Básico | `guia-50-mensagens.pdf` |
+| Plus | `guia-50-mensagens.pdf` + `bonus-1-guia-de-emergencia.pdf`, `bonus-2-formula-do-controlo-emocional.pdf`, `bonus-3-desvendar-a-concorrencia.pdf`, `bonus-4-comeca-por-aqui.pdf`, `bonus-5-ele-deixou-te-no-visto.pdf`, `bonus-6-ja-enviei-mensagens-a-mais.pdf` (7 arquivos) |
+| Respostas Prontas | `extra-respostas-prontas.pdf` |
+| Contacto Zero | `extra-plano-contacto-zero-7-dias.pdf` |
+| O Que Ele Quis Dizer | `extra-o-que-ele-quis-dizer.pdf` |
 
-| Produto | Módulo | Arquivos (em `estrutura/entregavel/final/`) |
-|---|---|---|
-| Básico | As 50 mensagens | `guia-50-mensagens.pdf` + `hotmart/guia-50-mensagens-prontas.zip` |
-| Plus | As 50 mensagens | os mesmos 2 arquivos do Básico |
-| Plus | Bónus (1 aula por bónus) | `bonus-1-…pdf` a `bonus-6-…pdf` + o .zip de cada um em `hotmart/` |
-| Respostas Prontas | Respostas Prontas | `extra-respostas-prontas.pdf` + `hotmart/extra-respostas-prontas.zip` |
-| Contacto Zero | Plano Contacto Zero | `extra-plano-contacto-zero-7-dias.pdf` + `hotmart/extra-plano-contacto-zero-7-dias.zip` |
-| O Que Ele Quis Dizer | O Que Ele Quis Dizer | `extra-o-que-ele-quis-dizer.pdf` + `hotmart/extra-o-que-ele-quis-dizer.zip` |
-
-- **Alternativa mais simples** (só PDF, sem área de membros): na aba **Conteúdo** do produto, suba os PDFs (até 20 arquivos de 250 MB). Perde-se a versão interativa.
-- O Plus é um produto separado do Básico, com os 7 PDFs (guia + 6 bónus).
+- **Nome de cada arquivo no painel:** use o título do material (ex.: "Bónus 1 · Guia de Emergência das Mensagens"), não o nome técnico.
+- **Para copiar uma mensagem do PDF:** no telemóvel, toca e segura no texto do balão, seleciona e copia. Se quiser, ponha esta frase na descrição do produto.
 
 ## 4. Order bumps (nos dois checkouts)
 Caminho: **Ferramentas > Aparência da Página de Pagamento > escolher o produto (Básico; depois repetir no Plus) > Continuar > Editar > painel "Order Bump" > Selecionar Produto > escolher a oferta do bump > Inserir > Salvar > Publicar.**
@@ -96,8 +88,7 @@ Caminho: **Ferramentas > Ver todas > Pixel de Rastreamento > escolher o produto 
 4. **Compra 2 · MB Way, sem bump:** confirme que o acesso só é liberado depois da confirmação no telemóvel.
 5. Em cada compra, confira:
    - o e-mail de acesso chega;
-   - a área de membros abre os PDFs e descarrega o .zip;
-   - a versão interativa abre no telemóvel;
+   - os PDFs descarregam e abrem no telemóvel, e dá para selecionar e copiar uma mensagem;
    - no Test Events da Meta aparece a venda **uma vez**.
 6. Peça o reembolso em https://refund.hotmart.com (número da transação + código no e-mail) e confira o prazo de estorno: Multibanco até 15 dias úteis, MB Way até 7.
 

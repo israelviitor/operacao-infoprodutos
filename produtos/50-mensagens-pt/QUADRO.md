@@ -10,6 +10,7 @@ Guia digital com 50 mensagens prontas para mulheres em Portugal cujo homem esfri
 Mineração (dossiê pronto) → aguardando as decisões do dono → Copy de Oferta + Estrutura.
 
 ## Decisões do dono (valem para todas as áreas)
+- [2026-12-08] **Entrega só em PDF** (guia, 6 bónus e 3 extras), pela aba Conteúdo da Hotmart. A versão interativa em HTML não é entregue ao comprador.
 - [2026-12-08] **Mais 2 order bumps** (ficam 3, nos dois checkouts, sempre desmarcados): **Plano Contacto Zero de 7 Dias** (4,90 €; o que fazer e não fazer em cada dia de silêncio) e **O Que Ele Quis Dizer** (5,90 €; traduz as respostas dele — "ok", "depois falamos", o visto — e diz qual das 50 mensagens usar). Upsell: não definido.
 - [2026-12-08] **Gateway: Hotmart** (substitui a busca de gateway com MB Way/Cakto). Entregável no formato do protótipo interativo (https://claude.ai/artifact/7sCnmPybaUF8hL1MWP3UnV), em PT-PT, pronto para a Hotmart.
 - [2026-12-08] **50 mensagens do guia aprovadas** (`estrutura/entregavel/fonte/mensagens-50.md`, PT-BR) → seguem para PT-PT. **Vitrine na página: mensagens 1.1 ("Lembrei de você") e 5.1 ("Ele respondeu ok")**.
@@ -40,7 +41,7 @@ Mineração (dossiê pronto) → aguardando as decisões do dono → Copy de Ofe
 Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ pronto · ⛔ travado
 
 ## Pedidos entre áreas (abertos)
-- [ ] [2026-12-08] **De** Estrutura **para** dono: conferir os materiais (https://claude.ai/artifact/SCXn8tu5sz5kK5cxcRTaJW) e configurar a Hotmart por `estrutura/hotmart-roteiro.md` (5 produtos, 3 bumps desmarcados, IVA embutido, garantia de 15 dias, Multibanco/MB Way, Pixel + API) e fazer as 2 compras teste. **Atenção:** a Hotmart não aceita MB Way em order bump, e a área de membros não aceita HTML (entrega = PDF + .zip com a versão interativa).
+- [ ] [2026-12-08] **De** Estrutura **para** dono: conferir os materiais (https://claude.ai/artifact/SCXn8tu5sz5kK5cxcRTaJW) e configurar a Hotmart por `estrutura/hotmart-roteiro.md` (5 produtos, 3 bumps desmarcados, IVA embutido, garantia de 15 dias, Multibanco/MB Way, Pixel + API) e fazer as 2 compras teste. **Atenção:** a Hotmart não aceita MB Way em order bump, e a área de membros não aceita HTML (entrega só em PDF, decisão do dono).
 - [ ] [2026-12-08] **De** Tradução **para** Estrutura: os 2 order bumps novos (Plano Contacto Zero de 7 Dias e O Que Ele Quis Dizer) estão em PT-PT → `traducao/pt-PT/bumps-novos-final.md` (notas ">" internas, não diagramar). Montar HTML + PDF no padrão do guia principal.
 - [ ] [2026-12-08] **De** Estrutura **para** dono: gerar no ChatGPT os 5 logos dos produtos (Básico, Plus e os 3 bumps), na mesma conversa e começando pelo Básico, com `estrutura/hotmart-logos-prompts.md`, e subir cada um como imagem do produto na Hotmart.
 - [x] [2026-12-08] (feito → `traducao/pt-PT/bumps-novos-final.md`) **De** Estrutura **para** Tradução: passar para PT-PT ("tu", `traducao/pt-PT/GLOSSARIO.md`) os 2 order bumps novos: `estrutura/entregavel/fonte/bump-contato-zero-7-dias.md` (nome PT-PT: **Plano Contacto Zero de 7 Dias**) e `estrutura/entregavel/fonte/bump-o-que-ele-quis-dizer.md` (**O Que Ele Quis Dizer**). Os números (1.1, 5.3…) referem-se às 50 mensagens. Notas ">" no topo são internas (não traduzir para o cliente). Depois volta para a Estrutura montar HTML + PDF no padrão do guia.
@@ -75,6 +76,7 @@ Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ 
 O dono decide preço, gateway e bump. Depois: `/diretor-copy-oferta` (sessão Copy) e `/diretor-estrutura` (sessão Estrutura).
 
 ## Histórico (mais recente em cima)
+- [2026-12-08] Dono: entrega só em PDF. Roteiro da Hotmart ajustado (aba Conteúdo, lista de PDFs por produto); zips removidos.
 - [2026-12-08] Estrutura: 6 bónus e 3 extras em PT-PT montados em HTML (padrão do guia, balões com copiar nas 30 respostas prontas, separadores de secção; 390 px sem erros) + PDF; zips por peça para a Hotmart; índice para conferência; roteiro da Hotmart com fontes oficiais (MB Way e Multibanco ok nos pacotes; MB Way fora do bump; garantia mínima de 15 dias na Europa; IVA embutido; área de membros sem HTML).
 - [2026-12-08] Dono aprovou os 7 vídeos MS01–MS07.
 - [2026-12-08] Tradução: 2 order bumps novos em PT-PT (Plano Contacto Zero de 7 Dias; O Que Ele Quis Dizer), fiel, "tu"; volta sem diferença de sentido; comitê: 2 ajustes → `traducao/pt-PT/bumps-novos.md` e `-final.md`. Estrutura avisada.
