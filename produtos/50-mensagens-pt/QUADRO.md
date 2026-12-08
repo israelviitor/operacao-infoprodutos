@@ -10,6 +10,7 @@ Guia digital com 50 mensagens prontas para mulheres em Portugal cujo homem esfri
 Mineração (dossiê pronto) → aguardando as decisões do dono → Copy de Oferta + Estrutura.
 
 ## Decisões do dono (valem para todas as áreas)
+- [2026-12-08] **Mais 2 order bumps** (ficam 3, nos dois checkouts, sempre desmarcados): **Plano Contacto Zero de 7 Dias** (4,90 €; o que fazer e não fazer em cada dia de silêncio) e **O Que Ele Quis Dizer** (5,90 €; traduz as respostas dele — "ok", "depois falamos", o visto — e diz qual das 50 mensagens usar). Upsell: não definido.
 - [2026-12-08] **Gateway: Hotmart** (substitui a busca de gateway com MB Way/Cakto). Entregável no formato do protótipo interativo (https://claude.ai/artifact/7sCnmPybaUF8hL1MWP3UnV), em PT-PT, pronto para a Hotmart.
 - [2026-12-08] **50 mensagens do guia aprovadas** (`estrutura/entregavel/fonte/mensagens-50.md`, PT-BR) → seguem para PT-PT. **Vitrine na página: mensagens 1.1 ("Lembrei de você") e 5.1 ("Ele respondeu ok")**.
 - [2026-12-05] **Página no ar: o dono mantém como está** os depoimentos, os números (+2.800, 4,9/5), "resultados reais", a frase dos "estudos", a citação do Gottman, a bio da autora, a urgência ("tempo limitado") e o rodapé. **Nenhuma área volta a recomendar essas mudanças.** A única que ele considera válida é trocar o nome "Antonella" nos comentários (ele mesmo faz).
@@ -39,6 +40,8 @@ Mineração (dossiê pronto) → aguardando as decisões do dono → Copy de Ofe
 Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ pronto · ⛔ travado
 
 ## Pedidos entre áreas (abertos)
+- [ ] [2026-12-08] **De** Central **para** Estrutura → Tradução → Estrutura: conteúdo dos 2 bumps novos (PT-BR) → PT-PT → HTML + PDF no padrão do guia.
+- [ ] [2026-12-08] **De** Central **para** Copy de Oferta: textos de checkout e descrições Hotmart dos 2 bumps novos, em PT-PT.
 - [ ] [2026-12-08] **De** Copy de Oferta **para** Estrutura/dono: colar na Hotmart as descrições de `copy/hotmart-descricoes.md` (Básico, Plus e order bump).
 - [ ] [2026-12-08] **De** Edição **para** Tráfego: 7 criativos em vídeo MS01–MS07 (PT-PT) em `edicao/videos/` e na página https://claude.ai/artifact/37FuRvKL3qXZn7DNuNm4tq — subir depois da aprovação do dono.
 - [ ] [2026-12-08] **De** Tradução **para** Estrutura: os 6 bónus do Plus e o order bump estão em PT-PT → `traducao/pt-PT/bonus-plus-conteudo-final.md` (só texto final; as notas ">" são internas, não diagramar). Montar o guia interativo, os PDFs e o roteiro da Hotmart.
@@ -68,6 +71,7 @@ Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ 
 O dono decide preço, gateway e bump. Depois: `/diretor-copy-oferta` (sessão Copy) e `/diretor-estrutura` (sessão Estrutura).
 
 ## Histórico (mais recente em cima)
+- [2026-12-08] Dono: mais 2 order bumps (Contacto Zero 4,90 €; O Que Ele Quis Dizer 5,90 €).
 - [2026-12-08] Copy de Oferta: descrições da Hotmart em PT-PT (Básico, Plus e order bump: curta, completa, título e texto da caixa), revistas por tradutor nativo → `copy/hotmart-descricoes.md`.
 - [2026-12-08] Estrutura: guia principal em PT-PT montado no formato do protótipo (interativo, interface em PT-PT, filtros, separadores e botão de copiar; 0 erros, 390 px sem scroll lateral) + PDF diagramado de 20 p. Gerado por `fonte/montar-guia.py` a partir de `traducao/pt-PT/mensagens-50-final.md`.
 - [2026-12-08] Edição: MS01–MS07 renderizados (PT-PT, ganchos variados, Marta só em 1ª pessoa com "2.800 mulheres ajudadas") e publicados na página de download.
