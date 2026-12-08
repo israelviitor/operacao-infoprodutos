@@ -27,9 +27,9 @@ Mineração (dossiê pronto) → aguardando as decisões do dono → Copy de Ofe
 |---|---|---|---|
 | Mineração / dossiê | ✅ pronto (6 melhorias aguardam o dono) | `dossie.md` | 2026-12-02 |
 | Copy de Oferta (promessa, página, VSL) | ⬜ | `copy/` | — |
-| Estrutura — entregável | 🟡 50 mensagens em texto (PT-BR) prontas, com gatilho, situação e próximo passo (comitê: 2 rodadas). Falta: PT-PT (Tradução) → diagramação em PDF; bónus do Plus a produzir | `estrutura/entregavel/fonte/mensagens-50.md`, `estrutura/entregavel/ESPECIFICACAO.md` | 2026-12-07 |
+| Estrutura — entregável | 🟡 PT-BR pronto: 50 mensagens + 6 bónus do Plus + order bump (comitê). PT-PT das 50 mensagens ✅. Falta: PT-PT dos bónus e do bump (Tradução) → montagem no formato do protótipo + PDF | `estrutura/entregavel/fonte/` (`mensagens-50.md`, `bonus/`, `bump-respostas-prontas.md`) | 2026-12-08 |
 | Estrutura — página montada | ✅ seção de bónus (6) no ar e conferida | `estrutura/pagina/conferencia-bonus-2026-12-05.png` | 2026-12-05 |
-| Estrutura — Cakto/gateway | ⬜ (depende da escolha do gateway) | `estrutura/cakto-roteiro.md` | — |
+| Estrutura — Hotmart | ⬜ roteiro depois da Tradução (pedido do dono, 08/12) | `estrutura/hotmart-roteiro.md` | — |
 | Copy de Criativos | 🔵 lote 1 (7 vídeos + 3 imagens, PT-BR) aguardando o dono; depois vai para a Tradução | `criativos/2026-12-07-lote-1.md` | 2026-12-07 |
 | Tradução (PT-PT) | 🟡 50 mensagens do guia em PT-PT ✅ (2 tradutores + volta + comitê) · bônus do Plus em PT-PT · glossário | `traducao/pt-PT/mensagens-50-final.md`, `traducao/pt-PT/mensagens-50.md`, `traducao/pt-PT/bonus-plus-6.md`, `traducao/pt-PT/GLOSSARIO.md` | 2026-12-08 |
 | Edição | 🔵 teste de estilo do MS01 aguardando o dono; correspondência áudio → criativo em `edicoes.md` | `edicoes.md`, `edicao/videos/` | 2026-12-08 |
@@ -39,6 +39,7 @@ Mineração (dossiê pronto) → aguardando as decisões do dono → Copy de Ofe
 Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ pronto · ⛔ travado
 
 ## Pedidos entre áreas (abertos)
+- [ ] [2026-12-08] **De** Estrutura **para** Tradução: passar para PT-PT ("tu", `traducao/pt-PT/GLOSSARIO.md`) os 6 bónus do Plus (`estrutura/entregavel/fonte/bonus/bonus-1` a `bonus-6`) e o order bump (`estrutura/entregavel/fonte/bump-respostas-prontas.md`). Os nomes dos bónus têm de ficar iguais aos do ar (`traducao/pt-PT/bonus-plus-6.md`). Os números (1.1, 5.3…) referem-se às 50 mensagens. Depois volta para a Estrutura montar no formato do protótipo + PDF e fazer o roteiro da Hotmart.
 - [ ] [2026-12-08] **De** Tradução **para** Estrutura: diagramar o PDF das 50 mensagens a partir de `traducao/pt-PT/mensagens-50-final.md` (só PT-PT).
 - [ ] [2026-12-08] **De** Tradução **para** Estrutura/dono: vitrine na página (em "O que vais receber", balão de WhatsApp) com o texto PT-PT final — **1.1** (situação: "Ele não responde há 3 dias") "Vi uma coisa hoje que me lembrou de ti e ri-me sozinha. Depois conto-te 😄" e **5.1** (situação: "Ele respondeu só 'ok'") "Combinado! Depois conto-te uma história boa 😉"; resto desfocado com "+ 48 mensagens no guia".
 - [x] [2026-12-07] (feito em 2026-12-08 → `traducao/pt-PT/mensagens-50-final.md`) **De** Estrutura **para** Tradução: passar `estrutura/entregavel/fonte/mensagens-50.md` para PT-PT ("tu", glossário; notas no fim do arquivo). Depois volta para a Estrutura diagramar o PDF.
@@ -48,7 +49,7 @@ Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ 
 - [x] [2026-12-05] **De** Estrutura **para** dono: colar `estrutura/pagina/comando-chatgpt-bonus.md` no ChatGPT (6 bónus aprovados) → publicado e conferido.
 - [x] [2026-12-05] **De** Estrutura **para** dono: colar `estrutura/pagina/comando-chatgpt-capas-bonus.md` (as capas dos bónus 4 a 6 dizem "Guia de Emergência", e as palavras das capas partem a meio).
 - [ ] [2026-12-05] **De** Estrutura **para** Tradução: assumir o `traducao/pt-PT/GLOSSARIO.md` (criado pela Estrutura com o processo da Tradução, a pedido do dono).
-- [ ] [2026-12-05] **De** Estrutura **para** Copy de Oferta: quando escrever o order bump ("Respostas prontas para quando ele voltar a dar sinal"), deixar clara a diferença em relação ao bônus 5 ("Ele Deixou-te no Visto"), que ensina a manter a conversa mas não traz respostas prontas.
+- [ ] [2026-12-05] (conteúdo do bump pronto em 08/12: 30 respostas prontas para quando ele volta; o bónus 5 não traz respostas prontas) **De** Estrutura **para** Copy de Oferta: quando escrever o order bump ("Respostas prontas para quando ele voltar a dar sinal"), deixar clara a diferença em relação ao bônus 5 ("Ele Deixou-te no Visto"), que ensina a manter a conversa mas não traz respostas prontas.
 - [ ] [2026-12-02] **De** Copy de Oferta **para** dono: ~~escolher o nome~~ (Marta Leal escolhida); falta conferir no Instagram, com a conta logada, se o arroba está livre (não deu para verificar daqui).
 - [x] [2026-12-02] ~~**De** Análise **para** dono~~ (dono recusou as correções de conteúdo em 05/12; só a troca do nome "Antonella" vale): a página é esboço (links e imagens entram depois). Correções de conteúdo (`analises/2026-12-02-analise.md`, seção "Revisão"): preços → € 19,90 / € 12,90 sem "de"; tirar depoimentos do Brasil/"Método Mulher Magnética", "+2.800" e "4,9/5"; tirar a data dos bónus, a citação do Gottman e o "oferta por tempo limitado"; garantia de 14 dias nos 2 pacotes; "14 bónus" (superado pela proposta de 6 bónus, 05/12); autora real ou sem seção; texto do rodapé (responsável/NIF, Meta, livre resolução, IVA).
 - [x] [2026-12-02] **De** Mineração **para** dono: aprovar as melhorias que faltam → MB Way e bump aprovados; garantia de 30 dias não.
@@ -64,6 +65,7 @@ Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ 
 O dono decide preço, gateway e bump. Depois: `/diretor-copy-oferta` (sessão Copy) e `/diretor-estrutura` (sessão Estrutura).
 
 ## Histórico (mais recente em cima)
+- [2026-12-08] Estrutura: conteúdo completo em PT-BR dos 6 bónus do Plus (Guia de Emergência com 13 situações, Controle Emocional, Concorrência e as aulas 5/3/2) e do order bump (30 respostas prontas para 10 formas de ele voltar, diferente do bónus 5). Comitê: Ajustar, aplicado. Pedido aberto para a Tradução.
 - [2026-12-08] Dono: gateway Hotmart; entregável no formato do protótipo interativo, em PT-PT.
 - [2026-12-08] Edição: áudios C01–C07 ligados aos vídeos MS01–MS07 (C03, C04 e C07 gravados com a variação 1 do gancho); teste de estilo do MS01.
 - [2026-12-08] Tradução: 7 criativos em vídeo (versão do dono) em PT-PT, trato por tu, CTA "Saber mais" → `traducao/pt-PT/criativos-lote-1.md`.

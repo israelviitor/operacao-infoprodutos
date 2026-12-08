@@ -1,6 +1,6 @@
 # Entregável previsto · 50 Mensagens Prontas (Portugal)
 
-> Estrutura, 2026-12-05. Esta especificação diz o que precisa existir porque a página promete. Os 6 bônus foram aprovados pelo dono em 05/12. A produção ainda não começou.
+> Estrutura, 2026-12-05. Esta especificação diz o que precisa existir porque a página promete. Os 6 bônus foram aprovados pelo dono em 05/12. **Texto PT-BR dos 6 bônus e do bump pronto em 08/12** (`fonte/bonus/` e `fonte/bump-respostas-prontas.md`, comitê: Ajustar, aplicado); segue para a Tradução.
 > Tudo é produzido em PT-BR e traduzido para PT-PT pela Tradução na montagem final (`regras/geral.md`). Os nomes em PT-PT estão em `traducao/pt-PT/bonus-plus-6.md` e entram no ar quando o dono executar `estrutura/pagina/comando-chatgpt-bonus.md`.
 > Restrições (dossiê §7):
 > - nada de "comprovado pela ciência";
@@ -24,7 +24,7 @@
 | 6 | Já Enviei Mensagens a Mais: Estraguei Tudo? | Como recomeçar depois de ter insistido demais (dar espaço, a mensagem de retomada) e o erro que faz ele esquecer dela rápido. | aulas 7 e 3 | **2 aulas curtas** (idem) |
 
 - **Saiu** (não produzir e não prometer): Guia Secreto da Linguagem Corporal Sedutora; as "10 aulas" como itens separados.
-- **Atenção à sobreposição com o order bump** aprovado ("Respostas prontas para quando ele voltar a dar sinal", € 4,90): o bônus 5 ensina a manter a conversa e não traz um banco de respostas prontas para o retorno dele. O banco de respostas fica só no bump.
+- **Atenção à sobreposição com o order bump** aprovado ("Respostas prontas para quando ele voltar a dar sinal", € 4,90): o bônus 5 ensina a manter a conversa e não traz um banco de respostas prontas para o retorno dele. O banco de respostas fica só no bump: 30 respostas para 10 formas de ele voltar a dar sinal, cada uma com 3 tons (porta aberta · com limite · sem pressa), em `fonte/bump-respostas-prontas.md`.
 
 ## Entrega
 - Módulos: `As 50 mensagens` (Básico e Plus) · `Bónus` (Plus, 6 conteúdos).
