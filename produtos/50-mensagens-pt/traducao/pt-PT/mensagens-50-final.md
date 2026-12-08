@@ -40,7 +40,7 @@
 
 **1.3 — "A música"**
 - Situação: desaparecimento de 1 semana ou mais.
-- Mensagem: "Tocou aquela música hoje e lembrei-me logo de ti a cantá-la toda errada 😂"
+- Mensagem: "Tocou aquela música hoje e lembrei-me logo de ti a cantá-la errada 😂"
 - Gatilho: nostalgia + leveza.
 - Porque funciona: traz um momento bom e engraçado dos dois; ele revive o ambiente, não a cobrança.
 - Se ele responder: brinca de volta e puxa por outra boa lembrança.
