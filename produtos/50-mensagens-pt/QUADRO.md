@@ -76,6 +76,7 @@ Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ 
 O dono decide preço, gateway e bump. Depois: `/diretor-copy-oferta` (sessão Copy) e `/diretor-estrutura` (sessão Estrutura).
 
 ## Histórico (mais recente em cima)
+- [2026-12-08] Estrutura: guia das 50 mensagens dividido em 8 aulas HTML (estilos inline, balão de WhatsApp) para colar no campo Texto da área de membros da Hotmart, de 6,5 a 8,3 mil caracteres cada → `estrutura/entregavel/final/hotmart-html/`. A Hotmart não publica o limite nem as tags aceitas; testar pela aula 1.
 - [2026-12-08] Copy de Oferta: banners do checkout da Hotmart (Básico e Plus) em PT-PT, com prompts do ChatGPT para computador e telemóvel → `copy/hotmart-banners.md`. A Hotmart não publica a medida do banner de checkout; foram usadas as medidas do Hotmart Club (1920 × 800 / 720 × 960), a conferir no campo de upload.
 - [2026-12-08] Dono: entrega só em PDF. Roteiro da Hotmart ajustado (aba Conteúdo, lista de PDFs por produto); zips removidos.
 - [2026-12-08] Estrutura: 6 bónus e 3 extras em PT-PT montados em HTML (padrão do guia, balões com copiar nas 30 respostas prontas, separadores de secção; 390 px sem erros) + PDF; zips por peça para a Hotmart; índice para conferência; roteiro da Hotmart com fontes oficiais (MB Way e Multibanco ok nos pacotes; MB Way fora do bump; garantia mínima de 15 dias na Europa; IVA embutido; área de membros sem HTML).
