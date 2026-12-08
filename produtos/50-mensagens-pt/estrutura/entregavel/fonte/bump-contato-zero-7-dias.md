@@ -16,7 +16,7 @@ Sete dias sem nenhum contato fazem duas coisas ao mesmo tempo:
 O contato zero não é castigo nem joguinho. É uma pausa para os dois respirarem antes da mensagem certa.
 
 **Use quando:**
-- vocês discutiram e o clima ficou pesado;
+- vocês discutiram, a briga foi pesada e 2 a 4 dias de espera não bastaram (para uma discussão leve, o Guia de Emergência do Plus manda esperar 2 a 4 dias e usar a 7.5; o plano de 7 dias é para quando isso não foi suficiente);
 - você mandou mensagens demais e quer zerar a pressão;
 - ele esfriou e cada mensagem sua parece afastar mais.
 
@@ -42,15 +42,15 @@ O contato zero não é castigo nem joguinho. É uma pausa para os dois respirare
 
 ## Dia 2 · A curiosidade aperta
 - **Tarefa:** liste 3 coisas que você deixou de fazer desde que conheceu ele (um hobby, um curso, uma amiga que você não vê). Marque uma delas para esta semana.
-- **A tentação do dia:** ver se ele está online, se viu os seus stories, com quem ele anda falando.
+- **A tentação do dia:** procurar sinais dele em todo lugar: a playlist, os lugares que ele frequenta, o perfil dos amigos dele.
 - **Não faça:** perguntar a amigos em comum como ele está.
 - **Termômetro:** ___
 
-## Dia 3 · O dia mais difícil
+## Dia 3 · Se apertar no meio da semana
 É comum a vontade de escrever apertar mais no meio da semana. Se acontecer com você, não é sinal de que o plano está errado: é a ansiedade reclamando da falta de resposta, e ela passa.
 - **Tarefa:**
-  - saia de casa com alguém hoje, nem que seja para um café de 30 minutos;
-  - se a vontade apertar, escreva a mensagem que queria mandar no bloco de notas e deixe lá.
+  - marque para hoje uma coisa com hora certa (uma aula, uma consulta, um jantar em família): ter um compromisso no fim do dia ajuda a atravessar a tarde;
+  - grave um áudio para você mesma dizendo o que sente. Ouça amanhã de manhã: quase nunca vai querer mandar aquilo para ele.
 - **A tentação do dia:** "Ele deve estar achando que eu esqueci dele".
 - **Não faça:** beber e escrever, nem escrever depois das 22h.
 - **Termômetro:** ___
@@ -64,11 +64,11 @@ O contato zero não é castigo nem joguinho. É uma pausa para os dois respirare
 ## Dia 5 · Olhar com honestidade
 - **Tarefa:** escreva 3 coisas de que você gosta nele e 3 que te incomodavam. Depois responda: "o que eu quero de verdade com ele?"
 - **A tentação do dia:** idealizar ("ele era perfeito, eu é que estraguei").
-- **Não faça:** reler a conversa inteira procurando onde errou.
+- **Não faça:** decidir hoje o futuro da relação. O dia 5 é para olhar, não para decidir.
 - **Termômetro:** ___
 
 ## Dia 6 · Ter o que contar
-- **Tarefa:** viva uma coisa nova, mesmo pequena: um lugar diferente, uma receita, uma aula experimental. É a matéria-prima das mensagens 1.6 "Novidade", 4.2 "Você não vai adivinhar" e 7.4 "Mudança real".
+- **Tarefa:** viva uma coisa nova, mesmo pequena: um lugar diferente, uma receita, uma aula experimental. É a matéria-prima das mensagens 1.6 "Novidade" e 7.4 "Mudança real".
 - **A tentação do dia:** postar a novidade "para ele ver".
 - **Não faça:** foto com indireta ou legenda pensada para ele.
 - **Termômetro:** ___
@@ -82,32 +82,33 @@ O contato zero não é castigo nem joguinho. É uma pausa para os dois respirare
 ---
 
 ## Dia 8 · A mensagem de volta
-Envie **uma** mensagem, escolhida pelo motivo do silêncio:
+Envie **uma** mensagem. Escolha em 2 passos.
 
+**Passo 1 · Pelo motivo do silêncio**
 | Por que você fez o contato zero | Mensagem do guia |
 |---|---|
 | Ele esfriou, sem briga | **7.1 "Recomeço leve"** |
 | Vocês discutiram | **7.5 "Depois da briga"** |
-| Você tinha mandado mensagens demais | **7.1 "Recomeço leve"** (se o silêncio dele já passava de 2 semanas antes do plano, a **1.5 "Desejo bom"**) |
-| Você fez algo novo nestes dias | **1.6 "Novidade"** ou **7.4 "Mudança real"** |
-| Você lembrou de uma qualidade dele | **7.2 "Ainda é assim?"** |
-| Vocês tinham uma brincadeira só de vocês | **7.3 "Desafio antigo"** |
-| Você decidiu que não quer voltar | **8.6 "Porta aberta"**, ou nenhuma mensagem |
+| Você tinha mandado mensagens demais | **7.1 "Recomeço leve"** (é a mesma indicação do bônus 6 do Plus; se o silêncio dele já passava de 2 semanas antes do plano, a **1.5 "Desejo bom"**) |
+| Você quer se afastar, mas deixar a porta aberta | **8.6 "Porta aberta"** |
+| Você decidiu que não quer voltar | Nenhuma mensagem |
+
+**Passo 2 · Se o motivo foi "ele esfriou" e você tem algo para contar**, pode trocar a 7.1 por uma destas:
+- você fez algo novo nestes dias: **1.6 "Novidade"** ou **7.4 "Mudança real"**;
+- você lembrou de uma qualidade dele: **7.2 "Ainda é assim?"**;
+- vocês tinham uma brincadeira só de vocês: **7.3 "Desafio antigo"**.
 
 **Depois de enviar:** larga o celular. A resposta pode levar horas ou dias.
 - **Se ele responder:** siga o "se ele responder" da própria mensagem. Não conte que estava em contato zero nem explique os 7 dias.
-- **Se ele não responder:** espere 5 dias e envie uma mensagem de outra categoria. Se continuar sem resposta, a 8.6 "Porta aberta" encerra com dignidade, e a decisão fica com ele.
+- **Se ele não responder:** espere 7 a 10 dias e envie uma mensagem de outra categoria. Se ainda assim não vier resposta, espere mais 7 a 10 dias e encerre com a 8.6 "Porta aberta": a decisão fica com ele.
 
 ---
 
 ## E se ele escrever no meio dos 7 dias?
-O plano cumpriu o objetivo: ele veio até você. Então:
-1. **Não responda no mesmo minuto.** Espere algumas horas.
-2. **Responda uma vez, curto e leve**, no mesmo tamanho da mensagem dele, sem cobrar e sem explicar o seu silêncio.
-3. **Termine com uma pergunta simples** sobre ele.
-4. **A partir daí, o plano acaba.** Siga a conversa com o "se ele responder" das 50 mensagens, uma de cada vez.
-
-Se ele escrever só para confirmar que você ainda está lá (um emoji, um "oi" e some de novo), responda uma vez e **volte ao dia em que parou**.
+Ótimo: o silêncio abriu espaço e foi ele quem escreveu. O plano termina aí.
+- **Como responder:** se você comprou o bump "Respostas Prontas", procure lá a mensagem que ele mandou. Se tem o Plus, siga a Situação 12 do Guia de Emergência.
+- **O que é só deste plano:** não explique o silêncio. Nada de "estava dando um tempo" ou "estava em contato zero": para ele, você só estava vivendo a sua vida, e é verdade.
+- **Se ele mandar só um "oi" ou um emoji e sumir de novo:** responda uma vez e **volte ao dia em que tinha parado**, sem recomeçar do dia 1.
 
 ---
 
@@ -121,4 +122,4 @@ Se ele escrever só para confirmar que você ainda está lá (um emoji, um "oi" 
 | 5 | ☐ | | |
 | 6 | ☐ | | |
 | 7 | ☐ | | |
-| 8 | Mensagem escolhida: ______ | Enviada às: ___ | |
+| 8 | ☐ Mensagem escolhida: ______ | — | Enviada às: ___ |

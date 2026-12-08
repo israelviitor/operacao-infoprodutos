@@ -6,7 +6,7 @@
 > - O **Guia de Emergência** (bônus 1) é organizado pela **situação dela** ("ele sumiu", "vocês discutiram") e traz 1 caminho por situação.
 > - O **bônus 5** é um método para o visto e a resposta seca.
 > - O bump **"Respostas Prontas"** traz frases prontas para quando ele volta depois de um tempo sumido.
-> - Este bump é um **dicionário organizado pelas palavras dele**: 24 respostas e comportamentos comuns, cada um com 2 ou 3 leituras possíveis, os sinais para saber qual é a mais provável e a mensagem das 50 que serve em cada leitura.
+> - Este bump é um **dicionário organizado pelas palavras dele**: 24 respostas e comportamentos comuns, cada um com até 3 leituras possíveis, os sinais para saber qual é a mais provável e a mensagem das 50 que serve em cada leitura.
 
 ## Antes de começar
 Ninguém lê pensamentos, e este dicionário também não. O que ele faz é mostrar **as leituras mais comuns** de cada resposta e **os sinais** que ajudam a decidir qual é a mais provável.
@@ -30,7 +30,7 @@ Ninguém lê pensamentos, e este dicionário também não. O que ele faz é most
 ### 2. "Ok." (com ponto) ou "Certo."
 - **Pode querer dizer:** (a) jeito seco de escrever, sem intenção; (b) incômodo com algo que você disse.
 - **Como saber:** releia **a sua** última mensagem. Tinha cobrança, ironia ou uma pergunta difícil? Se sim, pode ser (b).
-- **Use:** (a) **5.1**. (b) Deixe passar 1 dia sem comentar e volte leve com a **3.3 "Teoria"** ou a **3.5 "Aconteceu agora"**.
+- **Use:** (a) **5.1**. (b) Não comente a resposta e deixe passar 1 dia; depois, se algo engraçado aconteceu de verdade, a **3.5 "Aconteceu agora"**.
 
 ### 3. Só uma risada ("kkk", "rs", "haha")
 - **Pode querer dizer:** (a) achou graça, mas está sem tempo; (b) achou graça e não sabe como continuar.
@@ -59,22 +59,22 @@ Ninguém lê pensamentos, e este dicionário também não. O que ele faz é most
 ### 7. "Depois a gente fala"
 - **Pode querer dizer:** (a) "agora não dá mesmo"; (b) "não sei o que dizer agora"; (c) "estou fugindo do assunto".
 - **Como saber:** se ele **volta** no mesmo dia ou no seguinte, era (a). Se o "depois" não chega, é (b) ou (c).
-- **Use:** **5.3** na hora. Se ele não voltar em 3 dias, a **1.1 "Lembrei de você"** (não cite o "depois" dele).
+- **Use:** na leitura (a), a **5.3** na hora. Nas leituras (b) e (c), basta um "Combinado 🙂" e silêncio. Se ele não voltar em 3 dias, a **1.1 "Lembrei de você"** (sem citar o "depois" dele).
 
 ### 8. "Estou ocupado" ou "Agora não dá"
 - **Pode querer dizer:** (a) ocupado de verdade; (b) um jeito educado de encerrar.
 - **Como saber:** ocupado de verdade costuma dar um prazo ("saio às 18h") ou voltar depois.
-- **Use:** **5.3**. Depois, deixe que ele volte; se não voltar em alguns dias, a **3.7 "Lembrei do que você disse"**.
+- **Use:** **5.3**. Depois, deixe que ele volte. Se não voltar em alguns dias e ele tiver te contado algo dele antes, a **3.7 "Lembrei do que você disse"**; se não, a **1.1 "Lembrei de você"**.
 
 ### 9. "Vou ver" (a um convite seu)
 - **Pode querer dizer:** (a) depende mesmo da agenda dele; (b) não quer, mas não quer dizer "não".
 - **Como saber:** se ele propõe outra data, é (a). Se não diz mais nada, trate como (b).
-- **Use:** não cobre a resposta. Siga com o plano que você já tinha e, dias depois, a **8.2 "No meu ritmo"**.
+- **Use:** não cobre a resposta e não refaça o convite. Siga com o plano que você já tinha. Dias depois, puxe outro assunto com a **3.1 "Opinião sincera"**: se ele quiser, o convite volta por ele.
 
 ### 10. "Talvez"
 - **Pode querer dizer:** (a) quer, mas está inseguro; (b) está deixando a porta entreaberta sem se comprometer.
 - **Como saber:** um "talvez" com pergunta de volta ("que horas?") é quase um sim.
-- **Use:** (a) **7.6 "Convite sem pressão"** (o convite aberto tira a pressão). (b) **8.1 "Agenda cheia"**.
+- **Use:** na hora, nada além de "Combinado, depois me diz 🙂". (a) Dias depois, com a conversa boa de novo, a **7.6 "Convite sem pressão"** para outro programa. (b) Não insista no convite; siga a sua semana.
 
 ---
 
@@ -83,24 +83,24 @@ Ninguém lê pensamentos, e este dicionário também não. O que ele faz é most
 ### 11. Visualizou e não respondeu (há horas)
 - **Pode querer dizer:** (a) leu com pressa e vai responder depois; (b) não soube o que responder.
 - **Como saber:** horas não são dias. Nesta fase, ainda não quer dizer nada.
-- **Use:** **nenhuma mensagem.** Espere pelo menos até o dia seguinte.
+- **Use:** **nenhuma mensagem.** Espere de 2 a 3 dias antes de escrever de novo (é o mesmo prazo do Guia de Emergência e do bônus 5 do Plus).
 
 ### 12. Visualizou e não respondeu (há dias)
 - **Pode querer dizer:** (a) a conversa perdeu o ritmo; (b) ele está esfriando; (c) uma fase difícil dele.
 - **Como saber:** se ele continua postando e respondendo outras pessoas, é (a) ou (b). Se sumiu de tudo, pode ser (c).
-- **Use:** (a) e (b) **1.4 "Pergunta rápida"**. (c) **6.3 "Dia difícil"** (sem perguntar por que ele sumiu).
+- **Use:** (a) e (b) **1.4 "Pergunta rápida"**. (c) **1.2 "Sem pressão"** (sem perguntar por que ele sumiu).
 
 ### 13. Nem visualizou (sumiço total)
 - **Pode querer dizer:** (a) está sem tempo ou sem bateria para conversa; (b) silenciou você; (c) está se afastando.
-- **Como saber:** pelo tempo.
-- **Use:** pelo tempo do silêncio:
+- **Como saber:** daqui não dá para saber. Por isso a escolha é pelo tempo, e é **uma mensagem só**, não três em sequência.
+- **Use:** a que combina com o tempo de silêncio:
   - 3 dias: **1.1 "Lembrei de você"**;
   - 1 semana: **1.3 "A música"**;
   - 2 semanas ou mais: **1.5 "Desejo bom"**.
 
 ### 14. Vê todos os seus stories, mas não escreve
 - **Pode querer dizer:** (a) curiosidade por você, sem coragem de puxar conversa; (b) hábito de ver tudo, sem intenção.
-- **Como saber:** se ele está entre os primeiros a ver, todas as vezes, é (a).
+- **Como saber:** daqui não dá para saber. A mensagem certa serve para as duas leituras.
 - **Use:** **1.7 "Foto do momento"** ou **3.5 "Aconteceu agora"**: dão a ele uma porta fácil para entrar.
 
 ---
@@ -109,18 +109,18 @@ Ninguém lê pensamentos, e este dicionário também não. O que ele faz é most
 
 ### 15. Responde rápido, mas sempre curto
 - **Pode querer dizer:** (a) gosta de falar com você, mas escreve pouco; (b) responde por educação.
-- **Como saber:** a rapidez é bom sinal. Quem não quer conversa demora.
+- **Como saber:** se além de rápido ele às vezes faz uma pergunta, é (a).
 - **Use:** **4.1 "Pergunta que não sai da cabeça"** ou **4.2 "Você não vai adivinhar"**: curiosidade tira respostas maiores.
 
 ### 16. Responde, mas nunca pergunta nada de volta
 - **Pode querer dizer:** (a) é tímido ou pouco falante; (b) a conversa está mais importante para você do que para ele.
-- **Como saber:** conte as últimas 10 mensagens. Se 8 começaram de você, é hora de parar de puxar assunto.
+- **Como saber:** veja quem puxou os últimos assuntos. Se foram os dois últimos seus, o próximo é dele.
 - **Use:** **2.3 "Quase"** e depois espere ele puxar o próximo assunto.
 
 ### 17. Demora horas, sempre
 - **Pode querer dizer:** (a) é o ritmo dele (trabalho, rotina); (b) não prioriza a conversa.
 - **Como saber:** se ele demora mas responde bem e com perguntas, é (a).
-- **Use:** responda no ritmo dele e, quando quiser, a **8.1 "Agenda cheia"**.
+- **Use:** (a) acompanhe o ritmo dele, sem cobrar a demora. (b) Pare de responder em segundos e, quando ele aparecer, a **8.1 "Agenda cheia"**.
 
 ### 18. Só aparece à noite ou de madrugada
 - **Pode querer dizer:** (a) é o único horário livre dele; (b) procura companhia, não conversa.
@@ -130,12 +130,12 @@ Ninguém lê pensamentos, e este dicionário também não. O que ele faz é most
 ### 19. Encerra cedo com "Boa noite"
 - **Pode querer dizer:** (a) está cansado mesmo; (b) a conversa não estava boa para ele.
 - **Como saber:** se a conversa vinha boa e ele encerrou, é (a).
-- **Use:** não estique a conversa. Na manhã seguinte, a **4.4 "Sonho"** ou a **3.6 "Pergunta de sexta"** (se for sexta).
+- **Use:** não estique a conversa e não escreva na manhã seguinte. Deixe ele puxar o próximo assunto; se em 2 ou 3 dias ele não puxar, a **3.3 "Teoria"**.
 
 ### 20. "Estou cansado" ou "dia puxado"
 - **Pode querer dizer:** (a) quer desabafar; (b) quer ficar quieto.
 - **Como saber:** se ele conta o que aconteceu, quer (a). Se para no "cansado", quer (b).
-- **Use:** (a) **6.3 "Dia difícil"**. (b) Uma mensagem curta e acolhedora e deixe ele descansar; se o cansaço se arrastar por dias, a **5.5**.
+- **Use:** (a) agora, escute e faça uma pergunta sobre o que ele contou; no dia seguinte, a **6.3 "Dia difícil"**. (b) Uma mensagem curta e acolhedora e deixe ele descansar; se o cansaço se arrastar por dias, a **5.5**.
 
 ### 21. "E você?" (devolve a pergunta)
 - **Pode querer dizer:** interesse. É um bom sinal.
@@ -143,7 +143,7 @@ Ninguém lê pensamentos, e este dicionário também não. O que ele faz é most
 
 ### 22. "Haha, você é doida" ou outra brincadeira
 - **Pode querer dizer:** carinho em tom de brincadeira. Ele está à vontade com você.
-- **Use:** entre no jogo com a **4.6 "Frase pela metade"** ou a **2.6 "Boa noite"**, se for tarde.
+- **Use:** entre no jogo. À noite, com a conversa boa, a **4.6 "Frase pela metade"**; se for hora de encerrar, a **2.6 "Boa noite"**.
 
 ---
 
@@ -155,7 +155,7 @@ Ninguém lê pensamentos, e este dicionário também não. O que ele faz é most
 
 ### 24. "Estou conhecendo outra pessoa"
 - **Pode querer dizer:** que ele está em outra história agora.
-- **Use:** nenhuma mensagem para "reconquistar". Responda com educação, se quiser, e cuide de você. A decisão é dele, e o seu valor não muda por isso.
+- **Use:** nenhuma mensagem para "reconquistar". Se quiser, responda com educação ("Obrigada por me dizer. Fica bem 🙂") e dedique a sua energia a você.
 
 ---
 
@@ -167,6 +167,7 @@ Ninguém lê pensamentos, e este dicionário também não. O que ele faz é most
 | "Legal" / "Que bom" | 5.6 |
 | "Não sei" | 5.4 ou 3.2 |
 | "Depois a gente fala" / "Estou ocupado" | 5.3 |
+| Visto há horas | Nada (espere 2 a 3 dias) |
 | Visto há dias | 1.4 |
 | Sumiço de 3 dias / 1 semana / 2 semanas | 1.1 / 1.3 / 1.5 |
 | Vê os stories e não escreve | 1.7 ou 3.5 |
@@ -176,3 +177,4 @@ Ninguém lê pensamentos, e este dicionário também não. O que ele faz é most
 | "Estou cansado" | 6.3 |
 | "E você?" | 6.5 ou 3.1 |
 | "Preciso de espaço" | Respeite (8.6 mais tarde) |
+| "Estou conhecendo outra pessoa" | Nenhuma mensagem para reconquistar |
