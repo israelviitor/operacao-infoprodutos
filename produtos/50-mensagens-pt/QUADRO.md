@@ -28,9 +28,9 @@ Mineração (dossiê pronto) → aguardando as decisões do dono → Copy de Ofe
 |---|---|---|---|
 | Mineração / dossiê | ✅ pronto (6 melhorias aguardam o dono) | `dossie.md` | 2026-12-02 |
 | Copy de Oferta (promessa, página, VSL) | ⬜ | `copy/` | — |
-| Estrutura — entregável | 🔵 guia principal PT-PT pronto (interativo + PDF de 20 p.), aguardando conferência do dono. Bónus e bump: PT-BR pronto, aguardando PT-PT (Tradução) | `estrutura/entregavel/final/guia-50-mensagens.html`, `guia-50-mensagens.pdf` · https://claude.ai/artifact/R8jq8TPjuz9MbAJt3JzxeK | 2026-12-08 |
+| Estrutura — entregável | 🔵 tudo em PT-PT pronto (HTML + PDF): guia, 6 bónus e 3 extras; zips para a Hotmart. Aguardando conferência do dono | `estrutura/entregavel/final/` (+ `hotmart/`) · índice https://claude.ai/artifact/SCXn8tu5sz5kK5cxcRTaJW · guia https://claude.ai/artifact/R8jq8TPjuz9MbAJt3JzxeK | 2026-12-08 |
 | Estrutura — página montada | ✅ seção de bónus (6) no ar e conferida | `estrutura/pagina/conferencia-bonus-2026-12-05.png` | 2026-12-05 |
-| Estrutura — Hotmart | ⬜ roteiro depois da Tradução (pedido do dono, 08/12) | `estrutura/hotmart-roteiro.md` | — |
+| Estrutura — Hotmart | 🔵 roteiro pronto: dono executa no painel | `estrutura/hotmart-roteiro.md` | 2026-12-08 |
 | Copy de Criativos | 🔵 lote 1 (7 vídeos + 3 imagens, PT-BR) aguardando o dono; depois vai para a Tradução | `criativos/2026-12-07-lote-1.md` | 2026-12-07 |
 | Tradução (PT-PT) | ✅ 50 mensagens · ✅ 6 bónus do Plus + order bump · ✅ 2 order bumps novos (tradutor + volta + comitê) · criativos lote 1 · glossário | `traducao/pt-PT/mensagens-50-final.md`, `traducao/pt-PT/bonus-plus-conteudo-final.md`, `traducao/pt-PT/bumps-novos-final.md`, `traducao/pt-PT/criativos-lote-1.md`, `traducao/pt-PT/GLOSSARIO.md` | 2026-12-08 |
 | Edição | ✅ 7 vídeos MS01–MS07 (PT-PT) aprovados pelo dono (página de download) | `edicoes.md`, `edicao/videos/` | 2026-12-08 |
@@ -40,6 +40,7 @@ Mineração (dossiê pronto) → aguardando as decisões do dono → Copy de Ofe
 Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ pronto · ⛔ travado
 
 ## Pedidos entre áreas (abertos)
+- [ ] [2026-12-08] **De** Estrutura **para** dono: conferir os materiais (https://claude.ai/artifact/SCXn8tu5sz5kK5cxcRTaJW) e configurar a Hotmart por `estrutura/hotmart-roteiro.md` (5 produtos, 3 bumps desmarcados, IVA embutido, garantia de 15 dias, Multibanco/MB Way, Pixel + API) e fazer as 2 compras teste. **Atenção:** a Hotmart não aceita MB Way em order bump, e a área de membros não aceita HTML (entrega = PDF + .zip com a versão interativa).
 - [ ] [2026-12-08] **De** Tradução **para** Estrutura: os 2 order bumps novos (Plano Contacto Zero de 7 Dias e O Que Ele Quis Dizer) estão em PT-PT → `traducao/pt-PT/bumps-novos-final.md` (notas ">" internas, não diagramar). Montar HTML + PDF no padrão do guia principal.
 - [ ] [2026-12-08] **De** Estrutura **para** dono: gerar no ChatGPT os 5 logos dos produtos (Básico, Plus e os 3 bumps), na mesma conversa e começando pelo Básico, com `estrutura/hotmart-logos-prompts.md`, e subir cada um como imagem do produto na Hotmart.
 - [x] [2026-12-08] (feito → `traducao/pt-PT/bumps-novos-final.md`) **De** Estrutura **para** Tradução: passar para PT-PT ("tu", `traducao/pt-PT/GLOSSARIO.md`) os 2 order bumps novos: `estrutura/entregavel/fonte/bump-contato-zero-7-dias.md` (nome PT-PT: **Plano Contacto Zero de 7 Dias**) e `estrutura/entregavel/fonte/bump-o-que-ele-quis-dizer.md` (**O Que Ele Quis Dizer**). Os números (1.1, 5.3…) referem-se às 50 mensagens. Notas ">" no topo são internas (não traduzir para o cliente). Depois volta para a Estrutura montar HTML + PDF no padrão do guia.
@@ -47,7 +48,7 @@ Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ 
 - [x] [2026-12-08] (feito → `copy/hotmart-descricoes.md` §4 e §5) **De** Central **para** Copy de Oferta: textos de checkout e descrições Hotmart dos 2 bumps novos, em PT-PT.
 - [ ] [2026-12-08] **De** Copy de Oferta **para** Estrutura/dono: colar na Hotmart as descrições de `copy/hotmart-descricoes.md` (Básico, Plus e os 3 order bumps).
 - [ ] [2026-12-08] **De** Edição **para** Tráfego: 7 criativos em vídeo MS01–MS07 (PT-PT) em `edicao/videos/` e na página https://claude.ai/artifact/37FuRvKL3qXZn7DNuNm4tq — aprovados pelo dono em 08/12, prontos para subir.
-- [ ] [2026-12-08] **De** Tradução **para** Estrutura: os 6 bónus do Plus e o order bump estão em PT-PT → `traducao/pt-PT/bonus-plus-conteudo-final.md` (só texto final; as notas ">" são internas, não diagramar). Montar o guia interativo, os PDFs e o roteiro da Hotmart.
+- [x] [2026-12-08] **De** Tradução **para** Estrutura: os 6 bónus do Plus e o order bump estão em PT-PT → `traducao/pt-PT/bonus-plus-conteudo-final.md` (só texto final; as notas ">" são internas, não diagramar). Montar o guia interativo, os PDFs e o roteiro da Hotmart.
 - [x] [2026-12-08] (feito em 2026-12-08 → `traducao/pt-PT/bonus-plus-conteudo-final.md`) **De** Estrutura **para** Tradução: passar para PT-PT ("tu", `traducao/pt-PT/GLOSSARIO.md`) os 6 bónus do Plus (`estrutura/entregavel/fonte/bonus/bonus-1` a `bonus-6`) e o order bump (`estrutura/entregavel/fonte/bump-respostas-prontas.md`). Os nomes dos bónus têm de ficar iguais aos do ar (`traducao/pt-PT/bonus-plus-6.md`). Os números (1.1, 5.3…) referem-se às 50 mensagens. Depois volta para a Estrutura montar no formato do protótipo + PDF e fazer o roteiro da Hotmart.
 - [x] [2026-12-08] (feito: `estrutura/entregavel/final/guia-50-mensagens.html` + `.pdf`; interativo em https://claude.ai/artifact/R8jq8TPjuz9MbAJt3JzxeK) **De** Tradução **para** Estrutura: diagramar o PDF das 50 mensagens a partir de `traducao/pt-PT/mensagens-50-final.md` (só PT-PT).
 - [ ] [2026-12-08] **De** Tradução **para** Estrutura/dono: vitrine na página (em "O que vais receber", balão de WhatsApp) com o texto PT-PT final — **1.1** (situação: "Ele não responde há 3 dias") "Vi uma coisa hoje que me lembrou de ti e ri-me sozinha. Depois conto-te 😄" e **5.1** (situação: "Ele respondeu só 'ok'") "Combinado! Depois conto-te uma história boa 😉"; resto desfocado com "+ 48 mensagens no guia".
@@ -74,6 +75,7 @@ Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ 
 O dono decide preço, gateway e bump. Depois: `/diretor-copy-oferta` (sessão Copy) e `/diretor-estrutura` (sessão Estrutura).
 
 ## Histórico (mais recente em cima)
+- [2026-12-08] Estrutura: 6 bónus e 3 extras em PT-PT montados em HTML (padrão do guia, balões com copiar nas 30 respostas prontas, separadores de secção; 390 px sem erros) + PDF; zips por peça para a Hotmart; índice para conferência; roteiro da Hotmart com fontes oficiais (MB Way e Multibanco ok nos pacotes; MB Way fora do bump; garantia mínima de 15 dias na Europa; IVA embutido; área de membros sem HTML).
 - [2026-12-08] Dono aprovou os 7 vídeos MS01–MS07.
 - [2026-12-08] Tradução: 2 order bumps novos em PT-PT (Plano Contacto Zero de 7 Dias; O Que Ele Quis Dizer), fiel, "tu"; volta sem diferença de sentido; comitê: 2 ajustes → `traducao/pt-PT/bumps-novos.md` e `-final.md`. Estrutura avisada.
 - [2026-12-08] Estrutura: prompts dos 5 logos para a Hotmart (família visual da página: fundo #111013, dourado, rosa, verde, ✦; balão de conversa como base) → `estrutura/hotmart-logos-prompts.md`. Hotmart oficial: imagem do produto JPG/PNG/GIF até 5 MB, sem pixels publicados → pedido 1:1, 1024 px, PNG.
