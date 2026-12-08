@@ -37,7 +37,7 @@ Nas Mensagens Secretas há 50 mensagens prontas para copiar e colar, para o deix
 
 ### Criativo 4 — Vídeo · Ele arrefeceu e desapareceu sem acabar
 **Hipótese:** é a promessa original da página, aberta pelo desejo, e serve de controlo do teste.
-**Hook:** Imagina abrir as conversas e ver que com a mesma paixão, tal como no início.
+**Hook:** Imagina abrir as conversas e vê-lo com a mesma paixão, tal como no início.
 **Variações:** 1) Lembras-te de quando era ele o primeiro a dar os bons-dias? Vou mostrar-te como ele pode voltar a ser como antes. 2) Ele arrefeceu sem acabar? Podes fazer com que ele te volte a procurar sem tocar nesse assunto.
 **Body:** No início ele mandava-te mensagens o dia todo, não era? Aos poucos foi diminuindo, até parar. Sem discussões, só silêncio.
 A vontade é perguntar o que mudou. Mas pedir satisfações a quem está a arrefecer só o arrefece mais.
@@ -109,9 +109,9 @@ Com tanta prática que já tive, fiz com que amigas que não sabiam o que respon
 - "todo mundo enjoa" → "toda a gente se farta".
 - "fazendo tudo errado" → "a fazer tudo mal" · "segura a vontade" → "aguenta a vontade" · "mesmo assim" → "na mesma".
 - "o estômago vira" → "o estômago dá uma volta" · "tocou no rádio" → "passou na rádio".
+- "ver ele" → "vê-lo" (Hook 4, corrigido pelo dono)
 - "Prazer" → "Muito prazer" · "Meu nome é" → "Chamo-me".
 - "tarô" → "tarot" · "amarração" → "amarrações".
 
-## Frases incompletas no original (mantidas como estão)
-- Criativo 4, Hook: "ver que com a mesma paixão" — falta o verbo (ex.: "ver que ele te escreve com a mesma paixão").
+## Frases incompletas no original
 - Criativo 5, Body: "vai deixá-lo curioso ele estará lá" — acrescentei só o "e" para a frase fechar.
