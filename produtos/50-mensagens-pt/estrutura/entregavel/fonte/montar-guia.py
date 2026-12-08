@@ -46,6 +46,7 @@ for bloco in re.split(r'\n(?=## \d\. )', md)[1:]:
 total = sum(len(c['items']) for c in cats)
 assert total == 50, total
 assert len(como) == 5 and len(gat) == 8, (len(como), len(gat))
+json.dump({'cats': cats, 'como': como, 'gat': gat}, open(os.path.join(AQUI, 'mensagens-pt.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
 GCOR = [["Curiosidade", "#e9a23b"], ["Leveza", "#3fb5a3"], ["Escassez", "#e05d6f"], ["Reciprocidade", "#5b8def"],
         ["Nostalgia", "#a17cd6"], ["Ligação", "#a17cd6"], ["Desafio", "#f07c3a"], ["Desejo", "#d6458d"], ["Autonomia", "#4aa85a"]]
