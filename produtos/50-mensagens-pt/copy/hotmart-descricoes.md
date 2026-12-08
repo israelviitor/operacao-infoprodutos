@@ -49,3 +49,43 @@ Este guia tem 30 respostas prontas para as 10 formas mais comuns de ele voltar, 
 As 50 mensagens servem para seres tu a começar a conversa. Estas respostas são para quando quem começa é ele.
 Inclui as 3 regras de quando ele volta e funciona com o Pacote Básico ou com o Pacote Plus.
 Pagamento único e acesso imediato.
+
+---
+
+## 4. Order bump · Plano Contacto Zero de 7 Dias (4,90 €)
+
+**Título curto da caixa do checkout**
+Sim! Quero o plano dos 7 dias de silêncio
+
+**Texto da caixa (2 linhas)**
+Discutiram, enviaste mensagens a mais ou ele arrefeceu? Faz 7 dias de contacto zero com um plano dia a dia: o que fazer, o que evitar e a mensagem certa para voltares a falar com ele no dia 8, sem exigências. Só 4,90 €.
+
+**Descrição curta**
+Um plano de 7 dias de contacto zero, dia a dia, para tirares a pressão da conversa, acalmares a ansiedade e voltares a falar com ele no dia 8 com a mensagem certa, sem exigências, sem joguinhos e sem pareceres desesperada.
+
+**Descrição completa**
+Sete dias sem contacto tiram a pressão de cima dele e dão-te espaço para voltares a escrever com a cabeça no lugar, e não no desespero.
+Este plano guia-te dia a dia: a tarefa de cada dia, a tentação que costuma aparecer e o que não deves fazer, com as regras do silêncio total (sem mensagens, sem gostos nos stories e sem bloquear).
+No dia 8, escolhes a mensagem de volta em 2 passos, consoante o motivo do silêncio, e sabes o que fazer se ele escrever a meio dos 7 dias.
+É para quando discutiram, quando enviaste mensagens a mais ou quando cada mensagem tua parece afastá-lo ainda mais.
+Inclui a tua folha dos 7 dias para acompanhares o plano. Funciona com o Pacote Básico ou com o Pacote Plus. Pagamento único e acesso imediato.
+
+---
+
+## 5. Order bump · O Que Ele Quis Dizer (5,90 €)
+
+**Título curto da caixa do checkout**
+Sim! Quero perceber o que ele quis dizer
+
+**Texto da caixa (2 linhas)**
+"Ok", "depois falamos", deixou-te no visto… O que é que ele quis dizer com isso? Descobre as leituras possíveis de 24 respostas dele e o que fazer a seguir, sem passares a noite toda a adivinhar. Só 5,90 €.
+
+**Descrição curta**
+Um dicionário de 24 respostas e comportamentos dele que mais te deixam a pensar, do "ok" ao "preciso de espaço", com o que cada um pode significar e o que fazer a seguir, sem teres de passar a noite a adivinhar.
+
+**Descrição completa**
+Ele respondeu "ok", disse "depois falamos" ou deixou-te no visto, e tu ficaste a noite toda a tentar perceber o que ele quis dizer?
+Este guia traduz 24 respostas e comportamentos dele, organizados em respostas curtas, adiamentos, silêncios, comportamentos e frases que pedem cuidado.
+Para cada um, mostra até 3 leituras possíveis, os sinais que te ajudam a perceber qual é a mais provável e o que fazer a seguir.
+Quando não tiveres a certeza, ensina-te a escolher a mensagem que funciona nos dois casos. E traz uma cábula rápida para tirares print e teres sempre à mão.
+Funciona com o Pacote Básico ou com o Pacote Plus. Pagamento único e acesso imediato.
