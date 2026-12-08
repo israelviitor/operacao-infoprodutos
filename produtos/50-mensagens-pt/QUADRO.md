@@ -40,6 +40,7 @@ Mineração (dossiê pronto) → aguardando as decisões do dono → Copy de Ofe
 Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ pronto · ⛔ travado
 
 ## Pedidos entre áreas (abertos)
+- [ ] [2026-12-08] **De** Estrutura **para** dono: gerar no ChatGPT os 5 logos dos produtos (Básico, Plus e os 3 bumps), na mesma conversa e começando pelo Básico, com `estrutura/hotmart-logos-prompts.md`, e subir cada um como imagem do produto na Hotmart.
 - [ ] [2026-12-08] **De** Estrutura **para** Tradução: passar para PT-PT ("tu", `traducao/pt-PT/GLOSSARIO.md`) os 2 order bumps novos: `estrutura/entregavel/fonte/bump-contato-zero-7-dias.md` (nome PT-PT: **Plano Contacto Zero de 7 Dias**) e `estrutura/entregavel/fonte/bump-o-que-ele-quis-dizer.md` (**O Que Ele Quis Dizer**). Os números (1.1, 5.3…) referem-se às 50 mensagens. Notas ">" no topo são internas (não traduzir para o cliente). Depois volta para a Estrutura montar HTML + PDF no padrão do guia.
 - [ ] [2026-12-08] (PT-BR pronto em 08/12; aguardando a Tradução) **De** Central **para** Estrutura → Tradução → Estrutura: conteúdo dos 2 bumps novos (PT-BR) → PT-PT → HTML + PDF no padrão do guia.
 - [ ] [2026-12-08] **De** Central **para** Copy de Oferta: textos de checkout e descrições Hotmart dos 2 bumps novos, em PT-PT.
@@ -72,6 +73,7 @@ Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ 
 O dono decide preço, gateway e bump. Depois: `/diretor-copy-oferta` (sessão Copy) e `/diretor-estrutura` (sessão Estrutura).
 
 ## Histórico (mais recente em cima)
+- [2026-12-08] Estrutura: prompts dos 5 logos para a Hotmart (família visual da página: fundo #111013, dourado, rosa, verde, ✦; balão de conversa como base) → `estrutura/hotmart-logos-prompts.md`. Hotmart oficial: imagem do produto JPG/PNG/GIF até 5 MB, sem pixels publicados → pedido 1:1, 1024 px, PNG.
 - [2026-12-08] Estrutura: conteúdo PT-BR dos 2 bumps novos. **Plano Contato Zero de 7 Dias** (7 dias com tarefa, tentação e o que não fazer; mensagem de volta no dia 8 escolhida em 2 passos; o que fazer se ele escrever no meio) e **O Que Ele Quis Dizer** (dicionário de 24 respostas dele com até 3 leituras, sinais e o número da mensagem; cola rápida). Comitê: Ajustar, aplicado (referências, prazos alinhados aos bónus, sem repetir bónus/bump). Pedido para a Tradução.
 - [2026-12-08] Dono: mais 2 order bumps (Contacto Zero 4,90 €; O Que Ele Quis Dizer 5,90 €).
 - [2026-12-08] Copy de Oferta: descrições da Hotmart em PT-PT (Básico, Plus e order bump: curta, completa, título e texto da caixa), revistas por tradutor nativo → `copy/hotmart-descricoes.md`.
