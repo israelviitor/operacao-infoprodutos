@@ -41,6 +41,7 @@ Você também pode só falar normalmente ("faz 5 criativos pro produto X") — o
 Central · Mineração · Copy (oferta + criativos) · Estrutura (produto, página, checkout) · Tradução · Edição · Tráfego · Análise.
 
 ## Áreas ainda a montar (mesmo padrão)
+Diretor de Pesquisa (dores, falas reais, mecanismo, garimpo), para a Mineração ficar só na procura de ofertas. Ideia do dono em 2026-12-10, a montar com a Central quando ele pedir.
 Compliance dedicado.
 
 ## Ferramentas de mineração (sessão nova)
