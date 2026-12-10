@@ -21,7 +21,7 @@ Página e checkout no ar, antes do tráfego. Concorrência: `produtos/_mineracao
 | Estrutura — entregável | — | `estrutura/entregavel/` | — |
 | Estrutura — página montada | — | `estrutura/pagina/` | — |
 | Estrutura — Cakto | — | `estrutura/cakto-roteiro.md` | — |
-| Copy de Criativos | 🔵 4 copys do mentorado melhoradas; o dono vai revisar | `criativos/2026-12-10-lote-1.md` | 2026-12-10 |
+| Copy de Criativos | ✅ lote 2: teste de 4 dores (vídeos de 30–45 s, mesma estrutura) · lote 1 (mentorado) com o dono | `criativos/2026-12-10-lote-2-teste-dores.md` · `criativos/2026-12-10-lote-1.md` | 2026-12-10 |
 | Edição | — | — | — |
 | Tráfego | — | `trafego/` | — |
 | Análise | ✅ página + checkouts antes do tráfego | `analises/2026-12-07-analise.md` | 2026-12-07 |
@@ -29,7 +29,15 @@ Página e checkout no ar, antes do tráfego. Concorrência: `produtos/_mineracao
 Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ pronto · ⛔ travado
 
 ## Pedidos entre áreas (abertos)
-- [ ] [2026-12-10] **De** Mineração **para** Copy de Criativos: reescrever os criativos a partir do `dossie.md` (seção 2: as 10 dores com falas literais; seção 3: mecanismos A+B para a página, C para os criativos; seção 7: limites de promessa).
+- [ ] [2026-12-10] **De** Copy de Criativos **para** Edição: editar os 4 vídeos do teste de dores (`criativos/2026-12-10-lote-2-teste-dores.md`).
+  - Os 4 seguem o mesmo roteiro de tempo: gancho 0–5 s · virada 5–12 · solução 12–28 · oferta 28–36 · chamada 36–40.
+  - Oferta e chamada idênticas nos 4, com legenda e o texto na tela "+150 desafios · Básico R$ 14,90 · Completo R$ 29,90".
+  - Não escrever na tela "separado por área/nível".
+- [ ] [2026-12-10] **De** Copy de Criativos **para** Tráfego: subir os 4 como teste de dores.
+  - Mesmo conjunto, mesmo público e mesmo orçamento por anúncio, para isolar a variável (dor + solução).
+  - Texto principal e título de cada um em `criativos/2026-12-10-lote-2-teste-dores.md`, seção "Textos do anúncio".
+  - Métrica de decisão: CTR do link e custo por compra.
+- [x] [2026-12-10] (feito → `criativos/2026-12-10-lote-2-teste-dores.md`) **De** Mineração **para** Copy de Criativos: reescrever os criativos a partir do `dossie.md` (seção 2: as 10 dores com falas literais; seção 3: mecanismos A+B para a página, C para os criativos; seção 7: limites de promessa).
 - [ ] [2026-12-10] **De** Mineração **para** Estrutura: confirmar se o kit vem separado por área e por nível (a Copy só usa isso depois da confirmação).
 - [x] [2026-12-10] (dono decidiu: Desafios Criativos para Idosos; falta a Estrutura alinhar o nome no checkout da Cakto) **De** Copy de Criativos **para** dono/Estrutura: alinhar o nome. A página no ar diz "Desafios Criativos para Idosos" e o QUADRO/análise dizem "Atividades Criativas para Idosos". Os criativos usam o nome da página.
 - [ ] [2026-12-07] **De** Análise **para** Copy de Oferta: (1) primeira dobra com o posicionamento "não é atividade de criança adaptada" + "tema da época" e a resposta ao número ("150 escolhidas para idoso, em 3 níveis, em vez de 500 folhas soltas"); (2) subtítulo com a cena da dor ("a tarde no sofá com a TV ligada falando sozinha") no lugar de "Transforme as tardes…"; (3) não usar conta por atividade. Ver `analises/2026-12-07-analise.md`.
@@ -39,6 +47,7 @@ Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ 
 Copy ajusta a primeira dobra e o subtítulo; Estrutura ajusta a dobra, produz bump/upsell e corrige o checkout. Depois, Copy de Criativos e Tráfego.
 
 ## Histórico (mais recente em cima)
+- [2026-12-10] Copy de Criativos: 4 vídeos de teste de dores (C1 recusa + Atividade de Antes; C2 parado + folha do dia; C3 filha esgotada + Folha Pronta em 1 Minuto; C4 medo da memória + Desafio na Medida Certa), mesma estrutura, oferta e chamada; comitê aplicado. Pedidos abertos para Edição e Tráfego.
 - [2026-12-10] Mineração: dossiê criado com as dores reais do público (YouTube, TikTok/Instagram, Google, fóruns/avaliações) e mecanismo; revisado pelo comitê.
 - [2026-12-10] Dono: o nome certo é **Desafios Criativos para Idosos**; ele mesmo vai revisar as copys.
 - [2026-12-10] Copy de Criativos: as 4 copys de vídeo do mentorado melhoradas (gancho mais forte, sem repetir o bloco de produto, CTA de transformação, nome igual ao da página) → `criativos/2026-12-10-lote-1.md`.
