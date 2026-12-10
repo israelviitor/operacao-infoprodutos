@@ -28,7 +28,7 @@ export const Take: React.FC<{src: string; kind: 'video' | 'folha' | 'foto'; dur:
         <Img src={staticFile(src)} style={{width: '100%', height: '100%', objectFit: 'cover'}} />
       </AbsoluteFill>
       <AbsoluteFill style={{justifyContent: 'center', alignItems: 'center', transform: `scale(${kb * punch})`, transformOrigin: `50% ${focusY}%`, filter: `blur(${blur}px)`}}>
-        <Img src={staticFile(src)} style={{width: '88%', borderRadius: 18, boxShadow: '0 30px 80px rgba(0,0,0,.55)', marginTop: -180}} />
+        <Img src={staticFile(src)} style={{width: src.startsWith('id/') ? '98%' : '88%', borderRadius: 18, boxShadow: '0 30px 80px rgba(0,0,0,.55)', marginTop: src.startsWith('id/') ? -440 : -180}} />
       </AbsoluteFill>
     </AbsoluteFill>
   );

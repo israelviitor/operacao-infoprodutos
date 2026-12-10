@@ -22,13 +22,14 @@ Página e checkout no ar, antes do tráfego. Concorrência: `produtos/_mineracao
 | Estrutura — página montada | — | `estrutura/pagina/` | — |
 | Estrutura — Cakto | — | `estrutura/cakto-roteiro.md` | — |
 | Copy de Criativos | ✅ lote 2: teste de 4 dores (vídeos de 30–45 s, mesma estrutura) · lote 1 (mentorado) com o dono | `criativos/2026-12-10-lote-2-teste-dores.md` · `criativos/2026-12-10-lote-1.md` | 2026-12-10 |
-| Edição | — | — | — |
+| Edição | 🔵 teste de estilo do ID01 aguardando o dono; áudio do criativo 4 faltando no Drive (C02 é cópia do C01) | `edicoes.md`, `edicao/videos/` | 2026-12-10 |
 | Tráfego | — | `trafego/` | — |
 | Análise | ✅ página + checkouts antes do tráfego | `analises/2026-12-07-analise.md` | 2026-12-07 |
 
 Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ pronto · ⛔ travado
 
 ## Pedidos entre áreas (abertos)
+- [ ] [2026-12-10] **De** Edição **para** dono: subir no Drive o áudio do criativo 4 ("Tenho um medo danado do cérebro dele começar a pifar…"); o "Audio C02" é cópia do C01.
 - [ ] [2026-12-10] **De** Copy de Criativos **para** Edição: editar os 4 vídeos do teste de dores (`criativos/2026-12-10-lote-2-teste-dores.md`).
   - Os 4 seguem o mesmo roteiro de tempo: gancho 0–5 s · virada 5–12 · solução 12–28 · oferta 28–36 · chamada 36–40.
   - Oferta e chamada idênticas nos 4, com legenda e o texto na tela "+150 desafios · Básico R$ 14,90 · Completo R$ 29,90".
@@ -47,6 +48,7 @@ Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ 
 Copy ajusta a primeira dobra e o subtítulo; Estrutura ajusta a dobra, produz bump/upsell e corrige o checkout. Depois, Copy de Criativos e Tráfego.
 
 ## Histórico (mais recente em cima)
+- [2026-12-10] Edição: áudios ligados (C01→ID01, C03→ID02, C04→ID03; C02 é cópia do C01; falta o áudio do criativo 4); teste de estilo do ID01.
 - [2026-12-10] Copy de Criativos: 4 vídeos de teste de dores (C1 recusa + Atividade de Antes; C2 parado + folha do dia; C3 filha esgotada + Folha Pronta em 1 Minuto; C4 medo da memória + Desafio na Medida Certa), mesma estrutura, oferta e chamada; comitê aplicado. Pedidos abertos para Edição e Tráfego.
 - [2026-12-10] Mineração: dossiê criado com as dores reais do público (YouTube, TikTok/Instagram, Google, fóruns/avaliações) e mecanismo; revisado pelo comitê.
 - [2026-12-10] Dono: o nome certo é **Desafios Criativos para Idosos**; ele mesmo vai revisar as copys.
