@@ -8,12 +8,19 @@ Roteiro: `criativos/2026-12-10-lote-1-gravado.md` (versão final do dono; todos 
 | Áudio no Drive | Conteúdo gravado | Criativo |
 |---|---|---|
 | Audio C01.mp3 | Criativo 1 — Recusa → Atividade de Antes (hook principal) | **ID01** |
-| Audio C02.mp3 | ⚠️ **cópia idêntica do C01** (mesmo arquivo) | — |
+| Audio C02.mp3 | ⚠️ cópia idêntica do C01 (mesmo arquivo) — não usado | — |
 | Audio C03.mp3 | Criativo 2 — Idoso parado → a folha do dia (hook principal) | **ID02** |
 | Audio C04.mp3 | Criativo 3 — Filha esgotada → Folha Pronta em 1 Minuto (hook principal; fala "por apenas 14,90") | **ID03** |
-| — | Criativo 4 — Medo da memória → **sem áudio no Drive** | **ID04** (falta o áudio) |
+| ElevenLabs_2026-12-10T23_20_02_Keren….mp3 (subido em 10/12) | Criativo 4 — Medo da memória → Desafio na Medida Certa (hook principal; fala "por apenas 14,90") | **ID04** |
 
 ## Vídeos
 | Data | Vídeo | Versão | Status | Arquivo |
 |---|---|---|---|---|
-| 2026-12-10 | ID01 — teste de estilo (0–22 s) | teste | 🔵 aguardando o dono | `edicao/videos/ID01-teste-estilo.mp4` |
+| 2026-12-10 | ID01 — teste de estilo (0–22 s) | teste | ✅ aprovado pelo dono | `edicao/videos/ID01-teste-estilo.mp4` |
+| 2026-12-11 | ID01 a ID04 — lote 1 completo | v1 | 🔵 entregue, aguardando o dono | `edicao/videos/ID0N.mp4` · página: https://claude.ai/artifact/WSZBPc4E7BHcuMjEiSfJTP |
+
+### Notas do lote 1 (11/12)
+- Gancho com design diferente em cada vídeo: ID01 stickers "TENTAMOS… MAS / ELE NÃO QUER" · ID02 frase gigante "A TARDE INTEIRA DEITADO?" · ID03 marca-texto "É UM DESGASTE ENORME." · ID04 balão de mensagem ("Minha irmã": "Tenho um medo danado do cérebro dele começar a pifar").
+- Folhas e imagens da página (ditado + música antiga, caça-palavras de cantores dos anos 60, 3 níveis, impressora, mãe e filha à mesa); idosos e famílias de banco gratuito (Mixkit + Coverr).
+- "R$ 14,90" na tela só no ID03 e no ID04 (onde o áudio cita); "Doutor Marcos · terapeuta ocupacional" quando o áudio cita; contador 150 quando o áudio diz o número.
+- Música (Mixkit, uma por vídeo, ≥14 dB abaixo da voz): ID01 1028 · ID02 711 · ID03 717 · ID04 854. Áudio -14,0 a -14,4 LUFS, ≤14 MB, 1080×1920.
