@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Guia de Emergência das Mensagens</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: bónus e extras do guia, para ler no telemóvel e copiar respostas
+   IDEA a mesma conversa de WhatsApp do guia principal: secções como cartões sobre o papel de parede do chat
+   PICTURE balões de conversa (recebida e enviada) onde há respostas prontas
+   COLOUR fundo bege do chat, topo verde-escuro, balão verde-claro (igual ao guia)
+   TYPE Nunito Sans
+   LAYOUT topo verde com sobretítulo e título; índice de secções fixo; cartões numa coluna de leitura */
+:root{color-scheme:light dark;--bg:light-dark(#efeae2,#0b141a);--paper:light-dark(#fff,#111b21);--ink:light-dark(#111b21,#e9edef);--mute:light-dark(#54656f,#8696a0);--top:light-dark(#008069,#1f2c34);--out:light-dark(#d9fdd3,#005c4b);--in:light-dark(#fff,#202c33);--line:light-dark(#e3ddd3,#26343d);--acc:light-dark(#008069,#00a884);--soft:light-dark(#f6f3ee,#16232b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Nunito Sans",system-ui,sans-serif;margin:0;overflow-x:clip}
+.pad{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:820px;margin:0 auto}
+header{background:var(--top);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 30px);padding-bottom:26px}
+.kick{font-size:14px;font-weight:700;opacity:.85;margin:0 0 6px}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.08;letter-spacing:-.02em;margin:0;font-weight:800}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--paper);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-inset-top,0px);background:var(--paper);z-index:6}
+.tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.tabs a{flex:none;font-size:14px;font-weight:600;white-space:nowrap;color:var(--mute);text-decoration:none;padding:13px 11px;border-bottom:3px solid transparent}
+.tabs a:hover,.tabs a.on{color:var(--acc);border-color:var(--acc)}
+main{padding-block:22px 48px}
+.sec{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 18px 8px;margin:0 0 16px;scroll-margin-top:60px}
+.sec h2{font-size:21px;line-height:1.2;letter-spacing:-.01em;margin:0 0 12px;font-weight:800}
+.sub{background:var(--soft);border-radius:10px;padding:12px 14px 4px;margin:0 0 12px}
+.sub h3{font-size:17px;margin:0 0 8px;font-weight:800;color:var(--acc)}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 12px;padding-left:22px}
+li{margin:0 0 7px}
+li::marker{color:var(--acc);font-weight:800}
+li.chk{list-style:none;margin-left:-22px;display:flex;gap:10px;align-items:flex-start}
+.box{flex:none;width:20px;height:20px;border:2px solid var(--acc);border-radius:5px;margin-top:2px}
+.scroll{overflow-x:auto;margin:0 0 12px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th{background:var(--top);color:#fff;text-align:left;padding:8px 10px;font-weight:700}
+td{border-bottom:1px solid var(--line);padding:8px 10px;vertical-align:top}
+.in,.out{position:relative;border-radius:10px;padding:7px 11px 19px;max-width:86%;font-size:16px;line-height:1.4;box-shadow:0 1px .5px rgba(11,20,26,.13)}
+.in{background:var(--in);border-radius:0 10px 10px 10px;margin:0 0 14px;border:1px solid var(--line)}
+.out{background:var(--out);border-radius:10px 0 10px 10px;margin-left:auto}
+.tm{position:absolute;right:8px;bottom:3px;font-size:11px;color:var(--mute);white-space:nowrap}
+.tm b{color:#53bdeb;font-weight:400;margin-left:3px}
+ul:has(.li-resp){list-style:none;padding:0;background:var(--bg);background-image:radial-gradient(color-mix(in srgb,var(--mute) 14%,transparent) 1px,transparent 1.5px);background-size:14px 14px;border-radius:10px;padding:12px}
+.li-resp{margin:0 0 10px}
+.resp{display:flex;flex-direction:column;gap:6px}
+.rot{align-self:flex-start;font-size:13px;font-weight:700;color:var(--acc);background:var(--paper);border-radius:999px;padding:2px 10px;border:1px solid var(--line)}
+.nota{font-size:14px;color:var(--mute);margin:0}
+.copy{align-self:flex-end;font:inherit;font-size:14px;font-weight:700;background:none;border:0;color:var(--acc);cursor:pointer;padding:6px 2px;min-height:40px}
+footer{color:var(--mute);font-size:13px;padding-bottom:40px}
+@media(max-width:600px){.sec{padding:16px 14px 6px}.in,.out{max-width:94%}table{font-size:14px}th,td{padding:6px 6px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);font-weight:700;color:var(--mute);flex:none;max-width:45%}}
+@media print{
+ @page{size:A4;margin:13mm 13mm 14mm}
+ html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ :root{color-scheme:light}
+ body{background:#fff;font-size:11.5pt}
+ nav,.copy,footer{display:none}
+ header.pad{margin:0;padding:10mm 9mm 8mm;border-radius:8px}
+ .wrap{max-width:none}
+ main{padding:6mm 0 0}
+ .pad{padding-left:0;padding-right:0}
+ .sec{break-inside:auto;border-color:#ddd}
+ .sec h2,.sub h3{break-after:avoid}
+ .sub,li,.li-resp,tr,.in{break-inside:avoid}
+ .stack thead{display:table-header-group}.stack tr{display:table-row}.stack td{display:table-cell}.stack td::before{content:none}
+}
+</style>
+</head>
+<body>
+<header class="pad"><div class="wrap"><p class="kick">Bónus 1 · Pacote Plus</p><h1>Guia de Emergência das Mensagens</h1></div></header>
+<nav class="pad" aria-label="Nesta página"><div class="wrap tabs" id="tabs"><a href="#s1">Abertura</a><a href="#s2">Situação 1 · Ele deixou de responder do nada</a><a href="#s3">Situação 2 · Ele desapareceu depois de um bom encontro</a><a href="#s4">Situação 3 · Ele vê e não responde</a><a href="#s5">Situação 4 · Ele respondeu de forma seca</a><a href="#s6">Situação 5 · Ele demora horas a responder</a><a href="#s7">Situação 6 · Ele disse que está ocupado</a><a href="#s8">Situação 7 · Há mais de 2 semanas de silêncio</a><a href="#s9">Situação 8 · Discutiram e ficou o silêncio</a><a href="#s10">Situação 9 · Ele só aparece quando quer</a><a href="#s11">Situação 10 · Ele dá sinais contraditórios</a><a href="#s12">Situação 11 · Já enviaste mensagens a mais</a><a href="#s13">Situação 12 · Ele voltou a dar sinal</a><a href="#s14">Situação 13 · Descobriste que ele está com outra pessoa</a><a href="#s15">Cartão de bolso</a></div></nav>
+<main class="pad"><div class="wrap">
+<section class="sec" id="s1"><h2>Abertura</h2>
+<p>Bateu o desespero e estás com o telemóvel na mão? Para aqui primeiro.</p>
+<p>Este guia é para os momentos em que a vontade é enviar "porque é que desapareceste?". Encontra a tua situação, faz o que está na ficha e só depois escolhe a mensagem.</p>
+<p><b>A regra de ouro de qualquer emergência:</b> antes de enviares seja o que for, espera 20 minutos e faz as 3 perguntas da Fórmula do Controlo Emocional (bónus 2). Se a mensagem passar nas 3, é uma Mensagem de Porta Aberta. Se não passar, era a ansiedade a falar.</p>
+</section>
+<section class="sec" id="s2"><h2>Situação 1 · Ele deixou de responder do nada</h2>
+<ul><li><b>O que está a acontecer:</b> quase sempre não tem a ver contigo. Trabalho, cansaço, cabeça cheia, ou ele está a arrefecer. Ainda não sabes qual é, e uma cobrança agora só o afasta.</li><li><b>Não faças:</b> enviar "?", "olá???" ou uma segunda mensagem em cima da primeira.</li><li><b>Faz:</b> espera pelo menos 3 dias. Se a conversa estava boa, usa a <b>1.1 "Lembrei-me de ti"</b> ou a <b>1.7 "Foto do momento"</b>.</li><li><b>Se ele não responder:</b> espera mais 3 a 5 dias e usa uma mensagem de outra situação (ex.: 1.3 ou 1.6). Passadas 2 semanas de silêncio, vai para a Situação 7.</li></ul>
+</section>
+<section class="sec" id="s3"><h2>Situação 2 · Ele desapareceu depois de um bom encontro</h2>
+<ul><li><b>O que está a acontecer:</b> a noite foi boa e mesmo assim veio o silêncio. Isto costuma acontecer quando ele sente que as coisas andaram depressa demais.</li><li><b>Não faças:</b> perguntar "foi alguma coisa que eu fiz?".</li><li><b>Faz:</b> dá-lhe 2 a 3 dias e usa a <b>2.2 "Lembras-te daquela noite"</b> ou a <b>1.2 "Sem pressão"</b>.</li><li><b>Se ele não responder:</b> não envies mais nada sobre o encontro. Segue com a tua vida e, passada uma semana, usa a <b>1.6 "Novidade"</b>.</li></ul>
+</section>
+<section class="sec" id="s4"><h2>Situação 3 · Ele vê e não responde</h2>
+<ul><li><b>O que está a acontecer:</b> ele viu e não soube (ou não quis) responder naquele momento. Ver e não responder não é um "não": é um "agora não".</li><li><b>Não faças:</b> "vi que viste a mensagem".</li><li><b>Faz:</b> nada durante 2 a 3 dias. Depois, a <b>1.4 "Pergunta rápida"</b>. Para ires mais a fundo, vê o bónus "Ele Deixou-te no Visto".</li></ul>
+</section>
+<section class="sec" id="s5"><h2>Situação 4 · Ele respondeu de forma seca</h2>
+<ul><li><b>O que está a acontecer:</b> uma resposta curta pode ser falta de tempo, e não falta de interesse. O erro é ler um "ok" como o fim do mundo.</li><li><b>Não faças:</b> "credo, que seco" ou um testamento a perguntar o que mudou.</li><li><b>Faz:</b> usa a mensagem da categoria 5 que corresponde ao que ele enviou: <b>5.1</b> ("ok"), <b>5.2</b> (riso ou emoji), <b>5.4</b> (resposta de uma palavra) ou <b>5.6</b> ("fixe").</li></ul>
+</section>
+<section class="sec" id="s6"><h2>Situação 5 · Ele demora horas a responder</h2>
+<ul><li><b>O que está a acontecer:</b> cada um tem o seu ritmo. Demorar não é o mesmo que não querer.</li><li><b>Não faças:</b> responder em segundos e enviar mais uma enquanto esperas.</li><li><b>Faz:</b> a regra do espelho: responde mais ou menos no tempo e com o tamanho dele. Se a resposta dele veio curta, usa a mensagem da categoria 5 que corresponde.</li></ul>
+</section>
+<section class="sec" id="s7"><h2>Situação 6 · Ele disse que está ocupado</h2>
+<ul><li><b>O que está a acontecer:</b> ele deu-te uma informação. Respeitar o tempo dele é o que o faz voltar quando tiver tempo.</li><li><b>Não faças:</b> "ocupado demais para mim, não é?".</li><li><b>Faz:</b> a <b>5.3 "Ele disse que está ocupado"</b> e mais nada até ele voltar.</li></ul>
+</section>
+<section class="sec" id="s8"><h2>Situação 7 · Há mais de 2 semanas de silêncio</h2>
+<ul><li><b>O que está a acontecer:</b> o contacto arrefeceu. Agora o objetivo é só um: deixar uma porta aberta que ele tenha vontade de atravessar.</li><li><b>Não faças:</b> "já nem te lembras de que eu existo".</li><li><b>Faz:</b> a <b>1.5 "Bons desejos"</b> ou a <b>7.1 "Recomeço leve"</b>. Se decidiste afastar-te de vez, a <b>8.6 "Porta aberta"</b>.</li></ul>
+</section>
+<section class="sec" id="s9"><h2>Situação 8 · Discutiram e ficou o silêncio</h2>
+<ul><li><b>O que está a acontecer:</b> estão os dois à espera de que o outro dê o primeiro passo.</li><li><b>Não faças:</b> reabrir a discussão por mensagem.</li><li><b>Faz:</b> espera que a poeira assente (2 a 4 dias) e usa a <b>7.5 "Depois da discussão"</b>. A conversa séria, se for preciso, é ao vivo.</li></ul>
+</section>
+<section class="sec" id="s10"><h2>Situação 9 · Ele só aparece quando quer (ou de madrugada)</h2>
+<ul><li><b>O que está a acontecer:</b> ele habituou-se a encontrar-te sempre disponível.</li><li><b>Não faças:</b> responder logo, a qualquer hora.</li><li><b>Faz:</b> a <b>8.1 "Agenda cheia"</b> ou, se for de madrugada, a <b>8.5 "Limite com carinho"</b>.</li></ul>
+</section>
+<section class="sec" id="s11"><h2>Situação 10 · Ele dá sinais contraditórios</h2>
+<ul><li><b>O que está a acontecer:</b> num dia está presente, no outro desaparece. Correr atrás dele nos dias em que desaparece só reforça o padrão.</li><li><b>Não faças:</b> perguntar "afinal, o que é que nós somos?" por mensagem.</li><li><b>Faz:</b> responde ao mesmo ritmo que ele e usa a <b>8.2 "Ao meu ritmo"</b> ou a <b>8.3 "Sem motivo"</b>.</li></ul>
+</section>
+<section class="sec" id="s12"><h2>Situação 11 · Já enviaste mensagens a mais</h2>
+<ul><li><b>O que está a acontecer:</b> aconteceu, e dá para recomeçar.</li><li><b>Não faças:</b> pedir desculpa por mensagem nem explicar a ansiedade.</li><li><b>Faz:</b> para de escrever durante 7 dias e segue o bónus "Já Enviei Mensagens a Mais: Estraguei Tudo?".</li></ul>
+</section>
+<section class="sec" id="s13"><h2>Situação 12 · Ele voltou a dar sinal</h2>
+<ul><li><b>O que está a acontecer:</b> a porta abriu-se. Agora o erro é despejar tudo o que guardaste.</li><li><b>Não faças:</b> "olha, lembraste-te de que eu existo?".</li><li><b>Faz:</b> responde no mesmo tom e com o mesmo tamanho da mensagem dele, sem cobrar o desaparecimento, e termina com uma pergunta leve. Depois, a <b>7.6 "Convite sem pressão"</b> quando a conversa estiver boa há alguns dias.</li></ul>
+</section>
+<section class="sec" id="s14"><h2>Situação 13 · Descobriste que ele está com outra pessoa</h2>
+<ul><li><b>O que está a acontecer:</b> se ele está numa relação, a decisão é dele, e o teu valor não muda por isso.</li><li><b>Não faças:</b> enviar mensagem para "testar", nem falar da outra pessoa.</li><li><b>Faz:</b> respeita o espaço dele e cuida de ti. Se um dia ele te voltar a procurar, livre, responde como na Situação 12. Para perceberes o que faz um homem escolher, vê o bónus "Desvendar a Concorrência".</li></ul>
+</section>
+<section class="sec" id="s15"><h2>Cartão de bolso (para tirar print)</h2>
+<ol><li>Espera 20 minutos antes de enviar.</li><li>Uma mensagem de cada vez.</li><li>Nunca cobres o desaparecimento.</li><li>Sem resposta? Espera 3 a 5 dias e muda de situação.</li><li>Nunca a mesma mensagem duas vezes.</li></ol>
+</section>
+</div></main>
+<footer class="pad"><div class="wrap">Mensagens Secretas · Uso pessoal: não partilhes este material.</div></footer>
+<script>
+{
+document.addEventListener("click",async e=>{const b=e.target.closest(".copy");if(!b)return;try{await navigator.clipboard.writeText(b.dataset.t);b.textContent="Copiada ✓"}catch(_){b.textContent="Seleciona o texto para copiar"}setTimeout(()=>b.textContent="Copiar resposta",1800)});
+const links=[...document.querySelectorAll("#tabs a")];
+if("IntersectionObserver" in window&&links.length){const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+en.target.id));const on=links.find(a=>a.classList.contains("on"));if(on)on.scrollIntoView({block:"nearest",inline:"nearest"})}})},{rootMargin:"-30% 0px -60% 0px"});document.querySelectorAll(".sec").forEach(s=>io.observe(s))}
+}
+</script>
+</body>
+</html>
