@@ -10,6 +10,7 @@ Kit digital com +150 atividades para imprimir (letra grande, 3 níveis, 4 áreas
 Página e checkout no ar, antes do tráfego. Concorrência: `produtos/_mineracao/2026-12-07-idosos/OFERTAS-APROVADAS.md`.
 
 ## Decisões do dono (valem para todas as áreas)
+- [2026-12-13] **Criativos que venderam (4):** vídeo ID01 ("Tentamos trabalhar o raciocínio dele…"), vídeo Criativo 6 ("Mãe, que música é essa?"), imagem "A primeira pergunta me fez chorar" e imagem "Minha mãe largou a TV e voltou a se divertir". Transcrições e imagens em `criativos/2026-12-13-variacoes-vencedores.md` e `criativos/vencedores/`.
 - [2026-12-10] **Nome do produto: Desafios Criativos para Idosos** (igual à página no ar). Vale para criativos, checkout, entregável e Hotmart/Cakto.
 - [2026-12-07] Preços: Básico R$ 14,90 · Completo R$ 29,90 com 4 bônus (Caderno de Memórias da Família, Colorir para Relaxar, Rotina Semanal Pronta, Atividades para Fazer com os Netos).
 
@@ -29,6 +30,7 @@ Página e checkout no ar, antes do tráfego. Concorrência: `produtos/_mineracao
 Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ pronto · ⛔ travado
 
 ## Pedidos entre áreas (abertos)
+- [ ] [2026-12-13] **De** Copy de Criativos **para** Mineração: atualizar o dossiê §4 com o autor que está na página no ar, **Dr. Marcos Vieira**, terapeuta ocupacional (o dossiê ainda diz "Thiago").
 - [ ] [2026-12-11] **De** Edição **para** Tráfego: 4 criativos em vídeo ID01–ID04 em `edicao/videos/` e na página https://claude.ai/artifact/WSZBPc4E7BHcuMjEiSfJTP — subir depois da aprovação do dono.
 - [x] [2026-12-10] (feito pelo dono) **De** Edição **para** dono: subir no Drive o áudio do criativo 4 ("Tenho um medo danado do cérebro dele começar a pifar…"); o "Audio C02" é cópia do C01.
 - [ ] [2026-12-10] **De** Copy de Criativos **para** Edição: editar os 4 vídeos do teste de dores (`criativos/2026-12-10-lote-2-teste-dores.md`).
@@ -49,6 +51,7 @@ Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ 
 Copy ajusta a primeira dobra e o subtítulo; Estrutura ajusta a dobra, produz bump/upsell e corrige o checkout. Depois, Copy de Criativos e Tráfego.
 
 ## Histórico (mais recente em cima)
+- [2026-12-13] Copy de Criativos: uma variação de cada um dos 4 vencedores (2 vídeos e 2 imagens com prompt para o ChatGPT), mesmo sentido e mesmo público → `criativos/2026-12-13-variacoes-vencedores.md`.
 - [2026-12-11] Edição: ID01–ID04 renderizados (ganchos variados, folhas da página, R$ 14,90 só onde o áudio cita) e publicados na página de download.
 - [2026-12-10] Edição: áudios ligados (C01→ID01, C03→ID02, C04→ID03; C02 é cópia do C01; falta o áudio do criativo 4); teste de estilo do ID01.
 - [2026-12-10] Copy de Criativos: 4 vídeos de teste de dores (C1 recusa + Atividade de Antes; C2 parado + folha do dia; C3 filha esgotada + Folha Pronta em 1 Minuto; C4 medo da memória + Desafio na Medida Certa), mesma estrutura, oferta e chamada; comitê aplicado. Pedidos abertos para Edição e Tráfego.
