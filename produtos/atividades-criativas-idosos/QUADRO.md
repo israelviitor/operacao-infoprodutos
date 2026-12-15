@@ -10,6 +10,7 @@ Kit digital com +150 atividades para imprimir (letra grande, 3 níveis, 4 áreas
 Página e checkout no ar, antes do tráfego. Concorrência: `produtos/_mineracao/2026-12-07-idosos/OFERTAS-APROVADAS.md`.
 
 ## Decisões do dono (valem para todas as áreas)
+- [2026-12-15] **Upsell: Pernas Firmes — exercícios sentados para ele não cair.** De 30 a 50 exercícios sentados ou apoiados na cadeira, com ilustração passo a passo, em rotinas de 10 min/dia. Promessa: independência e não cair (não "longevidade"). Enquadramento: "você cuidou da mente, agora falta o corpo acompanhar", sem desvalorizar o produto principal. Só movimentos seguros + aviso de consultar o médico. Preço, quantidade e downsell: a definir. Desafios Falados fica como candidato a order bump.
 - [2026-12-15] **Ideia em reserva (dono vai usar depois):** upsell **Desafios Personalizados com a história dele** (R$ 37–47): a filha preenche um formulário (nome, cidade, profissão, músicas, lugares) e recebe desafios feitos com a vida do pai/mãe, entrega em 24–48 h (modelo + IA). Recusados como upsell: Volume 2 (+150) e Plano "Ele Vai Aceitar".
 - [2026-12-13] **Criativos que venderam (4):** vídeo ID01 ("Tentamos trabalhar o raciocínio dele…"), vídeo Criativo 6 ("Mãe, que música é essa?"), imagem "A primeira pergunta me fez chorar" e imagem "Minha mãe largou a TV e voltou a se divertir". Transcrições e imagens em `criativos/2026-12-13-variacoes-vencedores.md` e `criativos/vencedores/`.
 - [2026-12-10] **Nome do produto: Desafios Criativos para Idosos** (igual à página no ar). Vale para criativos, checkout, entregável e Hotmart/Cakto.
@@ -52,6 +53,7 @@ Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ 
 Copy ajusta a primeira dobra e o subtítulo; Estrutura ajusta a dobra, produz bump/upsell e corrige o checkout. Depois, Copy de Criativos e Tráfego.
 
 ## Histórico (mais recente em cima)
+- [2026-12-15] Dono: upsell Pernas Firmes (exercícios sentados para não cair).
 - [2026-12-13] Copy de Criativos: uma variação de cada um dos 4 vencedores (2 vídeos e 2 imagens com prompt para o ChatGPT), mesmo sentido e mesmo público → `criativos/2026-12-13-variacoes-vencedores.md`.
 - [2026-12-11] Edição: ID01–ID04 renderizados (ganchos variados, folhas da página, R$ 14,90 só onde o áudio cita) e publicados na página de download.
 - [2026-12-10] Edição: áudios ligados (C01→ID01, C03→ID02, C04→ID03; C02 é cópia do C01; falta o áudio do criativo 4); teste de estilo do ID01.
