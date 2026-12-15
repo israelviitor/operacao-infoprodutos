@@ -10,6 +10,7 @@ Kit digital com +150 atividades para imprimir (letra grande, 3 níveis, 4 áreas
 Página e checkout no ar, antes do tráfego. Concorrência: `produtos/_mineracao/2026-12-07-idosos/OFERTAS-APROVADAS.md`.
 
 ## Decisões do dono (valem para todas as áreas)
+- [2026-12-15] **Ideia em reserva (dono vai usar depois):** upsell **Desafios Personalizados com a história dele** (R$ 37–47): a filha preenche um formulário (nome, cidade, profissão, músicas, lugares) e recebe desafios feitos com a vida do pai/mãe, entrega em 24–48 h (modelo + IA). Recusados como upsell: Volume 2 (+150) e Plano "Ele Vai Aceitar".
 - [2026-12-13] **Criativos que venderam (4):** vídeo ID01 ("Tentamos trabalhar o raciocínio dele…"), vídeo Criativo 6 ("Mãe, que música é essa?"), imagem "A primeira pergunta me fez chorar" e imagem "Minha mãe largou a TV e voltou a se divertir". Transcrições e imagens em `criativos/2026-12-13-variacoes-vencedores.md` e `criativos/vencedores/`.
 - [2026-12-10] **Nome do produto: Desafios Criativos para Idosos** (igual à página no ar). Vale para criativos, checkout, entregável e Hotmart/Cakto.
 - [2026-12-07] Preços: Básico R$ 14,90 · Completo R$ 29,90 com 4 bônus (Caderno de Memórias da Família, Colorir para Relaxar, Rotina Semanal Pronta, Atividades para Fazer com os Netos).
