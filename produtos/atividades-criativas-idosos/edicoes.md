@@ -25,9 +25,16 @@ Roteiro: `criativos/2026-12-10-lote-1-gravado.md` (versão final do dono; todos 
 |---|---|---|---|---|
 | 2026-12-10 | ID01 — teste de estilo (0–22 s) | teste | ✅ aprovado pelo dono | `edicao/videos/ID01-teste-estilo.mp4` |
 | 2026-12-11 | ID01 a ID04 — lote 1 completo | v1 | 🔵 entregue, aguardando o dono | `edicao/videos/ID0N.mp4` · página: https://claude.ai/artifact/WSZBPc4E7BHcuMjEiSfJTP |
+| 2026-12-19 | ID04H2 — gancho 2 do ID04 ("Tenho um medo danado dele não lembrar mais de quem sou eu") | v1 | 🔵 entregue, aguardando o dono | `edicao/videos/ID04H2.mp4` · mesma página |
+| 2026-12-19 | ID04H3 — gancho 3 do ID04 ("Ontem tive a pior experiência… 'Quem é você?'") | v1 | 🔵 entregue, aguardando o dono | `edicao/videos/ID04H3.mp4` · mesma página |
+| 2026-12-19 | ID05 — "Quem é você?" (versão final do dono) | v1 | 🔵 entregue, aguardando o dono | `edicao/videos/ID05.mp4` · mesma página |
 
 ### Notas do lote 1 (11/12)
 - Gancho com design diferente em cada vídeo: ID01 stickers "TENTAMOS… MAS / ELE NÃO QUER" · ID02 frase gigante "A TARDE INTEIRA DEITADO?" · ID03 marca-texto "É UM DESGASTE ENORME." · ID04 balão de mensagem ("Minha irmã": "Tenho um medo danado do cérebro dele começar a pifar").
 - Folhas e imagens da página (ditado + música antiga, caça-palavras de cantores dos anos 60, 3 níveis, impressora, mãe e filha à mesa); idosos e famílias de banco gratuito (Mixkit + Coverr).
 - "R$ 14,90" na tela só no ID03 e no ID04 (onde o áudio cita); "Doutor Marcos · terapeuta ocupacional" quando o áudio cita; contador 150 quando o áudio diz o número.
 - Música (Mixkit, uma por vídeo, ≥14 dB abaixo da voz): ID01 1028 · ID02 711 · ID03 717 · ID04 854. Áudio -14,0 a -14,4 LUFS, ≤14 MB, 1080×1920.
+
+### Notas de 19/12 (ID04H2, ID04H3, ID05)
+- ID04H2/H3: só o gancho mudou (áudio novo + balão de mensagem com o texto do gancho + cena de abertura); body, CTA, cenas, música e estilo são os do ID04 aprovado, deslocados no tempo. H2: balão "Minha irmã" com o gancho novo. H3: balão "Meu pai: Quem é você?" sobre a filha aflita, e o pai de costas em "nunca esperei ser esquecida por ele".
+- ID05: gancho em card ("A pior frase que uma filha pode ouvir" → "QUEM É VOCÊ?") · filha chegando em casa → mãe confusa → filha chorando → no carro, na chuva → médico → mãe parada à janela → Dr. Marcos Vieira · 150 desafios → folhas da página (ditado, música antiga) → mãe e filha rindo à mesa → CTA com "R$ 14,90" entrando quando o áudio diz "14 e 90". Sem a cena do chefe. Música Mixkit 659.

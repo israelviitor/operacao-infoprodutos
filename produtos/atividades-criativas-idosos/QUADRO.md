@@ -25,13 +25,14 @@ Página e checkout no ar, antes do tráfego. Concorrência: `produtos/_mineracao
 | Estrutura — página montada | — | `estrutura/pagina/` | — |
 | Estrutura — Cakto | — | `estrutura/cakto-roteiro.md` | — |
 | Copy de Criativos | ✅ lote 2: teste de 4 dores (vídeos de 30–45 s, mesma estrutura) · lote 1 (mentorado) com o dono | `criativos/2026-12-10-lote-2-teste-dores.md` · `criativos/2026-12-10-lote-1.md` | 2026-12-10 |
-| Edição | 🔵 4 vídeos ID01–ID04 entregues na página de download, aguardando o dono | `edicoes.md`, `edicao/videos/` | 2026-12-11 |
+| Edição | 🔵 ID04H2, ID04H3 (2 ganchos do ID04) e ID05 ("Quem é você?") entregues na página de download, aguardando o dono · lote 1 (ID01–ID04) entregue | `edicoes.md`, `edicao/videos/` | 2026-12-19 |
 | Tráfego | — | `trafego/` | — |
 | Análise | ✅ página + checkouts antes do tráfego | `analises/2026-12-07-analise.md` | 2026-12-07 |
 
 Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ pronto · ⛔ travado
 
 ## Pedidos entre áreas (abertos)
+- [ ] [2026-12-19] **De** Edição **para** Tráfego: ID04H2, ID04H3 e ID05 em `edicao/videos/` e na página https://claude.ai/artifact/WSZBPc4E7BHcuMjEiSfJTP — subir depois da aprovação do dono.
 - [ ] [2026-12-16] **De** Central **para** Mineração: pesquisa curta da dor física (quedas, fraqueza nas pernas, medo de depender) para o upsell Pernas Firmes.
 - [ ] [2026-12-16] **De** Central **para** Copy de Oferta: página do upsell (R$ 27) e do downsell (R$ 19,90) do Pernas Firmes.
 - [ ] [2026-12-16] **De** Central **para** Estrutura: produzir os 50 exercícios ilustrados do Pernas Firmes e configurar upsell/downsell na Cakto.
@@ -56,6 +57,7 @@ Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ 
 Copy ajusta a primeira dobra e o subtítulo; Estrutura ajusta a dobra, produz bump/upsell e corrige o checkout. Depois, Copy de Criativos e Tráfego.
 
 ## Histórico (mais recente em cima)
+- [2026-12-19] Edição: ID04H2 e ID04H3 (ganchos novos sobre o ID04 aprovado) e ID05 "Quem é você?" (versão final do dono, sem a cena do chefe, R$ 14,90 quando o áudio cita) entregues na página de download.
 - [2026-12-19] Dono: versão final do Criativo 05 ("Quem é você?") salva no topo de `criativos/2026-12-19-copy-quem-e-voce.md`.
 - [2026-12-19] Copy de Criativos: copy do dono "Quem é você?" melhorada (mesmo tom e mais urgência; saiu a promessa de reverter Alzheimer) → `criativos/2026-12-19-copy-quem-e-voce.md`.
 - [2026-12-16] Dono: Pernas Firmes R$ 27, downsell R$ 19,90, 50 exercícios.
