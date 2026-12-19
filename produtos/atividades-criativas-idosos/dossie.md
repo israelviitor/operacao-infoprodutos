@@ -153,6 +153,11 @@ Registro para a Copy decidir; pela regra de 2026-11-17, risco de Meta não corta
   - "sem tratar como criança".
   - A página já traz o aviso "não substitui acompanhamento médico".
 
+### Decisão do dono sobre a promessa (2026-12-19)
+- A promessa é **exercício de memória e raciocínio**, não cura.
+- Frases emocionais de resultado na história são aceitas, desde que não digam que o kit cura, trata ou previne doença. Exemplo aprovado no Criativo 05: "E nunca mais passei pelo vazio que senti quando ela esqueceu meu nome".
+- A Copy e o comitê barram só a afirmação explícita de cura, tratamento ou prevenção de Alzheimer ou demência.
+
 ### Tom de voz
 De filha para filha: acolhe o cansaço e a culpa sem julgar ("não é falta de carinho seu"). Trata o idoso como adulto, com respeito e afeto, nunca com pena. Usa "seu pai / sua mãe", "a tarde", "a mesa da cozinha".
 
