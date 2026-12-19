@@ -230,7 +230,7 @@ export const OpCard: React.FC<{chuteAt: number; certoAt: number}> = ({chuteAt, c
 };
 
 // CTA final: tela da marca + frase + preço + botão pulsando com brilho + seta
-export const CTA: React.FC<{phrase: string; price?: string}> = ({phrase, price}) => {
+export const CTA: React.FC<{phrase: string; price?: string; priceAt?: number}> = ({phrase, price, priceAt = 0}) => {
   const f = useCurrentFrame();
   const a = useSpring(0, 12);
   const b = useSpring(8, 10);
@@ -253,7 +253,7 @@ export const CTA: React.FC<{phrase: string; price?: string}> = ({phrase, price})
         </div>
       )}
       <div style={{marginTop: 34, ...font, fontSize: 66, color: theme.white, textAlign: 'center', padding: '0 60px', transform: `scale(${b})`}}>{phrase}</div>
-      {price && <div style={{marginTop: 10, ...font, fontSize: 120, color: theme.yellow, transform: `scale(${b})`, lineHeight: 1.05}}>{price}</div>}
+      {price && f >= priceAt && <div style={{marginTop: 10, ...font, fontSize: 120, color: theme.yellow, transform: `scale(${spring({frame: f - priceAt, fps: 30, config: {damping: 9, stiffness: 220}})})`, lineHeight: 1.05}}>{price}</div>}
       <div style={{marginTop: 26, position: 'relative', overflow: 'hidden', transform: `scale(${b * pulse})`, background: theme.yellow, color: theme.navyDark, ...font, fontSize: 58, whiteSpace: 'nowrap', padding: '24px 64px', borderRadius: 999, boxShadow: `0 0 ${40 + 20 * Math.sin(f / 5)}px rgba(255,200,30,.7)`}}>
         {t('cta')}
         <div style={{position: 'absolute', top: 0, left: shine, width: 120, height: '100%', background: 'linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,.75), rgba(255,255,255,0))', transform: 'skewX(-20deg)'}} />
@@ -546,7 +546,7 @@ export const HookCard: React.FC<{label: string; q: string; qAt: number; emph: st
       <AbsoluteFill style={{justifyContent: 'center', alignItems: 'center', paddingBottom: 280}}>
         <div style={{position: 'relative', width: 960, background: theme.navyDark, border: `8px solid ${theme.yellow}`, borderRadius: 40, padding: '56px 50px 60px', textAlign: 'center', transform: `scale(${a})`, boxShadow: '0 30px 80px rgba(0,0,0,.6)'}}>
           <div style={{position: 'absolute', top: -70, right: -30, width: 140, height: 140, borderRadius: 99, background: theme.yellow, ...font, fontSize: 110, color: theme.navyDark, lineHeight: '140px', transform: `rotate(${12 + Math.sin(f / 6) * 6}deg)`}}>?</div>
-          <div style={{...font, fontWeight: 800, fontSize: 46, color: theme.cream, letterSpacing: 1, whiteSpace: 'nowrap'}}>{label}</div>
+          <div style={{...font, fontWeight: 800, fontSize: 46, color: theme.cream, letterSpacing: 1, whiteSpace: label.length > 30 ? 'normal' : 'nowrap', lineHeight: 1.2}}>{label}</div>
           {f >= qAt && (
             <div style={{marginTop: 26, transform: `scale(${b})`}}>
               {q.split('|').map((l, i) => <div key={i} style={{...font, fontSize: 80, lineHeight: 1.1, whiteSpace: 'nowrap'}}>{l.split(' ').map((w, k) => <span key={k} style={{color: emph.includes(w) ? theme.yellow : theme.white, margin: '0 10px'}}>{w}</span>)}</div>)}

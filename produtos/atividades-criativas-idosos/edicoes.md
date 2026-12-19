@@ -13,6 +13,13 @@ Roteiro: `criativos/2026-12-10-lote-1-gravado.md` (versão final do dono; todos 
 | Audio C04.mp3 | Criativo 3 — Filha esgotada → Folha Pronta em 1 Minuto (hook principal; fala "por apenas 14,90") | **ID03** |
 | ElevenLabs_2026-12-10T23_20_02_Keren….mp3 (subido em 10/12) | Criativo 4 — Medo da memória → Desafio na Medida Certa (hook principal; fala "por apenas 14,90") | **ID04** |
 
+### Áudios novos (conferidos pela transcrição, 19/12)
+| Áudio no Drive | Conteúdo gravado | Vídeo |
+|---|---|---|
+| Gancho 01 - ID04.mp3 | "Tenho um medo danado dele não lembrar mais de quem sou eu. Ora meu pai sabe, ora não sabe." | **ID04H2** |
+| Gancho 02 - ID04.mp3 | "Ontem tive a pior experiência que uma filha poderia ter. Meu pai me olhou e perguntou 'Quem é você?' Já ouvi de tudo nessa vida, mas nunca esperei ser esquecida por ele." | **ID04H3** |
+| Audio C05 .mp3 | Criativo 05 "Quem é você?" — versão final do dono (`criativos/2026-12-19-copy-quem-e-voce.md`); fala "por 14 e 90" | **ID05** |
+
 ## Vídeos
 | Data | Vídeo | Versão | Status | Arquivo |
 |---|---|---|---|---|

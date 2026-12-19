@@ -22,7 +22,7 @@ export type Overlay =
   | {t: 'big'; from: number; to: number; text: string; sub?: string}
   | {t: 'versus'; from: number; to: number; a: string; b: string; atB: number}
   | {t: 'op'; from: number; to: number; chuteAt: number; certoAt: number}
-  | {t: 'cta'; from: number; to: number; phrase: string; price?: string}
+  | {t: 'cta'; from: number; to: number; phrase: string; price?: string; priceAt?: number}
   | {t: 'continhas'; from: number; to: number; marks: {at: number; kind: 'x' | 'risco'; row: number}[]}
   | {t: 'code'; from: number; to: number; word: string; wrong: {idx: number; letter: string; fixAt: number}; at: number[]}
   | {t: 'hbalao'; from: number; to: number; who: string; text: string; hora: string}
@@ -68,7 +68,7 @@ export const Criativo: React.FC<{cfg: Config}> = ({cfg}) => {
       case 'big': return <BigText text={o.text} sub={o.sub} />;
       case 'versus': return <Versus a={o.a} b={o.b} atB={rel(o, o.atB)} />;
       case 'op': return <OpCard chuteAt={rel(o, o.chuteAt)} certoAt={rel(o, o.certoAt)} />;
-      case 'cta': return <CTA phrase={o.phrase} price={o.price} />;
+      case 'cta': return <CTA phrase={o.phrase} price={o.price} priceAt={o.priceAt === undefined ? 0 : rel(o, o.priceAt)} />;
       case 'continhas': return <Continhas marks={o.marks.map((m) => ({...m, at: rel(o, m.at)}))} />;
       case 'hbalao': return <HookBalao from={o.who} text={o.text} hora={o.hora} />;
       case 'phone': return <Phone name={o.name} status={o.status} top={o.top} scale={o.scale} typing={(o.typing ?? []).map(([a, b]) => [rel(o, a), rel(o, b)] as [number, number])} msgs={o.msgs.map((m) => ({...m, at: rel(o, m.at), del: m.del === undefined ? undefined : rel(o, m.del), typed: m.typed === undefined ? undefined : rel(o, m.typed), until: m.until === undefined ? undefined : rel(o, m.until)}))} />;

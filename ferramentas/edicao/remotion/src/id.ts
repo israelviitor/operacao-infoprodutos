@@ -4,6 +4,9 @@ import id01 from './data/id01.json';
 import id02 from './data/id02.json';
 import id03 from './data/id03.json';
 import id04 from './data/id04.json';
+import id04h2 from './data/id04h2.json';
+import id04h3 from './data/id04h3.json';
+import id05 from './data/id05.json';
 
 const T = (id: string) => `takes/id_${id}.mp4`;
 const F = (n: string) => `id/id_${n}.jpg`;
@@ -90,4 +93,51 @@ export const ID04: Config = {
     {t: 'cta', from: 37.5, to: 41.8, phrase: 'ACESSE AGORA TODAS AS ATIVIDADES'},
   ],
   sfx: [{at: 0, name: 'pop'}, {at: 26.0, name: 'pop'}, {at: 31.5, name: 'impact', vol: 0.3}, {at: 37.8, name: 'ding'}],
+};
+
+// Variações de gancho do ID04: troca só o gancho (áudio + texto de tela + cena de abertura); o resto é o ID04 aprovado, deslocado no tempo.
+const CUT4 = 5.8; // fim do gancho original no áudio do ID04 (depois de "ora não sabe.")
+const varID04 = (audio: string, hookWords: any[], hookLen: number, scenes0: Config['scenes'], overlays0: Config['overlays'], sfx0: Config['sfx']): Config => {
+  const d = hookLen - CUT4;
+  const sh = <T extends {from: number; to: number}>(x: T) => ({...x, from: x.from + d, to: x.to + d});
+  const body = (id04 as any[]).filter((w) => w.s >= CUT4).map((w) => ({...w, s: w.s + d, e: w.e + d}));
+  return {
+    ...ID04, audio, words: [...hookWords, ...body] as any, dur: ID04.dur + d, musicVol: 0.082,
+    scenes: [...scenes0, ...ID04.scenes.filter((x) => x.from >= 6.0).map(sh)],
+    overlays: [...overlays0, ...ID04.overlays.filter((o) => o.from >= 6.0).map((o: any) => {
+      const n: any = sh(o); if (typeof n.at === 'number') n.at += d; if (n.items) n.items = n.items.map((i: any) => ({...i, at: i.at + d})); return n;
+    })],
+    sfx: [...sfx0, ...ID04.sfx.filter((x) => x.at >= 6.0).map((x) => ({...x, at: x.at + d}))],
+  };
+};
+
+// ID04H2 — "Tenho um medo danado dele não lembrar mais de quem sou eu."
+export const ID04H2: Config = varID04('audio/id04h2.mp3', id04h2 as any, 6.42,
+  [S(0, 3.9, T('m21448')), S(3.9, 6.62, T('m33401'), {zoomIn: false})],
+  [{t: 'hbalao', from: 0, to: 3.9, who: 'Minha irmã', text: 'Tenho um medo danado dele não lembrar mais de quem sou eu', hora: '22:14'}],
+  [{at: 0, name: 'pop'}]);
+
+// ID04H3 — "Ontem tive a pior experiência que uma filha poderia ter… 'Quem é você?'"
+export const ID04H3: Config = varID04('audio/id04h3.mp3', id04h3 as any, 11.39,
+  [S(0, 3.7, T('m25592')), S(3.7, 7.0, T('cvold-man-concentrating-1385'), {zoomIn: false}), S(7.0, 9.0, T('m33307')), S(9.0, 11.59, T('cvold-man-standing-on-his-balcony-2117'), {zoomIn: false})],
+  [{t: 'hbalao', from: 0, to: 6.6, who: 'Meu pai', text: 'Quem é você?', hora: '19:40'}],
+  [{at: 0, name: 'whoosh'}, {at: 5.52, name: 'impact', vol: 0.3}]);
+
+// ID05 — "Quem é você?" (versão final do dono, 19/12; sem a cena do chefe). Áudio cita "14 e 90" → R$ 14,90 na tela.
+export const ID05: Config = {
+  ...base, audio: 'audio/id05.mp3', words: id05 as any, music: 'audio/m659.mp3', musicVol: 0.098, dur: 56.8,
+  keys: ['PIOR', 'FRASE', 'MÃE', 'VOCÊ?', 'PARALISADA', 'CHOREI', 'ALZHEIMER', 'MÉDICO', 'DESLIGADA', 'SOFÁ', '150', 'DESAFIOS', 'MEMÓRIA', 'MESA', 'DITADO', 'MÚSICA', 'OCUPADA', 'VAZIO', 'NOME', 'AGIR', 'R$ 14,90'],
+  scenes: [
+    S(0, 3.0, T('cvpensive-woman-in-hallway')), S(3.0, 5.72, T('m15117'), {zoomIn: false}), S(5.72, 8.06, T('m4700')), S(8.06, 12.16, T('cva-woman-driving-a-retro-car-in-the-rain-3391'), {zoomIn: false}),
+    S(12.16, 16.6, T('m33771')), S(16.6, 19.84, T('m33681'), {zoomIn: false}), S(19.84, 22.26, T('m33307'), {startFrom: 60}), S(22.26, 26.26, F('tile_letra_grande'), {zoomIn: false}),
+    S(26.26, 29.06, F('hero_desafios_kit_ptbr')), S(29.06, 32.0, F('atividade_memoria_lembrancas'), {zoomIn: false}), S(32.0, 35.0, F('pacote_completo_desafios_ptbr')), S(35.0, 37.96, F('fechamento_mae_e_filha_mesa'), {zoomIn: false}),
+    S(37.96, 41.7, T('m21304')), S(41.7, 44.3, F('publico_filha_e_mae'), {zoomIn: false}), S(44.3, 48.14, T('m5383')), S(48.14, 50.84, T('m32837'), {zoomIn: false}),
+  ],
+  overlays: [
+    {t: 'hcard', from: 0, to: 6.0, label: 'A PIOR FRASE QUE UMA FILHA PODE OUVIR', q: '"QUEM É|VOCÊ?"', qAt: 5.06, emph: ['VOCÊ?"']},
+    {t: 'nome', from: 23.06, to: 26.26, name: 'Dr. Marcos Vieira', sub: 'terapeuta ocupacional'},
+    {t: 'counter', from: 26.3, to: 29.06, value: 150, label: 'DESAFIOS CRIATIVOS'},
+    {t: 'cta', from: 50.84, to: 56.8, phrase: 'GARANTA 150 DESAFIOS AGORA MESMO', price: 'R$ 14,90', priceAt: 54.3},
+  ],
+  sfx: [{at: 0, name: 'riser'}, {at: 5.06, name: 'impact', vol: 0.35}, {at: 23.06, name: 'pop'}, {at: 51.1, name: 'ding'}, {at: 54.3, name: 'pop'}],
 };
