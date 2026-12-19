@@ -56,6 +56,7 @@ Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ 
 Copy ajusta a primeira dobra e o subtítulo; Estrutura ajusta a dobra, produz bump/upsell e corrige o checkout. Depois, Copy de Criativos e Tráfego.
 
 ## Histórico (mais recente em cima)
+- [2026-12-19] Dono: versão final do Criativo 05 ("Quem é você?") salva no topo de `criativos/2026-12-19-copy-quem-e-voce.md`.
 - [2026-12-19] Copy de Criativos: copy do dono "Quem é você?" melhorada (mesmo tom e mais urgência; saiu a promessa de reverter Alzheimer) → `criativos/2026-12-19-copy-quem-e-voce.md`.
 - [2026-12-16] Dono: Pernas Firmes R$ 27, downsell R$ 19,90, 50 exercícios.
 - [2026-12-15] Dono: upsell Pernas Firmes (exercícios sentados para não cair).
