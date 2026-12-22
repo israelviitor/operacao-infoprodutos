@@ -77,6 +77,7 @@ Status: ⬜ não começou · 🟡 em andamento · 🔵 aguardando o dono · ✅ 
 O dono decide preço, gateway e bump. Depois: `/diretor-copy-oferta` (sessão Copy) e `/diretor-estrutura` (sessão Estrutura).
 
 ## Histórico (mais recente em cima)
+- [2026-12-22] Copy de Criativos: textos principais do Meta em PT-PT para os 7 vídeos (MS01–MS07), em versão curta e longa; a 1.ª linha continua o gancho gravado (`edicoes.md`); revistos por tradutor nativo → `criativos/2026-12-22-textos-anuncios-pt.md`.
 - [2026-12-11] Estrutura: entregável do Pacote Plus num link único (página inicial + guia interativo + 6 bónus, PT-PT) → https://claude.ai/artifact/9fw6Af1YS1Z52wAhXdHUxA (fonte: `estrutura/entregavel/final/plus-online/`). Privado até o dono partilhar.
 - [2026-12-08] Estrutura: guia das 50 mensagens dividido em 8 aulas HTML (estilos inline, balão de WhatsApp) para colar no campo Texto da área de membros da Hotmart, de 6,5 a 8,3 mil caracteres cada → `estrutura/entregavel/final/hotmart-html/`. A Hotmart não publica o limite nem as tags aceitas; testar pela aula 1.
 - [2026-12-08] Copy de Oferta: banners do checkout da Hotmart (Básico e Plus) em PT-PT, com prompts do ChatGPT para computador e telemóvel → `copy/hotmart-banners.md`. A Hotmart não publica a medida do banner de checkout; foram usadas as medidas do Hotmart Club (1920 × 800 / 720 × 960), a conferir no campo de upload.
